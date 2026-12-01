@@ -1,0 +1,52 @@
+name: post
+on:
+  schedule:
+    - cron: "*/10 * * * *"
+  workflow_dispatch:
+    inputs:
+      dry:
+        description: "Dry run: prepare everything, publish nothing"
+        default: "false"
+      force:
+        description: "With a dry run: treat every open job as due"
+        default: "false"
+      only:
+        description: "Only this job id (optional)"
+        default: ""
+permissions:
+  contents: write
+concurrency:
+  group: poster
+  cancel-in-progress: false
+jobs:
+  post:
+    runs-on: ubuntu-latest
+    timeout-minutes: 80
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - id: check
+        run: python3 poster/run.py --check >> "$GITHUB_OUTPUT"
+        env:
+          DRY: ${{ inputs.dry || 'false' }}
+          FORCE: ${{ inputs.force || 'false' }}
+          ONLY: ${{ inputs.only || '' }}
+      - if: steps.check.outputs.due == 'true'
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - if: steps.check.outputs.due == 'true'
+        run: pip install -q requests cryptography
+      - if: steps.check.outputs.due == 'true'
+        run: python poster/run.py
+        env:
+          POSTER_KEY: ${{ secrets.POSTER_KEY }}
+          SLTU_META: ${{ secrets.SLTU_META }}
+          SLTU_YT: ${{ secrets.SLTU_YT }}
+          YRO_META: ${{ secrets.YRO_META }}
+          YRO_YT: ${{ secrets.YRO_YT }}
+          GH_TOKEN: ${{ github.token }}
+          DRY: ${{ inputs.dry || 'false' }}
+          FORCE: ${{ inputs.force || 'false' }}
+          ONLY: ${{ inputs.only || '' }}
