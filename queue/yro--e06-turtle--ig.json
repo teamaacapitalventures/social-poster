@@ -1,0 +1,17 @@
+{
+ "id": "yro--e06-turtle--ig",
+ "channel": "yro",
+ "kind": "ig_reel",
+ "slug": "e06-turtle",
+ "publish_at": "2026-12-04T12:00:00Z",
+ "caption": "Would you survive as a baby sea turtle? Only about 1 in 1,000 reach adulthood.\n\nReal figures from published sources, listed in the YouTube description. Animated with code; narration voice generated with AI.\n\n#seaturtle #nature #animals #ocean #yourrealodds",
+ "cover_url": null,
+ "first_comment": null,
+ "assets": [
+  "yro--e06-turtle--ig--0.mp4.enc",
+  "yro--e06-turtle--ig--1.mp4.enc",
+  "yro--e06-turtle--ig--2.mp4.enc"
+ ],
+ "status": "pending",
+ "created": "2026-12-01T23:09:37Z"
+}
