@@ -1,0 +1,17 @@
+{
+ "id": "yro--e04-magellan--ig",
+ "channel": "yro",
+ "kind": "ig_reel",
+ "slug": "e04-magellan",
+ "publish_at": "2026-12-03T12:00:00Z",
+ "caption": "Could you survive Magellan's voyage around the world? About 270 men left. 18 came home.\n\nReal figures from published sources, listed in the YouTube description. Animated with code; narration voice generated with AI.\n\n#magellan #history #explorers #survival #yourrealodds",
+ "cover_url": null,
+ "first_comment": null,
+ "assets": [
+  "yro--e04-magellan--ig--0.mp4.enc",
+  "yro--e04-magellan--ig--1.mp4.enc",
+  "yro--e04-magellan--ig--2.mp4.enc"
+ ],
+ "status": "pending",
+ "created": "2026-12-01T23:10:37Z"
+}
