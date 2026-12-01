@@ -1,0 +1,17 @@
+{
+ "id": "yro--e05-overboard--ig",
+ "channel": "yro",
+ "kind": "ig_reel",
+ "slug": "e05-overboard",
+ "publish_at": "2026-12-03T17:00:00Z",
+ "caption": "Could you survive falling overboard into the North Atlantic? 🌊 Most people get the first 90 seconds wrong.\n\nSend this to someone who works on the water.\n\nNumbers from Transport Canada, Prof. Mike Tipton (University of Portsmouth) and the CDC. Wear a lifejacket on deck. Animated with code; narration voice generated with AI.\n\n#survival #ocean #coldwater #fishing #yourrealodds",
+ "cover_url": null,
+ "first_comment": null,
+ "assets": [
+  "yro--e05-overboard--ig--0.mp4.enc",
+  "yro--e05-overboard--ig--1.mp4.enc",
+  "yro--e05-overboard--ig--2.mp4.enc"
+ ],
+ "status": "pending",
+ "created": "2026-12-01T23:06:57Z"
+}
