@@ -12,6 +12,12 @@
   "sltu--you-command-03-agincourt--ig--1.mp4.enc",
   "sltu--you-command-03-agincourt--ig--2.mp4.enc"
  ],
- "status": "pending",
- "created": "2026-12-01T22:54:04Z"
+ "status": "prepared",
+ "created": "2026-12-01T22:54:04Z",
+ "log": [
+  "2026-12-01T22:59:59Z Instagram couldn't process sltu--you-command-03-agincourt--ig--0.mp4.enc in time; trying the next size",
+  "2026-12-01T23:00:17Z uploaded sltu--you-command-03-agincourt--ig--1.mp4.enc"
+ ],
+ "container": "17921055111268724",
+ "updated": "2026-12-01T23:00:17Z"
 }
