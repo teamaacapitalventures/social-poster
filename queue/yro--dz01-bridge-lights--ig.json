@@ -15,8 +15,9 @@
  "status": "prepared",
  "created": "2026-12-01T23:08:37Z",
  "log": [
-  "2026-12-01T23:11:34Z uploaded yro--dz01-bridge-lights--ig--0.mp4.enc"
+  "2026-12-01T23:11:34Z uploaded yro--dz01-bridge-lights--ig--0.mp4.enc",
+  "2026-12-01T23:11:35Z dry run: processed and ready; not published"
  ],
  "container": "17911401762378916",
- "updated": "2026-12-01T23:11:34Z"
+ "updated": "2026-12-01T23:11:35Z"
 }
