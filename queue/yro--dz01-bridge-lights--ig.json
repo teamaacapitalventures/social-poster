@@ -12,7 +12,7 @@
   "yro--dz01-bridge-lights--ig--1.mp4.enc",
   "yro--dz01-bridge-lights--ig--2.mp4.enc"
  ],
- "status": "prepared",
+ "status": "publishing",
  "created": "2026-12-01T23:08:37Z",
  "log": [
   "2026-12-01T23:11:34Z uploaded yro--dz01-bridge-lights--ig--0.mp4.enc",
@@ -21,6 +21,6 @@
   "2026-12-02T18:03:41Z Instagram couldn't process yro--dz01-bridge-lights--ig--0.mp4.enc in time; trying the next size",
   "2026-12-02T18:04:04Z uploaded yro--dz01-bridge-lights--ig--1.mp4.enc"
  ],
- "updated": "2026-12-02T18:04:04Z",
+ "updated": "2026-12-02T18:04:06Z",
  "container": "17911609944378916"
 }
