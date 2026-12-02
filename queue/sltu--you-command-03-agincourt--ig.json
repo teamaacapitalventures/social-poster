@@ -12,13 +12,17 @@
   "sltu--you-command-03-agincourt--ig--1.mp4.enc",
   "sltu--you-command-03-agincourt--ig--2.mp4.enc"
  ],
- "status": "publishing",
+ "status": "published",
  "created": "2026-12-01T22:54:04Z",
  "log": [
   "2026-12-01T22:59:59Z Instagram couldn't process sltu--you-command-03-agincourt--ig--0.mp4.enc in time; trying the next size",
   "2026-12-01T23:00:17Z uploaded sltu--you-command-03-agincourt--ig--1.mp4.enc",
-  "2026-12-01T23:00:19Z dry run: processed and ready; not published"
+  "2026-12-01T23:00:19Z dry run: processed and ready; not published",
+  "2026-12-02T21:17:27Z published https://www.instagram.com/reel/DgbHApCtxdp/ (137 min late)"
  ],
  "container": "17921055111268724",
- "updated": "2026-12-02T21:17:14Z"
+ "updated": "2026-12-02T21:17:27Z",
+ "media_id": "18130420132893495",
+ "permalink": "https://www.instagram.com/reel/DgbHApCtxdp/",
+ "published_at": "2026-12-02T21:17:27Z"
 }
