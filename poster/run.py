@@ -3,6 +3,7 @@
 It does the two posting jobs that can't be handed to a platform's own scheduler, so they no longer need the studio PC
 to be switched on:
   ig_reel     publish an Instagram Reel on its minute (Instagram's API has no scheduling)
+  fb_reel     publish a Facebook Page Reel at its minute (scheduled Reels were barely shown)
   yt_comment  post the channel's own YouTube comment once a scheduled Short has gone public
 
 The studio PC adds work with publish/cloud.py: one JSON file per job in queue/, plus the Reel's video as AES-GCM
@@ -230,6 +231,52 @@ def ig_publish(e, g=None, ig=None, cid=None):
         pass
 
 
+# ------------------------------------------------------------------ Facebook Reels, published at the minute
+FB_LEAD = 75   # seconds before its time to start the upload, so the Reel goes live close to the minute
+
+
+def fb_reel(e):
+    """Upload and publish a Facebook Page Reel now. (Reels uploaded days ahead and scheduled were barely shown.)"""
+    import re
+    c = secret(e["channel"], "META"); g = Graph(c["page_token"]); page = c["page_id"]
+    if e.get("status") == "publishing" and e.get("video_id"):   # a run died mid-way: was it published?
+        st = g.get(e["video_id"], fields="status").get("status", {})
+        if st.get("publishing_phase", {}).get("publish_status") == "published":
+            e.update(status="published", permalink=f"https://www.facebook.com/reel/{e['video_id']}"); save(e, "found already published"); return
+    path = asset_file(e["assets"][0])
+    desc = e.get("description", "")
+    for attempt in range(3):   # Facebook refuses posts linking some sites and names the domain: drop those links and retry
+        start = g.post(f"{page}/video_reels", upload_phase="start"); vid = start["video_id"]
+        e.update(status="publishing", video_id=vid); save(e, "uploading to Facebook")
+        size = os.path.getsize(path)
+        with open(path, "rb") as f:
+            g._check(g.s.post(start.get("upload_url") or f"https://rupload.facebook.com/video-upload/{VERSION}/{vid}", data=f,
+                              headers={**g.h, "offset": "0", "file_size": str(size)}, timeout=1800))
+        try:
+            g.post(f"{page}/video_reels", upload_phase="finish", video_id=vid, video_state="PUBLISHED", description=desc, title=e.get("title", ""))
+            break
+        except MetaError as err:
+            doms = [d for d in re.findall(r"[a-z0-9-]+(?:\.[a-z0-9-]+)*\.[a-z]{2,}", str(err))
+                    if d in desc and not any(x in d for x in ("facebook.", "instagram.", "fb."))] if "400" in str(err) else []
+            if not doms or attempt == 2:
+                raise
+            desc = re.sub(r"https?://(?:www\.)?" + re.escape(doms[0]) + r"\S*", "(link in the YouTube description)", desc)
+            note(e, f"Facebook blocks links to {doms[0]}; posting without them")
+    if e.get("cover_url"):
+        try:
+            img = requests.get(e["cover_url"], timeout=60).content
+            g._check(g.s.post(f"{g.base}/{vid}/thumbnails", headers=g.h, files={"source": ("cover.jpg", img, "image/jpeg")}, data={"is_preferred": "true"}, timeout=120))
+        except Exception as err:
+            note(e, f"cover not set ({str(err)[:120]})")
+    late = (now() - when(e)).total_seconds() / 60
+    e.update(status="published", permalink=f"https://www.facebook.com/reel/{vid}", published_at=now().strftime(FMT))
+    note(e, f"published {e['permalink']}" + (f" ({late:.0f} min late)" if late > 2 else "")); save(e, "published")
+    try:
+        drop_assets(e["assets"])
+    except Exception:
+        pass
+
+
 # ------------------------------------------------------------------ YouTube comments
 def yt_token(c):
     r = requests.post(c.get("token_uri", "https://oauth2.googleapis.com/token"), timeout=60,
@@ -283,7 +330,8 @@ def todo(window=WINDOW):
 
 
 def act_at(e):
-    return when(e) + (dt.timedelta(seconds=COMMENT_DELAY) if e["kind"] == "yt_comment" else dt.timedelta(0))
+    lead = {"yt_comment": COMMENT_DELAY, "fb_reel": -FB_LEAD}.get(e["kind"], 0)
+    return when(e) + dt.timedelta(seconds=lead)
 
 
 def main():
@@ -314,6 +362,10 @@ def main():
                     if DRY:
                         ig_prepare(e); note(e, "dry run: processed and ready; not published"); save(e, "dry run ready"); continue
                     ig_publish(e, *ig_prepare(e))
+                elif e["kind"] == "fb_reel":
+                    if DRY:
+                        asset_file(e["assets"][0]); note(e, "dry run: video downloaded and decrypted; not posted"); save(e, "dry run ready"); continue
+                    fb_reel(e)
                 else:
                     yt_comment(e)
             except Exception as err:
