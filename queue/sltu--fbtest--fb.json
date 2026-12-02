@@ -1,0 +1,15 @@
+{
+ "id": "sltu--fbtest--fb",
+ "channel": "sltu",
+ "kind": "fb_reel",
+ "slug": "fbtest",
+ "publish_at": "2027-01-01T00:00:00Z",
+ "description": "dry test only, never posted",
+ "title": "test",
+ "cover_url": null,
+ "assets": [
+  "sltu--fbtest--fb--0.mp4.enc"
+ ],
+ "status": "pending",
+ "created": "2026-12-02T21:38:20Z"
+}
