@@ -30,7 +30,8 @@ except ImportError:   # the --check step runs before packages are installed
 
 FMT = "%Y-%m-%dT%H:%M:%SZ"
 VERSION = "v27.0"
-LOOKAHEAD = 50 * 60        # start preparing an Instagram Reel this long before its time
+WINDOW = 3 * 3600          # a run handles every job due within this window, waiting in between (GitHub's timer is unreliable)
+RUN_LIMIT = 3.6 * 3600     # stop starting new waits after this long (the job's timeout is 240 minutes)
 COMMENT_DELAY = 45         # seconds after a Short goes public before its comment is posted
 MAX_TRIES = 4
 REPO = os.environ.get("GITHUB_REPOSITORY", "")
@@ -84,6 +85,7 @@ def note(e, msg):
 
 def fail(e, err):
     e["tries"] = e.get("tries", 0) + 1
+    e["retry_after"] = (now() + dt.timedelta(minutes=5)).strftime(FMT)   # space the retries out
     note(e, f"try {e['tries']} failed: {str(err)[:300]}")
     if e["tries"] >= MAX_TRIES:
         e["status"] = "failed"
@@ -203,7 +205,9 @@ def ig_prepare(e):
         time.sleep(10)
 
 
-def ig_publish(e, g, ig, cid):
+def ig_publish(e, g=None, ig=None, cid=None):
+    if g is None:
+        c = secret(e["channel"], "META"); g, ig, cid = Graph(c["page_token"]), c["ig_user_id"], e["container"]
     if e.get("status") == "publishing":   # a run died mid-publish: don't post it twice
         m = ig_already_posted(g, ig, e)
         if m:
@@ -242,7 +246,10 @@ def yt_comment(e):
     if not v:
         raise RuntimeError(f"video {e['video_id']} not found")
     if v[0]["status"].get("privacyStatus") != "public":
-        note(e, f"not public yet ({v[0]['status'].get('privacyStatus')}); will try again"); save(e, "waiting for public"); return
+        msg = f"not public yet ({v[0]['status'].get('privacyStatus')}); will try again"
+        if not (e.get("log") or [""])[-1].endswith(msg):
+            note(e, msg); save(e, "waiting for public")
+        return False
     me = requests.get(f"{api}/channels", params={"part": "id", "mine": "true"}, headers=h, timeout=60).json()["items"][0]["id"]
     threads = requests.get(f"{api}/commentThreads", params={"part": "snippet", "videoId": e["video_id"], "maxResults": 50, "order": "time"},
                            headers=h, timeout=60).json().get("items", [])
@@ -261,43 +268,64 @@ def yt_comment(e):
 
 
 # ------------------------------------------------------------------ main loop
-def todo():
+def todo(window=WINDOW):
     t = now(); out = []
     for e in load():
         if ONLY and e["id"] != ONLY:
             continue
         if e.get("status") in ("published", "failed", "cancelled"):
             continue
-        lead = LOOKAHEAD if e["kind"] == "ig_reel" else -COMMENT_DELAY
-        if FORCE or (when(e) - t).total_seconds() <= lead:
+        if e.get("retry_after") and not FORCE and dt.datetime.strptime(e["retry_after"], FMT).replace(tzinfo=dt.timezone.utc) > t:
+            continue
+        if FORCE or (when(e) - t).total_seconds() <= window:
             out.append(e)
     return sorted(out, key=when)
 
 
+def act_at(e):
+    return when(e) + (dt.timedelta(seconds=COMMENT_DELAY) if e["kind"] == "yt_comment" else dt.timedelta(0))
+
+
 def main():
-    if "--check" in sys.argv:   # cheap first step: is anything due? (no packages needed)
+    if "--check" in sys.argv:   # cheap first step: is anything due within the window? (no packages needed)
         print("due=" + ("true" if todo() else "false"))
         return
     subprocess.run(["git", "config", "user.name", "cloud-poster"], check=True)
     subprocess.run(["git", "config", "user.email", "41898282+github-actions[bot]@users.noreply.github.com"], check=True)
-    jobs = todo(); ready = []
-    say(f"{len(jobs)} job(s) due" + (" (dry run)" if DRY else ""))
-    for e in [j for j in jobs if j["kind"] == "ig_reel"]:   # 1. get every Reel processed before its minute
-        try:
-            ready.append((e,) + ig_prepare(e))
-        except Exception as err:
-            fail(e, err)
-    plan = [(when(e), "ig", e, rest) for e, *rest in ready] + [(when(e) + dt.timedelta(seconds=COMMENT_DELAY), "yt", e, None) for e in jobs if e["kind"] == "yt_comment"]
-    for t, kind, e, rest in sorted(plan, key=lambda p: p[0]):   # 2. publish each on its time
-        if kind == "ig" and DRY:
-            note(e, "dry run: processed and ready; not published"); save(e, "dry run ready"); continue
-        wait = (t - now()).total_seconds()
-        if wait > 0 and not FORCE:
-            say(f"waiting {wait:.0f} s for {e['id']}"); time.sleep(wait)
-        try:
-            ig_publish(e, *rest) if kind == "ig" else yt_comment(e)
-        except Exception as err:
-            fail(e, err)
+    start = time.time(); said = set()
+    while True:
+        subprocess.run(["git", "pull", "-q", "--rebase"], check=False)   # pick up jobs the PC added meanwhile
+        jobs = todo()
+        if not jobs:
+            say("nothing due within the window; done"); return
+        for e in jobs:
+            if e["id"] not in said:
+                say(f"{e['id']}: due {e['publish_at']}" + (" (dry run)" if DRY else "")); said.add(e["id"])
+        for e in [j for j in jobs if j["kind"] == "ig_reel" and not j.get("container")]:   # process Reels early
+            try:
+                ig_prepare(e)
+            except Exception as err:
+                fail(e, err)
+        for e in sorted(todo(), key=act_at):
+            if not FORCE and act_at(e) > now():
+                continue
+            try:
+                if e["kind"] == "ig_reel":
+                    if DRY:
+                        ig_prepare(e); note(e, "dry run: processed and ready; not published"); save(e, "dry run ready"); continue
+                    ig_publish(e, *ig_prepare(e))
+                else:
+                    yt_comment(e)
+            except Exception as err:
+                fail(e, err)
+        if FORCE:
+            return
+        rest = [act_at(e) for e in todo()]
+        if not rest:
+            say("all done"); return
+        if time.time() - start > RUN_LIMIT:
+            say("run limit reached; the next run carries on"); return
+        time.sleep(max(5, min(60, (min(rest) - now()).total_seconds())))
 
 
 if __name__ == "__main__":
