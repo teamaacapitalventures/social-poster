@@ -1,0 +1,15 @@
+{
+ "id": "sltu--you-command-09-tannenberg--fb",
+ "channel": "sltu",
+ "kind": "fb_reel",
+ "slug": "you-command-09-tannenberg",
+ "publish_at": "2026-12-10T19:00:00Z",
+ "description": "It's 1914, you command Germany's only army facing Russia, holding on while the rest attack France.\n\nWhich would you have picked: A, B or C? Tell us in the comments.\n\nSources:\n1. Holger H. Herwig, The First World War: Germany and Austria-Hungary 1914-1918 (2nd ed., 2014), on East Prussia 1914: combat strengths of about 153,000 Germans against about 191,000 (First Army) and 200,000 (Second Army) Russians; Moltke's instructions allowing a withdrawal behind the Vistula if worse came to worst; Prittwitz's proposal to retreat and his replacement by Hindenburg and Ludendorff; the halt and turn of XVII and I Reserve Corps approved on 24 August; the German official count of 92,000 prisoners. https://archive.org/details/the-first-world-war-germny-and-austria-hungry-1914-1918-by-holger-h.-herwig-2nd-ed.-2014\n2. Max Hoffmann, Tannenberg wie es wirklich war (1926), in his collected papers (1929): the evening of 20 August after Gumbinnen; Prittwitz's intention to fall back behind the Vistula and Hoffmann's argument that Samsonov was nearer the Vistula than the Eighth Army; the decision that night to send I Corps and the 3rd Reserve Division by rail to XX Corps. Hoffmann promotes his own role, so his account is used with care. https://archive.org/details/kpbc.umk.pl.Gromadzenie_POPC_026_03_247600\n3. Wikipedia, 'Battle of Tannenberg' (1914): the Eighth Army of about 150,000; the screen of the 1st Cavalry Division and garrison troops left facing Rennenkampf; I Corps moved more than 150 km by rail; Samsonov's lack of codebooks and the uncoded radio messages intercepted on 24-25 August; François at Seeben, Usdau (27 August), Neidenburg (28) and Willenberg (29); the ring closed on 29 August; Samsonov's suicide in the woods on the night of 29-30 August; Hindenburg's count of 92,000 prisoners, possibly inflated, against 75,435 Russians missing in another analysis; the name chosen to avenge the Teutonic Knights' defeat of 1410, claimed by Hindenburg, Ludendorff and Hoffmann. https://en.wikipedia.org/wiki/Battle_of_Tannenberg\n4. Wikipedia, 'Russian invasion of East Prussia (1914)' and 'Battle of Gumbinnen': Rennenkampf's First Army from the east and Samsonov's Second Army from the south; Gumbinnen on 20 August, a German attack thrown back; Rennenkampf slow to pursue; Prittwitz's announced withdrawal behind the Vistula and his replacement on 22 August; Hoffmann's plan to wheel against Samsonov using interior lines and the railways. https://en.wikipedia.org/wiki/Russian_invasion_of_East_Prussia_(1914)\n\nAnimation is drawn in code; the narration voice is synthetic.\n\n#history #ww1 #worldwar1 #tannenberg #battle #shorts",
+ "title": "Would You Have Won Tannenberg? (Germany vs Russia, 1914)",
+ "cover_url": "https://teamaacapitalventures.github.io/sltu-publisher/covers/you-command-09-tannenberg.jpg",
+ "assets": [
+  "sltu--you-command-09-tannenberg--fb--0.mp4.enc"
+ ],
+ "status": "pending",
+ "created": "2026-12-02T23:35:31Z"
+}
