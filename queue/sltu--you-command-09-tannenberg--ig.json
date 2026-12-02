@@ -1,0 +1,17 @@
+{
+ "id": "sltu--you-command-09-tannenberg--ig",
+ "channel": "sltu",
+ "kind": "ig_reel",
+ "slug": "you-command-09-tannenberg",
+ "publish_at": "2026-12-10T19:00:00Z",
+ "caption": "It's 1914, you command Germany's only army facing Russia, holding on while the rest attack France. Comment A, B or C.\n\nWould You Have Won Tannenberg? (Germany vs Russia, 1914)\n\nSources: Herwig, The First World War; Max Hoffmann's memoirs (1926-29); Wikipedia: Battle of Tannenberg; Wikipedia: Russian invasion 1914\n\n#history #ww1 #worldwar1 #tannenberg #battle",
+ "cover_url": "https://teamaacapitalventures.github.io/sltu-publisher/covers/you-command-09-tannenberg.jpg",
+ "first_comment": null,
+ "assets": [
+  "sltu--you-command-09-tannenberg--ig--0.mp4.enc",
+  "sltu--you-command-09-tannenberg--ig--1.mp4.enc",
+  "sltu--you-command-09-tannenberg--ig--2.mp4.enc"
+ ],
+ "status": "pending",
+ "created": "2026-12-02T23:35:18Z"
+}
