@@ -6,6 +6,12 @@
  "video_id": "dn3j_C87zlU",
  "publish_at": "2026-12-02T17:00:00Z",
  "text": "Your move. Comment a letter, or Z and your own plan. The plan with the most support (people who suggest it, plus likes) is what happens in Episode 2. We'll run it through our simulation and shout out whoever suggested it. Voting closes in 48 hours. The odds in our videos come from our own simulation (SIM), not real statistics; the assumptions are in the description.",
- "status": "pending",
- "created": "2026-12-01T23:07:42Z"
+ "status": "published",
+ "created": "2026-12-01T23:07:42Z",
+ "comment_id": "UgySMQD97RL5MsoZMTZ4AaABAg",
+ "published_at": "2026-12-02T18:04:21Z",
+ "log": [
+  "2026-12-02T18:04:21Z comment posted (UgySMQD97RL5MsoZMTZ4AaABAg); pin it by hand"
+ ],
+ "updated": "2026-12-02T18:04:21Z"
 }
