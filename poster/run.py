@@ -215,7 +215,10 @@ def ig_publish(e, g=None, ig=None, cid=None):
             e.update(status="published", media_id=m["id"], permalink=m.get("permalink", "")); save(e, "found already published"); return
     e["status"] = "publishing"; save(e, "publishing")
     mid = g.post(f"{ig}/media_publish", creation_id=cid)["id"]
-    link = g.get(mid, fields="permalink").get("permalink", "")
+    m = g.get(mid, fields="permalink,owner")
+    if (m.get("owner") or {}).get("id") not in (None, ig):   # it must be on this channel's account
+        raise MetaError(f"published media {mid} belongs to {m.get('owner')}, not {ig}")
+    link = m.get("permalink", "")
     late = (now() - when(e)).total_seconds() / 60
     e.update(status="published", media_id=mid, permalink=link, published_at=now().strftime(FMT))
     note(e, f"published {link}" + (f" ({late:.0f} min late)" if late > 2 else ""))
