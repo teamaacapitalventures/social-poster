@@ -6,6 +6,12 @@
  "video_id": "mWkU1QRnr3A",
  "publish_at": "2026-12-03T12:00:00Z",
  "text": "18 men came home on the Victoria out of about 270 who set out (Pigafetta). Counting every route home, about 1 in 3 made it back.",
- "status": "pending",
- "created": "2026-12-01T23:09:39Z"
+ "status": "published",
+ "created": "2026-12-01T23:09:39Z",
+ "comment_id": "UgwjpxwdkqNN6Ej2JA14AaABAg",
+ "published_at": "2026-12-03T21:04:21Z",
+ "log": [
+  "2026-12-03T21:04:21Z comment posted (UgwjpxwdkqNN6Ej2JA14AaABAg); pin it by hand"
+ ],
+ "updated": "2026-12-03T21:04:21Z"
 }
