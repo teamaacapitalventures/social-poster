@@ -12,11 +12,15 @@
   "yro--e05-overboard--ig--1.mp4.enc",
   "yro--e05-overboard--ig--2.mp4.enc"
  ],
- "status": "publishing",
+ "status": "published",
  "created": "2026-12-01T23:06:57Z",
  "log": [
-  "2026-12-03T21:03:40Z uploaded yro--e05-overboard--ig--0.mp4.enc"
+  "2026-12-03T21:03:40Z uploaded yro--e05-overboard--ig--0.mp4.enc",
+  "2026-12-03T21:04:34Z published https://www.instagram.com/reel/DggDPZYM7u7/ (245 min late)"
  ],
  "container": "17911898583378916",
- "updated": "2026-12-03T21:04:23Z"
+ "updated": "2026-12-03T21:04:34Z",
+ "media_id": "18084879716721052",
+ "permalink": "https://www.instagram.com/reel/DggDPZYM7u7/",
+ "published_at": "2026-12-03T21:04:34Z"
 }
