@@ -12,11 +12,15 @@
   "sltu--campaign-waterloo-e01-return--ig--1.mp4.enc",
   "sltu--campaign-waterloo-e01-return--ig--2.mp4.enc"
  ],
- "status": "publishing",
+ "status": "published",
  "created": "2026-12-01T22:55:54Z",
  "log": [
-  "2026-12-03T21:04:06Z uploaded sltu--campaign-waterloo-e01-return--ig--0.mp4.enc"
+  "2026-12-03T21:04:06Z uploaded sltu--campaign-waterloo-e01-return--ig--0.mp4.enc",
+  "2026-12-03T21:04:49Z published https://www.instagram.com/reel/DggDSoZMTs7/ (125 min late)"
  ],
  "container": "17921437152268724",
- "updated": "2026-12-03T21:04:39Z"
+ "updated": "2026-12-03T21:04:49Z",
+ "media_id": "17994602474859789",
+ "permalink": "https://www.instagram.com/reel/DggDSoZMTs7/",
+ "published_at": "2026-12-03T21:04:49Z"
 }
