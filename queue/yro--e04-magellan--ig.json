@@ -12,11 +12,11 @@
   "yro--e04-magellan--ig--1.mp4.enc",
   "yro--e04-magellan--ig--2.mp4.enc"
  ],
- "status": "prepared",
+ "status": "publishing",
  "created": "2026-12-01T23:10:37Z",
  "log": [
   "2026-12-03T21:03:07Z uploaded yro--e04-magellan--ig--0.mp4.enc"
  ],
  "container": "17911898547378916",
- "updated": "2026-12-03T21:03:07Z"
+ "updated": "2026-12-03T21:04:07Z"
 }
