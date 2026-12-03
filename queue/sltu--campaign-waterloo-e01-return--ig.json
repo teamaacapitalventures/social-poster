@@ -12,6 +12,11 @@
   "sltu--campaign-waterloo-e01-return--ig--1.mp4.enc",
   "sltu--campaign-waterloo-e01-return--ig--2.mp4.enc"
  ],
- "status": "pending",
- "created": "2026-12-01T22:55:54Z"
+ "status": "prepared",
+ "created": "2026-12-01T22:55:54Z",
+ "log": [
+  "2026-12-03T21:04:06Z uploaded sltu--campaign-waterloo-e01-return--ig--0.mp4.enc"
+ ],
+ "container": "17921437152268724",
+ "updated": "2026-12-03T21:04:06Z"
 }
