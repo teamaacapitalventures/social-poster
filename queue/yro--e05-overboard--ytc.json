@@ -6,6 +6,12 @@
  "video_id": "znATtSzDCHA",
  "publish_at": "2026-12-03T17:00:00Z",
  "text": "Of 204 US commercial fishermen who died after falling overboard (2000-2016), none was wearing a flotation device (CDC MMWR, 2018).",
- "status": "pending",
- "created": "2026-12-01T23:06:18Z"
+ "status": "published",
+ "created": "2026-12-01T23:06:18Z",
+ "comment_id": "Ugwx15vqbxwiWwJBa3t4AaABAg",
+ "published_at": "2026-12-03T21:04:37Z",
+ "log": [
+  "2026-12-03T21:04:37Z comment posted (Ugwx15vqbxwiWwJBa3t4AaABAg); pin it by hand"
+ ],
+ "updated": "2026-12-03T21:04:37Z"
 }
