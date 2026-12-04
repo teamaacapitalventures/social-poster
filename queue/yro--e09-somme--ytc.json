@@ -6,14 +6,15 @@
  "video_id": "plXk8U79hCc",
  "publish_at": "2026-12-04T17:00:00Z",
  "text": "57,470 British casualties on 1 July 1916, 19,240 of them killed (IWM). Only 68 of about 800 Newfoundlanders answered roll call the next morning.",
- "status": "pending",
+ "status": "failed",
  "created": "2026-12-01T23:06:58Z",
- "tries": 3,
- "retry_after": "2026-12-04T22:01:28Z",
+ "tries": 4,
+ "retry_after": "2026-12-04T22:31:25Z",
  "log": [
   "2026-12-04T19:27:53Z try 1 failed: YouTube sign-in refresh failed (400): {\n  \"error\": \"invalid_grant\",\n  \"error_description\": \"Token has been expired or revoked.\"\n}",
   "2026-12-04T21:41:14Z try 2 failed: YouTube sign-in refresh failed (400): {\n  \"error\": \"invalid_grant\",\n  \"error_description\": \"Token has been expired or revoked.\"\n}",
-  "2026-12-04T21:56:28Z try 3 failed: YouTube sign-in refresh failed (400): {\n  \"error\": \"invalid_grant\",\n  \"error_description\": \"Token has been expired or revoked.\"\n}"
+  "2026-12-04T21:56:28Z try 3 failed: YouTube sign-in refresh failed (400): {\n  \"error\": \"invalid_grant\",\n  \"error_description\": \"Token has been expired or revoked.\"\n}",
+  "2026-12-04T22:26:25Z try 4 failed: YouTube sign-in refresh failed (400): {\n  \"error\": \"invalid_grant\",\n  \"error_description\": \"Token has been expired or revoked.\"\n}"
  ],
- "updated": "2026-12-04T21:56:28Z"
+ "updated": "2026-12-04T22:26:25Z"
 }
