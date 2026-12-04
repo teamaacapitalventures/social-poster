@@ -6,14 +6,15 @@
  "video_id": "Dux-nf_nbos",
  "publish_at": "2026-12-04T12:00:00Z",
  "text": "Scientists put the global average at about 1 in 1,000 hatchlings reaching adulthood, ranging from 1 in 400 to 1 in 2,000 by population (Hays et al. 2026, via ARCHELON).",
- "status": "pending",
+ "status": "failed",
  "created": "2026-12-01T23:08:39Z",
- "tries": 3,
- "retry_after": "2026-12-04T21:46:13Z",
+ "tries": 4,
+ "retry_after": "2026-12-04T22:01:27Z",
  "log": [
   "2026-12-04T12:00:45Z try 1 failed: YouTube sign-in refresh failed (400): {\n  \"error\": \"invalid_grant\",\n  \"error_description\": \"Token has been expired or revoked.\"\n}",
   "2026-12-04T19:27:36Z try 2 failed: YouTube sign-in refresh failed (400): {\n  \"error\": \"invalid_grant\",\n  \"error_description\": \"Token has been expired or revoked.\"\n}",
-  "2026-12-04T21:41:13Z try 3 failed: YouTube sign-in refresh failed (400): {\n  \"error\": \"invalid_grant\",\n  \"error_description\": \"Token has been expired or revoked.\"\n}"
+  "2026-12-04T21:41:13Z try 3 failed: YouTube sign-in refresh failed (400): {\n  \"error\": \"invalid_grant\",\n  \"error_description\": \"Token has been expired or revoked.\"\n}",
+  "2026-12-04T21:56:27Z try 4 failed: YouTube sign-in refresh failed (400): {\n  \"error\": \"invalid_grant\",\n  \"error_description\": \"Token has been expired or revoked.\"\n}"
  ],
- "updated": "2026-12-04T21:41:13Z"
+ "updated": "2026-12-04T21:56:27Z"
 }
