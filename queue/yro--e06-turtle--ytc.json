@@ -8,11 +8,12 @@
  "text": "Scientists put the global average at about 1 in 1,000 hatchlings reaching adulthood, ranging from 1 in 400 to 1 in 2,000 by population (Hays et al. 2026, via ARCHELON).",
  "status": "pending",
  "created": "2026-12-01T23:08:39Z",
- "tries": 2,
- "retry_after": "2026-12-04T19:32:36Z",
+ "tries": 3,
+ "retry_after": "2026-12-04T21:46:13Z",
  "log": [
   "2026-12-04T12:00:45Z try 1 failed: YouTube sign-in refresh failed (400): {\n  \"error\": \"invalid_grant\",\n  \"error_description\": \"Token has been expired or revoked.\"\n}",
-  "2026-12-04T19:27:36Z try 2 failed: YouTube sign-in refresh failed (400): {\n  \"error\": \"invalid_grant\",\n  \"error_description\": \"Token has been expired or revoked.\"\n}"
+  "2026-12-04T19:27:36Z try 2 failed: YouTube sign-in refresh failed (400): {\n  \"error\": \"invalid_grant\",\n  \"error_description\": \"Token has been expired or revoked.\"\n}",
+  "2026-12-04T21:41:13Z try 3 failed: YouTube sign-in refresh failed (400): {\n  \"error\": \"invalid_grant\",\n  \"error_description\": \"Token has been expired or revoked.\"\n}"
  ],
- "updated": "2026-12-04T19:27:36Z"
+ "updated": "2026-12-04T21:41:13Z"
 }
