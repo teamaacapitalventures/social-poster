@@ -12,12 +12,16 @@
   "yro--e09-somme--ig--1.mp4.enc",
   "yro--e09-somme--ig--2.mp4.enc"
  ],
- "status": "publishing",
+ "status": "published",
  "created": "2026-12-01T23:07:40Z",
  "log": [
   "2026-12-04T19:26:03Z Instagram couldn't process yro--e09-somme--ig--0.mp4.enc in time; trying the next size",
-  "2026-12-04T19:26:30Z uploaded yro--e09-somme--ig--1.mp4.enc"
+  "2026-12-04T19:26:30Z uploaded yro--e09-somme--ig--1.mp4.enc",
+  "2026-12-04T19:27:49Z published https://www.instagram.com/reel/Dgic6hezC9T/ (148 min late)"
  ],
  "container": "17912159919378916",
- "updated": "2026-12-04T19:27:38Z"
+ "updated": "2026-12-04T19:27:49Z",
+ "media_id": "18019241348969102",
+ "permalink": "https://www.instagram.com/reel/Dgic6hezC9T/",
+ "published_at": "2026-12-04T19:27:49Z"
 }
