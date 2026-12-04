@@ -12,11 +12,15 @@
   "yro--e06-turtle--ig--1.mp4.enc",
   "yro--e06-turtle--ig--2.mp4.enc"
  ],
- "status": "publishing",
+ "status": "published",
  "created": "2026-12-01T23:09:37Z",
  "log": [
-  "2026-12-04T10:36:27Z uploaded yro--e06-turtle--ig--0.mp4.enc"
+  "2026-12-04T10:36:27Z uploaded yro--e06-turtle--ig--0.mp4.enc",
+  "2026-12-04T12:00:13Z published https://www.instagram.com/reel/DghgQvchxLJ/"
  ],
  "container": "17912034513378916",
- "updated": "2026-12-04T12:00:00Z"
+ "updated": "2026-12-04T12:00:13Z",
+ "media_id": "18127754209935557",
+ "permalink": "https://www.instagram.com/reel/DghgQvchxLJ/",
+ "published_at": "2026-12-04T12:00:13Z"
 }
