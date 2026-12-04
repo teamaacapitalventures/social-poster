@@ -12,12 +12,12 @@
   "sltu--you-command-04-gaugamela--ig--1.mp4.enc",
   "sltu--you-command-04-gaugamela--ig--2.mp4.enc"
  ],
- "status": "prepared",
+ "status": "publishing",
  "created": "2026-12-01T22:57:01Z",
  "log": [
   "2026-12-04T19:27:08Z Instagram couldn't process sltu--you-command-04-gaugamela--ig--0.mp4.enc in time; trying the next size",
   "2026-12-04T19:27:35Z uploaded sltu--you-command-04-gaugamela--ig--1.mp4.enc"
  ],
  "container": "17921610849268724",
- "updated": "2026-12-04T19:27:35Z"
+ "updated": "2026-12-04T19:27:54Z"
 }
