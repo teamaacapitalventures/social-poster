@@ -8,10 +8,11 @@
  "text": "57,470 British casualties on 1 July 1916, 19,240 of them killed (IWM). Only 68 of about 800 Newfoundlanders answered roll call the next morning.",
  "status": "pending",
  "created": "2026-12-01T23:06:58Z",
- "tries": 1,
- "retry_after": "2026-12-04T19:32:53Z",
+ "tries": 2,
+ "retry_after": "2026-12-04T21:46:14Z",
  "log": [
-  "2026-12-04T19:27:53Z try 1 failed: YouTube sign-in refresh failed (400): {\n  \"error\": \"invalid_grant\",\n  \"error_description\": \"Token has been expired or revoked.\"\n}"
+  "2026-12-04T19:27:53Z try 1 failed: YouTube sign-in refresh failed (400): {\n  \"error\": \"invalid_grant\",\n  \"error_description\": \"Token has been expired or revoked.\"\n}",
+  "2026-12-04T21:41:14Z try 2 failed: YouTube sign-in refresh failed (400): {\n  \"error\": \"invalid_grant\",\n  \"error_description\": \"Token has been expired or revoked.\"\n}"
  ],
- "updated": "2026-12-04T19:27:53Z"
+ "updated": "2026-12-04T21:41:14Z"
 }
