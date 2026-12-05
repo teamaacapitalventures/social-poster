@@ -12,11 +12,15 @@
   "yro--e08-appendicitis-1700--ig--1.mp4.enc",
   "yro--e08-appendicitis-1700--ig--2.mp4.enc"
  ],
- "status": "publishing",
+ "status": "published",
  "created": "2026-12-01T23:29:00Z",
  "log": [
-  "2026-12-05T10:30:05Z uploaded yro--e08-appendicitis-1700--ig--0.mp4.enc"
+  "2026-12-05T10:30:05Z uploaded yro--e08-appendicitis-1700--ig--0.mp4.enc",
+  "2026-12-05T12:00:09Z published https://www.instagram.com/reel/DgkEUWLqBvx/"
  ],
  "container": "17912310858378916",
- "updated": "2026-12-05T12:00:00Z"
+ "updated": "2026-12-05T12:00:09Z",
+ "media_id": "18024825002958665",
+ "permalink": "https://www.instagram.com/reel/DgkEUWLqBvx/",
+ "published_at": "2026-12-05T12:00:09Z"
 }
