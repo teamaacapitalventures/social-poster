@@ -7,5 +7,11 @@
  "publish_at": "2026-12-05T12:00:00Z",
  "text": "Nobody counted deaths from appendicitis in 1700, so the meter shows '?'. Today, under 0.1% of non-gangrenous cases are fatal in rich countries (WSES 2020).",
  "status": "pending",
- "created": "2026-12-01T23:27:36Z"
+ "created": "2026-12-01T23:27:36Z",
+ "tries": 1,
+ "retry_after": "2026-12-05T12:05:45Z",
+ "log": [
+  "2026-12-05T12:00:45Z try 1 failed: YouTube sign-in refresh failed (400): {\n  \"error\": \"invalid_grant\",\n  \"error_description\": \"Token has been expired or revoked.\"\n}"
+ ],
+ "updated": "2026-12-05T12:00:45Z"
 }
