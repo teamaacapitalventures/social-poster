@@ -12,6 +12,13 @@
   "sltu--you-command-05-cowpens--ig--1.mp4.enc",
   "sltu--you-command-05-cowpens--ig--2.mp4.enc"
  ],
- "status": "pending",
- "created": "2026-12-01T22:57:49Z"
+ "status": "prepared",
+ "created": "2026-12-01T22:57:49Z",
+ "log": [
+  "2026-12-05T16:27:03Z Instagram couldn't process sltu--you-command-05-cowpens--ig--0.mp4.enc in time; trying the next size",
+  "2026-12-05T16:27:41Z Instagram couldn't process sltu--you-command-05-cowpens--ig--1.mp4.enc in time; trying the next size",
+  "2026-12-05T16:28:11Z uploaded sltu--you-command-05-cowpens--ig--2.mp4.enc"
+ ],
+ "container": "17921783886268724",
+ "updated": "2026-12-05T16:28:11Z"
 }
