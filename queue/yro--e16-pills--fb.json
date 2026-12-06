@@ -10,6 +10,10 @@
  "assets": [
   "yro--e16-pills--fb--0.mp4.enc"
  ],
- "status": "pending",
- "created": "2026-12-06T18:00:00Z"
+ "status": "cancelled",
+ "created": "2026-12-06T18:00:00Z",
+ "log": [
+  "2026-12-06T22:46:14Z cancelled: The Farmhouse series is archived; the channel continues with Day Zero"
+ ],
+ "updated": "2026-12-06T22:46:14Z"
 }

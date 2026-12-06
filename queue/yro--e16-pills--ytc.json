@@ -6,6 +6,10 @@
  "video_id": "ONaT-6-a1CA",
  "publish_at": "2026-12-07T17:00:00Z",
  "text": "Your move. Comment a letter, or Z and your own plan. The plan with the most support (people who suggest it, plus likes) is what happens in Episode 6. We'll run it through our simulation and shout out whoever suggested it. Voting closes in 48 hours. The odds in our videos come from our own simulation (SIM), not real statistics; the assumptions are in the description.",
- "status": "pending",
- "created": "2026-12-06T17:59:06Z"
+ "status": "cancelled",
+ "created": "2026-12-06T17:59:06Z",
+ "log": [
+  "2026-12-06T22:46:14Z cancelled: The Farmhouse series is archived; the channel continues with Day Zero"
+ ],
+ "updated": "2026-12-06T22:46:14Z"
 }
