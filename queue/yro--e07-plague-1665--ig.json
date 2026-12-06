@@ -12,11 +12,15 @@
   "yro--e07-plague-1665--ig--1.mp4.enc",
   "yro--e07-plague-1665--ig--2.mp4.enc"
  ],
- "status": "publishing",
+ "status": "published",
  "created": "2026-12-01T23:31:36Z",
  "log": [
-  "2026-12-06T09:53:53Z uploaded yro--e07-plague-1665--ig--0.mp4.enc"
+  "2026-12-06T09:53:53Z uploaded yro--e07-plague-1665--ig--0.mp4.enc",
+  "2026-12-06T12:00:13Z published https://www.instagram.com/reel/Dgmk97OAFS_/"
  ],
  "container": "17912588880378916",
- "updated": "2026-12-06T12:00:00Z"
+ "updated": "2026-12-06T12:00:13Z",
+ "media_id": "18132428500880434",
+ "permalink": "https://www.instagram.com/reel/Dgmk97OAFS_/",
+ "published_at": "2026-12-06T12:00:13Z"
 }
