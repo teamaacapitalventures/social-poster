@@ -6,14 +6,15 @@
  "video_id": "-r67OICQ9jg",
  "publish_at": "2026-12-06T17:00:00Z",
  "text": "Which would you have picked: A, B or C? Comment your letter.",
- "status": "pending",
+ "status": "failed",
  "created": "2026-12-02T21:37:12Z",
- "tries": 3,
- "retry_after": "2026-12-06T17:15:51Z",
+ "tries": 4,
+ "retry_after": "2026-12-06T17:20:55Z",
  "log": [
   "2026-12-06T17:00:45Z try 1 failed: YouTube sign-in refresh failed (400): {\n  \"error\": \"invalid_grant\",\n  \"error_description\": \"Token has been expired or revoked.\"\n}",
   "2026-12-06T17:05:48Z try 2 failed: YouTube sign-in refresh failed (400): {\n  \"error\": \"invalid_grant\",\n  \"error_description\": \"Token has been expired or revoked.\"\n}",
-  "2026-12-06T17:10:51Z try 3 failed: YouTube sign-in refresh failed (400): {\n  \"error\": \"invalid_grant\",\n  \"error_description\": \"Token has been expired or revoked.\"\n}"
+  "2026-12-06T17:10:51Z try 3 failed: YouTube sign-in refresh failed (400): {\n  \"error\": \"invalid_grant\",\n  \"error_description\": \"Token has been expired or revoked.\"\n}",
+  "2026-12-06T17:15:55Z try 4 failed: YouTube sign-in refresh failed (400): {\n  \"error\": \"invalid_grant\",\n  \"error_description\": \"Token has been expired or revoked.\"\n}"
  ],
- "updated": "2026-12-06T17:10:51Z"
+ "updated": "2026-12-06T17:15:55Z"
 }
