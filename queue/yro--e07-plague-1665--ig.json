@@ -12,6 +12,11 @@
   "yro--e07-plague-1665--ig--1.mp4.enc",
   "yro--e07-plague-1665--ig--2.mp4.enc"
  ],
- "status": "pending",
- "created": "2026-12-01T23:31:36Z"
+ "status": "prepared",
+ "created": "2026-12-01T23:31:36Z",
+ "log": [
+  "2026-12-06T09:53:53Z uploaded yro--e07-plague-1665--ig--0.mp4.enc"
+ ],
+ "container": "17912588880378916",
+ "updated": "2026-12-06T09:53:53Z"
 }
