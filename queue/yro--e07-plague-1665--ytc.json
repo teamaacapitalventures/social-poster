@@ -7,5 +7,11 @@
  "publish_at": "2026-12-06T12:00:00Z",
  "text": "A: FLEE or B: STAY. The vote decides Part 2. (About one Londoner in five died, by Royal Museums Greenwich's estimate.)",
  "status": "pending",
- "created": "2026-12-01T23:30:36Z"
+ "created": "2026-12-01T23:30:36Z",
+ "tries": 1,
+ "retry_after": "2026-12-06T12:05:45Z",
+ "log": [
+  "2026-12-06T12:00:45Z try 1 failed: YouTube sign-in refresh failed (400): {\n  \"error\": \"invalid_grant\",\n  \"error_description\": \"Token has been expired or revoked.\"\n}"
+ ],
+ "updated": "2026-12-06T12:00:45Z"
 }
