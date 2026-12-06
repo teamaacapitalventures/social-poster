@@ -12,11 +12,15 @@
   "sltu--you-command-06-alesia--ig--1.mp4.enc",
   "sltu--you-command-06-alesia--ig--2.mp4.enc"
  ],
- "status": "publishing",
+ "status": "published",
  "created": "2026-12-01T22:58:47Z",
  "log": [
-  "2026-12-06T16:00:49Z uploaded sltu--you-command-06-alesia--ig--0.mp4.enc"
+  "2026-12-06T16:00:49Z uploaded sltu--you-command-06-alesia--ig--0.mp4.enc",
+  "2026-12-06T19:00:13Z published https://www.instagram.com/reel/DgnO9fBTcXg/"
  ],
  "container": "17921988972268724",
- "updated": "2026-12-06T19:00:00Z"
+ "updated": "2026-12-06T19:00:13Z",
+ "media_id": "18439113217197697",
+ "permalink": "https://www.instagram.com/reel/DgnO9fBTcXg/",
+ "published_at": "2026-12-06T19:00:13Z"
 }
