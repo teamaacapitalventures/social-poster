@@ -6,14 +6,15 @@
  "video_id": "yNaALu_kuHU",
  "publish_at": "2026-12-06T12:00:00Z",
  "text": "A: FLEE or B: STAY. The vote decides Part 2. (About one Londoner in five died, by Royal Museums Greenwich's estimate.)",
- "status": "pending",
+ "status": "failed",
  "created": "2026-12-01T23:30:36Z",
- "tries": 3,
- "retry_after": "2026-12-06T13:01:22Z",
+ "tries": 4,
+ "retry_after": "2026-12-06T13:31:15Z",
  "log": [
   "2026-12-06T12:00:45Z try 1 failed: YouTube sign-in refresh failed (400): {\n  \"error\": \"invalid_grant\",\n  \"error_description\": \"Token has been expired or revoked.\"\n}",
   "2026-12-06T12:26:24Z try 2 failed: YouTube sign-in refresh failed (400): {\n  \"error\": \"invalid_grant\",\n  \"error_description\": \"Token has been expired or revoked.\"\n}",
-  "2026-12-06T12:56:22Z try 3 failed: YouTube sign-in refresh failed (400): {\n  \"error\": \"invalid_grant\",\n  \"error_description\": \"Token has been expired or revoked.\"\n}"
+  "2026-12-06T12:56:22Z try 3 failed: YouTube sign-in refresh failed (400): {\n  \"error\": \"invalid_grant\",\n  \"error_description\": \"Token has been expired or revoked.\"\n}",
+  "2026-12-06T13:26:15Z try 4 failed: YouTube sign-in refresh failed (400): {\n  \"error\": \"invalid_grant\",\n  \"error_description\": \"Token has been expired or revoked.\"\n}"
  ],
- "updated": "2026-12-06T12:56:22Z"
+ "updated": "2026-12-06T13:26:15Z"
 }
