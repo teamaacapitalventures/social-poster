@@ -12,12 +12,12 @@
   "yro--dz02-ninety-minutes--ig--1.mp4.enc",
   "yro--dz02-ninety-minutes--ig--2.mp4.enc"
  ],
- "status": "prepared",
+ "status": "publishing",
  "created": "2026-12-07T00:49:06Z",
  "log": [
   "2026-12-08T14:27:06Z Instagram couldn't process yro--dz02-ninety-minutes--ig--0.mp4.enc in time; trying the next size",
   "2026-12-08T14:27:31Z uploaded yro--dz02-ninety-minutes--ig--1.mp4.enc"
  ],
  "container": "17913218472378916",
- "updated": "2026-12-08T14:27:31Z"
+ "updated": "2026-12-08T17:00:00Z"
 }
