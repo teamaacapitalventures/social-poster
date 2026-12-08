@@ -15,13 +15,14 @@ on:
         default: ""
 permissions:
   contents: write
+  actions: write
 concurrency:
   group: poster
   cancel-in-progress: false
 jobs:
   post:
     runs-on: ubuntu-latest
-    timeout-minutes: 240
+    timeout-minutes: 345
     steps:
       - uses: actions/checkout@v4
         with:
@@ -46,6 +47,8 @@ jobs:
           SLTU_YT: ${{ secrets.SLTU_YT }}
           YRO_META: ${{ secrets.YRO_META }}
           YRO_YT: ${{ secrets.YRO_YT }}
+          GTO_META: ${{ secrets.GTO_META }}
+          GTO_YT: ${{ secrets.GTO_YT }}
           GH_TOKEN: ${{ github.token }}
           DRY: ${{ inputs.dry || 'false' }}
           FORCE: ${{ inputs.force || 'false' }}

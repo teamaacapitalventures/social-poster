@@ -1,4 +1,5 @@
-"""Cloud poster for Someone Look This Up and Your Real Odds (runs on GitHub Actions every 10 minutes).
+"""Cloud poster for Someone Look This Up, Your Real Odds and Give the Order (runs on GitHub Actions; each run relays to
+the next while any job is open, so posting carries on while the studio PC sleeps).
 
 It does the two posting jobs that can't be handed to a platform's own scheduler, so they no longer need the studio PC
 to be switched on:
@@ -32,13 +33,17 @@ except ImportError:   # the --check step runs before packages are installed
 FMT = "%Y-%m-%dT%H:%M:%SZ"
 VERSION = "v27.0"
 WINDOW = 3 * 3600          # a run handles every job due within this window, waiting in between (GitHub's timer is unreliable)
-RUN_LIMIT = 3.6 * 3600     # stop starting new waits after this long (the job's timeout is 240 minutes)
+RUN_LIMIT = 5.3 * 3600     # stop starting new waits after this long (the job's timeout is 345 minutes)
 COMMENT_DELAY = 45         # seconds after a Short goes public before its comment is posted
 MAX_TRIES = 4
 REPO = os.environ.get("GITHUB_REPOSITORY", "")
 DRY = os.environ.get("DRY", "false").lower() == "true"
 ONLY = os.environ.get("ONLY", "").strip()
 FORCE = DRY and os.environ.get("FORCE", "false").lower() == "true"   # dry-run test: treat every open job as due
+# Relay (8 Dec 2026): GitHub's own timer skips hours, and the studio laptop sleeps, so while any job is open a normal run
+# stays up to RUN_LIMIT, checking the queue every minute, and starts the next run just before it ends. The concurrency
+# group keeps one run going; the timer and the PC's kick restart the relay if it ever breaks.
+KEEP = not DRY and not ONLY
 GH = {"Authorization": f"Bearer {os.environ.get('GH_TOKEN', '')}", "Accept": "application/vnd.github+json"}
 
 
@@ -318,6 +323,22 @@ def yt_comment(e):
 
 
 # ------------------------------------------------------------------ main loop
+def open_jobs():
+    return [e for e in load() if e.get("status") not in ("published", "failed", "cancelled")]
+
+
+def relay():
+    """Start the next run before this one ends, while any job is still open (the next one waits for this one to finish)."""
+    if not KEEP or not open_jobs():
+        return
+    ref = os.environ.get("GITHUB_REF_NAME") or "main"
+    try:
+        r = requests.post(f"https://api.github.com/repos/{REPO}/actions/workflows/post.yml/dispatches", headers=GH, json={"ref": ref}, timeout=30)
+        say(f"next run requested ({r.status_code})")
+    except Exception as err:
+        say(f"couldn't request the next run: {err}")
+
+
 def todo(window=WINDOW):
     t = now(); out = []
     for e in load():
@@ -339,7 +360,7 @@ def act_at(e):
 
 def main():
     if "--check" in sys.argv:   # cheap first step: is anything due within the window? (no packages needed)
-        print("due=" + ("true" if todo() else "false"))
+        print("due=" + ("true" if todo() or (KEEP and open_jobs()) else "false"))
         return
     subprocess.run(["git", "config", "user.name", "cloud-poster"], check=True)
     subprocess.run(["git", "config", "user.email", "41898282+github-actions[bot]@users.noreply.github.com"], check=True)
@@ -348,7 +369,9 @@ def main():
         subprocess.run(["git", "pull", "-q", "--rebase"], check=False)   # pick up jobs the PC added meanwhile
         jobs = todo()
         if not jobs:
-            say("nothing due within the window; done"); return
+            if KEEP and open_jobs() and time.time() - start < RUN_LIMIT:
+                time.sleep(60); continue
+            say("nothing due within the window; done"); relay(); return
         for e in jobs:
             if e["id"] not in said:
                 say(f"{e['id']}: due {e['publish_at']}" + (" (dry run)" if DRY else "")); said.add(e["id"])
@@ -376,10 +399,12 @@ def main():
         if FORCE:
             return
         rest = [act_at(e) for e in todo()]
-        if not rest:
-            say("all done"); return
         if time.time() - start > RUN_LIMIT:
-            say("run limit reached; the next run carries on"); return
+            say("run limit reached; the next run carries on"); relay(); return
+        if not rest:
+            if KEEP and open_jobs():
+                time.sleep(60); continue
+            say("all done"); return
         time.sleep(max(5, min(60, (min(rest) - now()).total_seconds())))
 
 
