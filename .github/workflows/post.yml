@@ -16,6 +16,7 @@ on:
 permissions:
   contents: write
   actions: write
+  issues: write
 concurrency:
   group: poster
   cancel-in-progress: false
