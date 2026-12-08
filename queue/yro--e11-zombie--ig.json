@@ -12,12 +12,12 @@
   "yro--e11-zombie--ig--1.mp4.enc",
   "yro--e11-zombie--ig--2.mp4.enc"
  ],
- "status": "prepared",
+ "status": "publishing",
  "created": "2026-12-08T15:56:27Z",
  "log": [
   "2026-12-08T15:57:41Z Instagram couldn't process yro--e11-zombie--ig--0.mp4.enc in time; trying the next size",
   "2026-12-08T15:58:07Z uploaded yro--e11-zombie--ig--1.mp4.enc"
  ],
  "container": "17913243912378916",
- "updated": "2026-12-08T15:58:07Z"
+ "updated": "2026-12-08T15:59:00Z"
 }
