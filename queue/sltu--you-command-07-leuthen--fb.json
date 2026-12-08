@@ -10,8 +10,13 @@
  "assets": [
   "sltu--you-command-07-leuthen--fb--0.mp4.enc"
  ],
- "status": "publishing",
+ "status": "published",
  "created": "2026-12-02T23:08:40Z",
  "video_id": "2971158543252421",
- "updated": "2026-12-08T18:58:52Z"
+ "updated": "2026-12-08T18:59:12Z",
+ "permalink": "https://www.facebook.com/reel/2971158543252421",
+ "published_at": "2026-12-08T18:59:12Z",
+ "log": [
+  "2026-12-08T18:59:12Z published https://www.facebook.com/reel/2971158543252421"
+ ]
 }
