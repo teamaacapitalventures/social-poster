@@ -96,6 +96,24 @@ def fail(e, err):
     if e["tries"] >= MAX_TRIES:
         e["status"] = "failed"
     save(e, "failed" if e["status"] == "failed" else f"try {e['tries']} failed")
+    if e["status"] == "failed":
+        alert(e, err)
+
+
+def alert(e, err):
+    """Open a GitHub issue for a job that has given up, so the owner gets an email at once, PC on or off (8 Dec 2026: the
+    Your Real Odds first comments failed for four days before anyone noticed). Never raises."""
+    if DRY:
+        return
+    try:
+        body = (f"**Job:** `{e['id']}`\n**Channel:** {e.get('channel')}\n**Kind:** {e.get('kind')}\n**Due:** {e.get('publish_at')} UTC\n"
+                f"**Last error:** {str(err)[:500]}\n\nRecent log:\n```\n" + "\n".join((e.get("log") or [])[-6:]) + "\n```\n"
+                "Fix the cause, then set the job back to `pending` (tries 0) in `queue/` or post it by hand. Close this issue when done.")
+        r = requests.post(f"https://api.github.com/repos/{REPO}/issues", headers=GH, timeout=30,
+                          json={"title": f"Posting failed: {e['id']}", "body": body})
+        say(f"{e['id']}: failure alert {'opened' if r.status_code < 300 else f'not opened ({r.status_code})'}")
+    except Exception as x:
+        say(f"{e['id']}: couldn't open a failure alert: {x}")
 
 
 # ------------------------------------------------------------------ secrets and media
