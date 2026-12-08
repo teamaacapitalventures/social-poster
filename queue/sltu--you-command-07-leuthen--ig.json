@@ -12,6 +12,11 @@
   "sltu--you-command-07-leuthen--ig--1.mp4.enc",
   "sltu--you-command-07-leuthen--ig--2.mp4.enc"
  ],
- "status": "pending",
- "created": "2026-12-02T23:08:27Z"
+ "status": "prepared",
+ "created": "2026-12-02T23:08:27Z",
+ "log": [
+  "2026-12-08T16:00:25Z uploaded sltu--you-command-07-leuthen--ig--0.mp4.enc"
+ ],
+ "container": "17922439941268724",
+ "updated": "2026-12-08T16:00:25Z"
 }
