@@ -12,12 +12,16 @@
   "yro--e11-zombie--ig--1.mp4.enc",
   "yro--e11-zombie--ig--2.mp4.enc"
  ],
- "status": "publishing",
+ "status": "published",
  "created": "2026-12-08T15:56:27Z",
  "log": [
   "2026-12-08T15:57:41Z Instagram couldn't process yro--e11-zombie--ig--0.mp4.enc in time; trying the next size",
-  "2026-12-08T15:58:07Z uploaded yro--e11-zombie--ig--1.mp4.enc"
+  "2026-12-08T15:58:07Z uploaded yro--e11-zombie--ig--1.mp4.enc",
+  "2026-12-08T15:59:10Z published https://www.instagram.com/reel/DgsYP4vhn3M/"
  ],
  "container": "17913243912378916",
- "updated": "2026-12-08T15:59:00Z"
+ "updated": "2026-12-08T15:59:10Z",
+ "media_id": "18115778840243848",
+ "permalink": "https://www.instagram.com/reel/DgsYP4vhn3M/",
+ "published_at": "2026-12-08T15:59:10Z"
 }
