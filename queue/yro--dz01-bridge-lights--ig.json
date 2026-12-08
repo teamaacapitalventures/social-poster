@@ -12,6 +12,12 @@
   "yro--dz01-bridge-lights--ig--1.mp4.enc",
   "yro--dz01-bridge-lights--ig--2.mp4.enc"
  ],
- "status": "pending",
- "created": "2026-12-08T15:32:08Z"
+ "status": "prepared",
+ "created": "2026-12-08T15:32:08Z",
+ "log": [
+  "2026-12-08T15:33:33Z Instagram couldn't process yro--dz01-bridge-lights--ig--0.mp4.enc in time; trying the next size",
+  "2026-12-08T15:33:57Z uploaded yro--dz01-bridge-lights--ig--1.mp4.enc"
+ ],
+ "container": "17913239619378916",
+ "updated": "2026-12-08T15:33:57Z"
 }
