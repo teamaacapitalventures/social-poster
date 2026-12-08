@@ -3,8 +3,8 @@
  "channel": "yro",
  "kind": "ig_reel",
  "slug": "dz01-bridge-lights",
- "publish_at": "2026-12-02T17:00:00Z",
- "caption": "The dead reached your town an hour ago and you're alone in a flat. What would you do tonight?\n\nFictional scenario. Every percentage is our own simulation, not a measured statistic. Animated with code; narration voice generated with AI.\n\n#zombieapocalypse #zombies #survival #strategy #yourrealodds",
+ "publish_at": "2026-12-08T16:00:00Z",
+ "caption": "Day Zero, Episode 1: the dead reached your town an hour ago and you're alone in a flat. What would you do tonight?\n\nThe vote on this one has closed: the comments chose to go dark and lock up. Episode 2 is out today at 17:00 UK and opens on what happened next.\n\nFictional scenario. Every percentage is our own simulation, not a measured statistic. Animated with code; narration voice generated with AI.\n\n#zombieapocalypse #zombies #survival #strategy #yourrealodds #dayzero",
  "cover_url": null,
  "first_comment": null,
  "assets": [
@@ -12,19 +12,6 @@
   "yro--dz01-bridge-lights--ig--1.mp4.enc",
   "yro--dz01-bridge-lights--ig--2.mp4.enc"
  ],
- "status": "published",
- "created": "2026-12-01T23:08:37Z",
- "log": [
-  "2026-12-01T23:11:34Z uploaded yro--dz01-bridge-lights--ig--0.mp4.enc",
-  "2026-12-01T23:11:35Z dry run: processed and ready; not published",
-  "2026-12-01T23:15Z reset to pending after the dry test, so the real run uploads fresh before its slot",
-  "2026-12-02T18:03:41Z Instagram couldn't process yro--dz01-bridge-lights--ig--0.mp4.enc in time; trying the next size",
-  "2026-12-02T18:04:04Z uploaded yro--dz01-bridge-lights--ig--1.mp4.enc",
-  "2026-12-02T18:04:17Z published https://www.instagram.com/reel/DgdJ5Sap_ex/ (64 min late)"
- ],
- "updated": "2026-12-02T18:04:17Z",
- "container": "17911609944378916",
- "media_id": "18195105739410133",
- "permalink": "https://www.instagram.com/reel/DgdJ5Sap_ex/",
- "published_at": "2026-12-02T18:04:17Z"
+ "status": "pending",
+ "created": "2026-12-08T15:32:08Z"
 }
