@@ -12,11 +12,15 @@
   "sltu--you-command-07-leuthen--ig--1.mp4.enc",
   "sltu--you-command-07-leuthen--ig--2.mp4.enc"
  ],
- "status": "publishing",
+ "status": "published",
  "created": "2026-12-02T23:08:27Z",
  "log": [
-  "2026-12-08T16:00:25Z uploaded sltu--you-command-07-leuthen--ig--0.mp4.enc"
+  "2026-12-08T16:00:25Z uploaded sltu--you-command-07-leuthen--ig--0.mp4.enc",
+  "2026-12-08T19:00:12Z published https://www.instagram.com/reel/DgsYgxoxUaU/"
  ],
  "container": "17922439941268724",
- "updated": "2026-12-08T19:00:00Z"
+ "updated": "2026-12-08T19:00:12Z",
+ "media_id": "18119723468024668",
+ "permalink": "https://www.instagram.com/reel/DgsYgxoxUaU/",
+ "published_at": "2026-12-08T19:00:12Z"
 }
