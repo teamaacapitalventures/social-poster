@@ -1,0 +1,17 @@
+{
+ "id": "yro--e11-zombie--ig",
+ "channel": "yro",
+ "kind": "ig_reel",
+ "slug": "e11-zombie",
+ "publish_at": "2026-12-08T15:59:00Z",
+ "caption": "Could you survive a zombie apocalypse? Cornell scientists ran the outbreak on the real US census map 🧟\n\nWhere would you wait it out: the city, or somewhere empty? Send this to the friend who'd head for the hills.\n\nThe numbers come from a published outbreak model (Alemi et al., Cornell, 2015) with fighting odds fitted to zombie films. Animated with code; narration voice generated with AI.\n\n#zombieapocalypse #zombies #survival #science #yourrealodds",
+ "cover_url": null,
+ "first_comment": null,
+ "assets": [
+  "yro--e11-zombie--ig--0.mp4.enc",
+  "yro--e11-zombie--ig--1.mp4.enc",
+  "yro--e11-zombie--ig--2.mp4.enc"
+ ],
+ "status": "pending",
+ "created": "2026-12-08T15:56:27Z"
+}
