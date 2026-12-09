@@ -10,6 +10,8 @@
  "assets": [
   "yro--bft01-four-bunks-v2--fb--0.mp4.enc"
  ],
- "status": "pending",
- "created": "2026-12-09T14:03:53Z"
+ "status": "publishing",
+ "created": "2026-12-09T14:03:53Z",
+ "video_id": "2579924155852883",
+ "updated": "2026-12-09T14:38:51Z"
 }
