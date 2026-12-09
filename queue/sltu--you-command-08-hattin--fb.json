@@ -10,8 +10,13 @@
  "assets": [
   "sltu--you-command-08-hattin--fb--0.mp4.enc"
  ],
- "status": "publishing",
+ "status": "published",
  "created": "2026-12-02T23:32:55Z",
  "video_id": "3065132707172288",
- "updated": "2026-12-09T18:58:51Z"
+ "updated": "2026-12-09T18:59:27Z",
+ "permalink": "https://www.facebook.com/reel/3065132707172288",
+ "published_at": "2026-12-09T18:59:27Z",
+ "log": [
+  "2026-12-09T18:59:27Z published https://www.facebook.com/reel/3065132707172288"
+ ]
 }
