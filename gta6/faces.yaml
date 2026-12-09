@@ -1,0 +1,8 @@
+# Face bubble: where each Twitch streamer's face sits in their stream, as [x, y, w, h] fractions of the 16:9
+# frame (a square-ish box around head and shoulders). Every Short from them shows that area as a round bubble in
+# the top-left corner. Streamers not listed here get no bubble. A face_box in creators.yaml overrides this.
+# To find a box: gta6 facecam <one of their clips> --box x,y,w,h   (draws it on a frame so you can check)
+# Streamers sometimes move their camera: if a bubble shows the wrong thing, re-measure and update the line.
+
+jynxzi: [0.052, 0.366, 0.151, 0.269]      # measured Nov 18, 2026 from his GTA 6 stream
+kaicenat: [0.050, 0.396, 0.115, 0.204]    # measured Nov 18, 2026 from his GTA 6 stream

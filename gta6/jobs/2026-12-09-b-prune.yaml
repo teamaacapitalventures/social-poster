@@ -1,0 +1,4 @@
+# Delete the channel's Shorts with 10 views or fewer after a day (asked for on 9 Dec).
+command: prune
+args: ["--max-views", "10", "--older-than", "24", "--yes"]
+not_after: "2026-12-16T00:00:00+00:00"
