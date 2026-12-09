@@ -95,19 +95,25 @@ def candidates(db) -> list[dict]:
     return [json.loads(r["value"]) for r in db.q("SELECT value FROM kv WHERE key LIKE 'tclip:%'")]
 
 
+def _max_age(s) -> float:
+    """Seconds: a day (twitch_clips.max_age_hours). A test run (dry_run) looks at the past week, so there's
+    something to make even on a quiet day; it saves nothing."""
+    return float(s.c("twitch_clips.max_age_hours", 24)) * 3600 if s.mode == "live" else 7 * 86400
+
+
 def scan(s, db) -> int:
     """New Twitch clips of every streamer from the last day. Each is remembered (kv tclip:<id>) with its views and
     game; only clips with enough views are looked up in full (to read the game)."""
     min_views = int(s.c("cloud.min_clip_views", 150))
     per = int(s.c("cloud.clips_per_streamer", 20))
-    max_age = float(s.c("twitch_clips.max_age_hours", 24)) * 3600
+    max_age = _max_age(s)
     found = 0
     for creator in s.creators:
         login = creator.twitch_login
         if not login:
             continue
         listing = _ytdlp("--flat-playlist", "--playlist-end", str(per),
-                         f"https://www.twitch.tv/{login}/clips?filter=clips&range=24hr", timeout=120)
+                         f"https://www.twitch.tv/{login}/clips?filter=clips&range={'24hr' if s.mode == 'live' else '7d'}", timeout=120)
         for e in listing.get("entries") or []:
             views, ts = int(e.get("view_count") or 0), float(e.get("timestamp") or 0)
             if views < min_views or not ts or time.time() - ts > max_age or float(e.get("duration") or 0) < 8:
@@ -138,7 +144,7 @@ def scan(s, db) -> int:
                 break
     # forget clips older than 3 days
     for r in recs:
-        if time.time() - float(r["ts"]) > 3 * 86400:
+        if time.time() - float(r["ts"]) > max(3 * 86400, max_age):
             db.x("DELETE FROM kv WHERE key=?", f"tclip:{r['id']}")
     db.event("cloud.scan", msg=f"{found} new Twitch clip(s) with {min_views}+ views; "
              f"{sum(1 for r in candidates(db) if r['status'] == 'new' and r['game'] == GAME)} GTA 6 clip(s) waiting")
@@ -149,7 +155,7 @@ def ranked(s, db) -> list[dict]:
     """Waiting GTA 6 clips, best first: views score x the streamer's weight (learn.py)."""
     from . import learn
     favour = learn.weights(s, db)
-    max_age = float(s.c("twitch_clips.max_age_hours", 24)) * 3600
+    max_age = _max_age(s)
     ok = [r for r in candidates(db) if r["status"] == "new" and r["game"] == GAME
           and time.time() - float(r["ts"]) <= max_age and s.creator(r["creator"])]
     for r in ok:
