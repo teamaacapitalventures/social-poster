@@ -12,6 +12,7 @@
   "sltu--you-command-09-tannenberg--ig--1.mp4.enc",
   "sltu--you-command-09-tannenberg--ig--2.mp4.enc"
  ],
- "status": "pending",
+ "status": "cancelled",
+ "paused_by_channel": true,
  "created": "2026-12-02T23:35:18Z"
 }

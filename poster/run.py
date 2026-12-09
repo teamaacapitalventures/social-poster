@@ -31,7 +31,9 @@ except ImportError:   # the --check step runs before packages are installed
     requests = None
 
 FMT = "%Y-%m-%dT%H:%M:%SZ"
-VERSION = "v27.0"
+VERSION = "v27.1"
+# Channel hold: leave the other channels enabled.
+PAUSED_CHANNELS = {"sltu"}
 WINDOW = 3 * 3600          # a run handles every job due within this window, waiting in between (GitHub's timer is unreliable)
 RUN_LIMIT = 5.3 * 3600     # stop starting new waits after this long (the job's timeout is 345 minutes)
 COMMENT_DELAY = 45         # seconds after a Short goes public before its comment is posted
@@ -341,8 +343,12 @@ def yt_comment(e):
 
 
 # ------------------------------------------------------------------ main loop
+def is_open(e):
+    return e.get("channel") not in PAUSED_CHANNELS and e.get("status") not in ("published", "failed", "cancelled")
+
+
 def open_jobs():
-    return [e for e in load() if e.get("status") not in ("published", "failed", "cancelled")]
+    return [e for e in load() if is_open(e)]
 
 
 def relay():
@@ -362,7 +368,7 @@ def todo(window=WINDOW):
     for e in load():
         if ONLY and e["id"] != ONLY:
             continue
-        if e.get("status") in ("published", "failed", "cancelled"):
+        if not is_open(e):
             continue
         if e.get("retry_after") and not FORCE and dt.datetime.strptime(e["retry_after"], FMT).replace(tzinfo=dt.timezone.utc) > t:
             continue

@@ -10,6 +10,7 @@
  "assets": [
   "sltu--you-command-09-tannenberg--fb--0.mp4.enc"
  ],
- "status": "pending",
+ "status": "cancelled",
+ "paused_by_channel": true,
  "created": "2026-12-02T23:35:31Z"
 }
