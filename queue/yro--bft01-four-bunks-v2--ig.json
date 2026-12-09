@@ -12,11 +12,15 @@
   "yro--bft01-four-bunks-v2--ig--1.mp4.enc",
   "yro--bft01-four-bunks-v2--ig--2.mp4.enc"
  ],
- "status": "publishing",
+ "status": "published",
  "created": "2026-12-09T14:03:45Z",
  "log": [
-  "2026-12-09T14:04:51Z uploaded yro--bft01-four-bunks-v2--ig--0.mp4.enc"
+  "2026-12-09T14:04:51Z uploaded yro--bft01-four-bunks-v2--ig--0.mp4.enc",
+  "2026-12-09T14:40:12Z published https://www.instagram.com/reel/DguwFMwhHxp/"
  ],
  "container": "17913498432378916",
- "updated": "2026-12-09T14:40:00Z"
+ "updated": "2026-12-09T14:40:12Z",
+ "media_id": "17965747433997697",
+ "permalink": "https://www.instagram.com/reel/DguwFMwhHxp/",
+ "published_at": "2026-12-09T14:40:12Z"
 }
