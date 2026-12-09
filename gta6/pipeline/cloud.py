@@ -40,7 +40,17 @@ def load_secrets(data_dir: Path, secrets_dir: Path, creators_path: Path) -> None
     if not raw:
         print("[warn] no GTA6_SECRETS: nothing can be posted (see gta6/CLOUD.md)", flush=True)
         return
-    sec = json.loads(raw)
+    try:
+        sec = json.loads(raw)
+        assert isinstance(sec, dict) and sec.get("youtube_token")
+    except (json.JSONDecodeError, AssertionError):
+        # Never show the value: only whether it looks like what the Mac's move-to-cloud copies
+        print(f"::error::The GTA6_SECRETS secret isn't what move-to-cloud copies ({len(raw)} characters; it "
+              f"{'starts' if raw.lstrip().startswith('{') else 'does not start'} with {{ and "
+              f"{'has' if 'youtube_token' in raw else 'has no'} YouTube sign-in in it). On the Mac run "
+              "`bash ~/ClipBot/code/mac/start-on-mac.sh move-to-cloud` again and paste it as the secret's new value.",
+              flush=True)
+        sys.exit(1)
     token = sec.get("youtube_token")
     if isinstance(token, str):
         token = json.loads(token)
