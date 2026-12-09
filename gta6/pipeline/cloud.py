@@ -270,6 +270,8 @@ def bootstrap(s, db) -> None:
     run (anything posted from elsewhere, e.g. the Mac before it stopped). So the daily cap, the 90-minute gap and
     the streamer ranking carry on from where the Mac left off."""
     from . import google_auth, learn
+    from .publish import youtube as yt_publish
+    yt_publish.verify_channel(s)                        # never read or post on any channel but ours
     full = not db.get("cloud:bootstrapped")
     yt = google_auth.youtube(s)
     ch = yt.channels().list(part="contentDetails", mine=True).execute()["items"][0]

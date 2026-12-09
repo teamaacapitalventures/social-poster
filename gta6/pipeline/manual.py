@@ -187,10 +187,10 @@ def post_clip(s, target: str, schedule: bool = False, dry: bool = False) -> int:
     if not has_face(s, db, clip["id"]):
         say("This Short has no streamer face in the corner, so it won't be posted.")
         return 1
+    youtube.verify_channel(s)                        # (a dry run checks the sign-in is for the right channel too)
     if dry:
         say(f"Dry run: the Short is made and passed the checks, not posted: \"{clip['title']}\" {clip['path']}")
         return 0
-    youtube.verify_channel(s)
     publish_at = None
     if schedule:
         from .schedule import next_slot
