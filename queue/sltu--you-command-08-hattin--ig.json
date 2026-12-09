@@ -12,11 +12,15 @@
   "sltu--you-command-08-hattin--ig--1.mp4.enc",
   "sltu--you-command-08-hattin--ig--2.mp4.enc"
  ],
- "status": "publishing",
+ "status": "published",
  "created": "2026-12-02T23:32:43Z",
  "log": [
-  "2026-12-09T16:00:46Z uploaded sltu--you-command-08-hattin--ig--0.mp4.enc"
+  "2026-12-09T16:00:46Z uploaded sltu--you-command-08-hattin--ig--0.mp4.enc",
+  "2026-12-09T19:00:13Z published https://www.instagram.com/reel/Dgu9WOFBcrc/"
  ],
  "container": "17922666834268724",
- "updated": "2026-12-09T19:00:00Z"
+ "updated": "2026-12-09T19:00:13Z",
+ "media_id": "18020228435994753",
+ "permalink": "https://www.instagram.com/reel/Dgu9WOFBcrc/",
+ "published_at": "2026-12-09T19:00:13Z"
 }
