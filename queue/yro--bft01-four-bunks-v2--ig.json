@@ -12,6 +12,11 @@
   "yro--bft01-four-bunks-v2--ig--1.mp4.enc",
   "yro--bft01-four-bunks-v2--ig--2.mp4.enc"
  ],
- "status": "pending",
- "created": "2026-12-09T14:03:45Z"
+ "status": "prepared",
+ "created": "2026-12-09T14:03:45Z",
+ "log": [
+  "2026-12-09T14:04:51Z uploaded yro--bft01-four-bunks-v2--ig--0.mp4.enc"
+ ],
+ "container": "17913498432378916",
+ "updated": "2026-12-09T14:04:51Z"
 }
