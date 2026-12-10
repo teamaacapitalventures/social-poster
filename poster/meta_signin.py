@@ -16,7 +16,7 @@ It turns the token into a lasting Page token and prints only the secret's JSON t
 import getpass, json, sys
 import requests
 
-G = "https://graph.facebook.com/v21.0"
+G = "https://graph.facebook.com/v27.1"  # same as run.py
 want = sys.argv[1].lstrip("@").lower()
 app_id = getpass.getpass("App ID: ").strip()
 app_secret = getpass.getpass("App secret (hidden): ").strip()
@@ -28,8 +28,8 @@ if "access_token" not in long:
 pages = requests.get(f"{G}/me/accounts", params={"fields": "id,name,access_token,instagram_business_account{id,username}",
                      "access_token": long["access_token"], "limit": 100}, timeout=30).json().get("data", [])
 linked = [p for p in pages if p.get("instagram_business_account")]
-print("Pages with Instagram linked: " + ", ".join(f"{p['name']} → @{p['instagram_business_account'].get('username')}"
-                                                   for p in linked) or "none", file=sys.stderr)
+print("Pages with Instagram linked: " + (", ".join(f"{p['name']} → @{p['instagram_business_account'].get('username')}"
+                                                    for p in linked) or "none"), file=sys.stderr)
 match = [p for p in linked if (p["instagram_business_account"].get("username") or "").lower() == want]
 if not match:
     sys.exit(f"no Facebook Page is linked to @{want}: link it in Instagram (Edit profile → Page), then run this again")
