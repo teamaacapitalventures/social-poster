@@ -41,6 +41,7 @@ jobs:
         run: gta6/cloud.sh
         env:
           GTA6_SECRETS: ${{ secrets.GTA6_SECRETS }}
+          CARTESIA_API_KEY: ${{ secrets.CARTESIA_API_KEY }}   # optional, its own secret: the narrator's voice
           STATE_DIR: ${{ github.workspace }}/state
           GTA6_DATA: ${{ runner.temp }}/gta6-data
           MODE: ${{ github.event_name == 'push' && 'dry_run' || inputs.mode || '' }}

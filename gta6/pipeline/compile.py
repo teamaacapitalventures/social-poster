@@ -307,8 +307,8 @@ def build(s, db, hours: float, minutes: float, min_rating: int, min_minutes: flo
     if narrate:
         from . import voice
         if not voice.available():
-            raise voice.NoVoice("the narrator needs a Cartesia API key: add CARTESIA_API_KEY=... to "
-                                "~/ClipBot/keys.env (play.cartesia.ai → API keys)")
+            narrate = False                                     # still make it, just without the narrator
+            _say("No Cartesia key (the CARTESIA_API_KEY secret), so this compilation has no narrator.")
     _say(f"Finding the biggest chat spikes from the last {hours:g} hours...")
     cands = candidates(s, db, hours)
     if len(cands) < 3:

@@ -20,6 +20,8 @@ The channel runs on GitHub Actions in the `social-poster` repository, like the o
 - **Keys:** one Actions secret, `GTA6_SECRETS`, holds the channel's YouTube sign-in, the Claude and Cartesia keys,
   Instagram (if set up) and, the first time, the streamer list. The Mac saves it on GitHub itself, after a one-time GitHub sign-in in the browser: `bash ~/ClipBot/code/mac/start-on-mac.sh move-to-cloud`.
   Its values are masked in the public run logs.
+- **The narrator's voice (optional):** a second secret, `CARTESIA_API_KEY`, holding just the Cartesia API key
+  (play.cartesia.ai → API keys). Settings → Secrets and variables → Actions → New repository secret.
 
 ## Checking on it
 - **Runs:** the Actions tab → `gta6`. Each run's log shows what's waiting and what was posted.
