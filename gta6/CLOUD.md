@@ -18,7 +18,7 @@ The channel runs on GitHub Actions in the `social-poster` repository, like the o
   streamer list: edit and commit it to add or remove a streamer). There are no videos or keys on that branch, and it is
   public like the rest of the repository.
 - **Keys:** one Actions secret, `GTA6_SECRETS`, holds the channel's YouTube sign-in, the Claude and Cartesia keys,
-  Instagram (if set up) and, the first time, the streamer list. The Mac makes it: `bash ~/ClipBot/code/mac/start-on-mac.sh move-to-cloud`.
+  Instagram (if set up) and, the first time, the streamer list. The Mac saves it on GitHub itself, after a one-time GitHub sign-in in the browser: `bash ~/ClipBot/code/mac/start-on-mac.sh move-to-cloud`.
   Its values are masked in the public run logs.
 
 ## Checking on it
