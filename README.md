@@ -22,9 +22,9 @@ session pushes a branch `intake/<slug>` with the two videos and `incoming/manife
 - `ig_reel`: publishes the Reel on its minute, like the other channels.
 
 Secrets (Settings → Secrets and variables → Actions), channel codes `dw` (Dharmic Whys) and `pk` (पौराणिक क्यों):
-- `DW_YT`, `PK_YT`: the YouTube sign-in, made once on your computer with `python poster/yt_signin.py client_secret.json`.
-- `DW_META`, `PK_META`: `{"page_token": "...", "ig_user_id": "..."}` for each Instagram account, made the same way as the
-  other channels' (the Instagram account must be Professional and linked to a Facebook Page).
+- `DW_YT`, `PK_YT`: the YouTube sign-in, made once on your computer with `poster/yt_signin.py` (its header has the commands).
+- `DW_META`, `PK_META`: `{"page_token", "ig_user_id", "page_id"}` for each Instagram account, made with `poster/meta_signin.py`
+  (the Instagram account must be Professional and linked to a Facebook Page).
 The intake can only queue jobs for `dw` and `pk`.
 
 ## How it works
