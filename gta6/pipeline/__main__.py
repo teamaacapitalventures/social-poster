@@ -219,7 +219,7 @@ def cmd_cover(s, a):
 
 def cmd_refresh(s, a):
     from .manual import refresh_text
-    sys.exit(refresh_text(s, a.clip))
+    sys.exit(refresh_text(s, a.clip, streamer=a.streamer))
 
 
 def cmd_cloud(s, a):
@@ -290,7 +290,8 @@ def main(argv=None):
     cv.add_argument("--no-text", action="store_true", help="no hook banner on the cover")
     cv.set_defaults(fn=cmd_cover)
     rf = sub.add_parser("refresh", help="rewrite a posted Short's title, description and tags with the current rules")
-    rf.add_argument("clip")
+    rf.add_argument("clip", help="part of the clip's name, or the Short's YouTube link / video id")
+    rf.add_argument("--streamer", default="", help="credit it to this streamer instead (their Twitch login)")
     rf.set_defaults(fn=cmd_refresh)
     wy = sub.add_parser("why", help="every chat spike, what happened to it, every stored clip, and what's blocking posts")
     wy.add_argument("--hours", type=float, default=48, help="how far back to list chat spikes (default 48)")

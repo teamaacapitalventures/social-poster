@@ -21,7 +21,7 @@ from .db import DB
 from .settings import GTA6_DIR
 
 JOBS_DIR = GTA6_DIR / "jobs"
-ALLOWED = {"post-link", "post", "repost", "prune"}
+ALLOWED = {"post-link", "post", "repost", "prune", "refresh"}
 TRIES = 3
 
 

@@ -376,16 +376,52 @@ def set_cover(s, target: str, at: float | None = None, with_text: bool = True, c
     return 0 if result == "set" else 1
 
 
-def refresh_text(s, target: str) -> int:
-    """Rewrite a posted Short's title, description and tags with the current credit and hashtag rules."""
+def refresh_text(s, target: str, streamer: str = "") -> int:
+    """Rewrite a posted Short's title, description and tags with the current credit and hashtag rules. With
+    streamer (a Twitch login in creators.yaml), the Short is credited to them instead (e.g. it went to the wrong
+    person)."""
     from .publish import base
     from . import google_auth
     got = _posted(s, target)
     if not got:
         return 1
     p, meta, clip = got
-    creator = s.creator_by_twitch(meta.get("channel", ""))
     db = DB(s.db_path, s.log_path)
+    if streamer:
+        new = s.creator_by_twitch(streamer.lstrip("@").lower())
+        if not new:
+            print(f"{streamer} isn't in creators.yaml.")
+            return 1
+        import re
+        import subprocess
+        import sys
+        url = f"https://www.twitch.tv/{new.twitch_login}"
+        shown = new.name                                 # their own spelling on Twitch (e.g. Agent00) if it can be read
+        if meta.get("source_url") and "twitch.tv" in meta["source_url"]:
+            r = subprocess.run([sys.executable, "-m", "yt_dlp", "-J", "--no-warnings", meta["source_url"]],
+                               capture_output=True, text=True, timeout=120)
+            try:
+                ch = str(json.loads(r.stdout).get("channel") or "")
+                shown = ch if ch.lower() == new.twitch_login.lower() else shown
+            except json.JSONDecodeError:
+                pass
+        old = {x for x in (meta.get("channel"), meta.get("name"), (meta.get("stream") or {}).get("author")) if x}
+        meta = {**meta, "channel": new.twitch_login, "name": shown, "channel_url": url,
+                "stream": {**(meta.get("stream") or {}), "author": shown, "url": url}}
+        p.with_suffix(".json").write_text(json.dumps(meta, ensure_ascii=False, indent=2))
+        sid = f"twitch:{meta['id']}"
+        db.x("UPDATE sources SET creator=?, url=? WHERE id=?", new.handle, new.twitch_link, sid)
+        fixed = {}
+        for k in ("title", "hook_text", "description_hook"):    # Claude's text may name the wrong person too
+            text = clip.get(k) or ""
+            for o in old:
+                text = re.sub(rf"\b{re.escape(o)}\b", shown, text, flags=re.IGNORECASE)
+            fixed[k] = text
+        db.x("UPDATE clips SET creator=?, title=?, hook_text=?, description_hook=? WHERE source_id=?", new.handle,
+             fixed["title"], fixed["hook_text"], fixed["description_hook"], sid)
+        clip = {**clip, **fixed, "creator": new.handle}
+        print(f"Credited to {shown} ({url}) now.")
+    creator = s.creator_by_twitch(meta.get("channel", ""))
     src = dict(db.one("SELECT * FROM sources WHERE id=?", f"twitch:{meta['id']}"))
     name = base.display_name(creator, src, clip)
     snippet = {"title": base.title(clip, name),
@@ -601,14 +637,17 @@ def post_link(s, url: str, start: str | None = None, end: str | None = None, hin
     except json.JSONDecodeError:
         say(f"Couldn't read that link: {(p.stderr or '').strip()[-400:]}")
         return 1
-    login = streamer or str(info.get("uploader_id") or info.get("channel") or "").lower()
-    m = re.search(r"(?:kick\.com|twitch\.tv)/([A-Za-z0-9_]+)", url)
-    if not login and m and m.group(1).lower() not in ("videos", "clip", "clips"):
-        login = m.group(1).lower()
-    if not re.fullmatch(r"[a-z0-9_]{2,40}", login or ""):
+    # Whose stream it is: the name in the link (twitch.tv/<streamer>/clip/...), else what the site says. On a Twitch
+    # clip, "uploader" is the viewer who made the clip, never the streamer, so a clip uses "channel".
+    m = re.search(r"(?:kick\.com|(?<!clips\.)twitch\.tv)/([A-Za-z0-9_]+)", url)
+    from_url = m.group(1).lower() if m and m.group(1).lower() not in ("videos", "clip", "clips") else ""
+    is_clip = "/clip/" in url or "clips.twitch.tv" in url
+    login = streamer or from_url or str((info.get("channel") if is_clip else info.get("uploader_id"))
+                                         or info.get("channel") or "").lower()
+    if not re.fullmatch(r"[a-z0-9_]{2,40}", login or "") or login.isdigit():
         say("Couldn't tell whose channel that is.")
         return 1
-    name = str(info.get("uploader") or info.get("channel") or login)
+    name = str((info.get("channel") if is_clip else info.get("uploader")) or info.get("channel") or login)
     root = Path(str(s.c("twitch_clips.clips_dir", "/var/lib/twitch-clipper/clips"))).expanduser()
     now = dt.datetime.now()
     out = root / login / now.strftime("%Y-%m-%d") / f"{login}_{now.strftime('%H%M%S')}_link.mp4"

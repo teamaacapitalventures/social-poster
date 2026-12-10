@@ -1,0 +1,4 @@
+# The fox Short went up credited to the viewer who made the Twitch clip (Mahz888); credit Agent00 instead.
+command: refresh
+args: ["xIs6KedmaLM", "--streamer", "agent00"]
+not_after: "2026-12-17T00:00:00+00:00"

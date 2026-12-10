@@ -135,7 +135,8 @@ def scan(s, db) -> int:
                 cats = full.get("categories") or []
                 rec = {"id": str(e["id"]), "url": e["url"], "login": login, "creator": creator.handle,
                        "title": e.get("title") or "", "ts": ts, "duration": float(e.get("duration") or 0),
-                       "views": views, "game": cats[0] if cats else "", "status": "new"}
+                       "views": views, "game": cats[0] if cats else "", "status": "new",
+                       "shown": str(full.get("channel") or "")}     # the streamer's own spelling, e.g. KaiCenat
                 found += 1
             else:
                 rec["views"] = max(int(rec.get("views") or 0), views)
@@ -189,8 +190,10 @@ def download(s, rec: dict) -> Path | None:
     dur = probe(out)["duration"]
     creator = s.creator(rec["creator"])
     channel_url = f"https://www.twitch.tv/{rec['login']}"
+    shown = rec.get("shown") if (rec.get("shown") or "").lower() == rec["login"].lower() else \
+        (creator.name if creator else rec["login"])
     meta = {
-        "id": f"{rec['login']}-clip-{rec['id']}", "channel": rec["login"], "name": creator.name if creator else rec["login"],
+        "id": f"{rec['login']}-clip-{rec['id']}", "channel": rec["login"], "name": shown,
         "platform": "twitch", "channel_url": channel_url, "label": "viewer clip", "source_url": rec["url"],
         "clip_title": rec["title"], "views": rec["views"],
         "hint": f"A viewer clipped this moment and titled it \"{rec['title']}\"; {rec['views']} people have watched "
@@ -201,7 +204,7 @@ def download(s, rec: dict) -> Path | None:
         "clip": {"file": str(out.relative_to(root)), "start": float(rec["ts"]), "end": float(rec["ts"]) + dur,
                  "duration": dur},
         "video": {"chat_delay_seconds": 0},
-        "stream": {"author": creator.name if creator else rec["login"], "title": rec["title"], "category": GAME,
+        "stream": {"author": shown, "title": rec["title"], "category": GAME,
                    "url": channel_url},
         "chat": [],
     }
