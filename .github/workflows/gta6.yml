@@ -1,0 +1,49 @@
+name: gta6
+# GTA VI Pro Max (YouTube Shorts of GTA 6 streamers). See gta6/CLOUD.md.
+on:
+  schedule:
+    - cron: "13,43 * * * *"
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: "live = post as usual; dry_run = make the best Short but post nothing"
+        default: "live"
+  push:                        # a test run (posts nothing) whenever the GTA 6 code changes on a claude/ branch
+    branches: ["claude/**"]
+    paths: ["gta6/**", ".github/workflows/gta6.yml"]
+permissions:
+  contents: write
+concurrency:
+  group: gta6
+  cancel-in-progress: false
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 150
+    steps:
+      - uses: actions/checkout@v4
+      - name: Get the state (gta6-state branch)
+        run: gta6/get-state.sh "${{ github.workspace }}/state"
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+          cache-dependency-path: gta6/requirements-cloud.txt
+      - name: Install
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg > /dev/null
+          pip install -q -r gta6/requirements-cloud.txt
+      - uses: actions/cache@v4
+        with:
+          path: ${{ runner.temp }}/gta6-data/models
+          key: gta6-whisper-small-en
+      - name: Run
+        run: gta6/cloud.sh
+        env:
+          GTA6_SECRETS: ${{ secrets.GTA6_SECRETS }}
+          STATE_DIR: ${{ github.workspace }}/state
+          GTA6_DATA: ${{ runner.temp }}/gta6-data
+          MODE: ${{ github.event_name == 'push' && 'dry_run' || inputs.mode || '' }}
+      - name: Save the state
+        if: always() && github.event_name != 'push' && inputs.mode != 'dry_run'   # test runs leave no trace
+        run: gta6/save-state.sh "${{ github.workspace }}/state"

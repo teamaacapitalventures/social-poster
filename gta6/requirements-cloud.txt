@@ -1,0 +1,8 @@
+anthropic>=2.8,<3
+google-api-python-client>=2.200,<3
+google-auth-oauthlib>=1.2,<2
+faster-whisper>=1.2,<2
+yt-dlp[default]>=2026.10.26
+PyYAML>=6,<7
+requests>=2.31,<3
+opencv-python-headless>=4.8,<5

@@ -1,0 +1,166 @@
+# GTA VI Pro Max pipeline settings. The bot re-reads this file before every run,
+# so a change pushed to the gta6 branch takes effect within one run (about 30 minutes).
+
+# Kill switch. false = keep finding and editing clips, but post nothing.
+posting_enabled: true
+pause_shorts_until: "2026-11-20T23:00:00+00:00"   # no Shorts posted to YouTube before this; they're still made
+                           # and sent to TikTok/Instagram (if set up). "" = no pause
+
+# Content checks: Claude's visual review before posting (gore in the opening, leaks, nudity, slurs, personal
+# info, not GTA 6, misleading title), the spoiler hold and risky-moment flags (e.g. a song as the main point).
+# false = post every clip that passes the technical checks (size, audio, not black/frozen, not a duplicate).
+content_checks: false
+
+# dry_run: find, edit and check clips, upload nothing
+# private: upload every clip that passes QC as a PRIVATE video (to check output on YouTube)
+# live:    PUBLIC Shorts: each passing clip is uploaded and goes public at its time slot below
+mode: live
+
+timezone: America/New_York
+# asap:  each Short goes public as soon as it's ready (moments are worth most while people are talking about them)
+# slots: Shorts are scheduled into the time slots below
+publish_when: asap
+
+# As many as is safe: 12 a day, never closer than an hour, at most 4 from one streamer (so the channel doesn't look
+# like one creator's re-upload account). Shorts posted by hand with `post` count too.
+slots: ["00:30", "08:00", "09:30", "11:00", "12:30", "14:00", "15:30", "17:00", "18:30", "20:00", "21:30", "23:00"]
+daily_cap: 10              # max Shorts per day
+per_creator_daily_cap: 2   # max Shorts per creator per day
+min_gap_minutes: 90        # minimum spacing between posts: clips pile up in between, and each post is the
+                           # biggest chat spike waiting
+post_window_minutes: 0     # 0 = off. e.g. 144 = one Short per 2.4-hour window (10 a day from midnight in
+                           # `timezone`), the biggest chat spike waiting when the window opens
+schedule_ahead_days: 2     # never book further out than this
+
+# Learn from views: every 6 hours the bot checks how each streamer's Shorts did (once they've been up a day) and
+# ranks the waiting Shorts by chat score x the streamer's weight. Streamers whose Shorts become hits more often
+# than the channel's average go first (up to x2.5); ones who never get hits drop down the line (to x0.4) but can still
+# win with a huge spike. New streamers start at x1. `streamers` shows the table.
+learn:
+  enabled: true
+  refresh_hours: 6
+  min_age_hours: 24        # a Short counts once it's been up this long (YouTube is still testing it before)
+  hit_views: 30            # a hit = this many views or more (or 4x the channel's median, if that's higher)
+  prior_shorts: 4          # benefit of the doubt: a streamer counts as if they'd also had 4 average Shorts
+  min_weight: 0.4
+  max_weight: 2.5
+
+# The cloud runner (GitHub Actions, `python -m pipeline cloud`): no live chat there, so the moments are the Twitch
+# clips viewers made of each streamer in the last day (twitch_clips.max_age_hours), most watched first.
+cloud:
+  min_clip_views: 150        # a clip needs this many views to be considered (300 views = score 20, 700 = 30)
+  clips_per_streamer: 20     # the most-watched clips of the day checked per streamer, each run
+  max_tries_per_run: 3       # clips tried per run if one fails a check (no face in the corner, no good window)
+
+clip:
+  min_seconds: 15
+  max_seconds: 40          # shorter Shorts: end right after the payoff
+  max_per_source: 3        # don't flood the channel from one video
+  min_hook_score: 5        # 1-10, from Claude: a clip needs at least this to become a Short
+  layout: split            # split = streamer's camera across the top, gameplay filling the rest (when their
+                           # camera is big enough to stay sharp; else fit_blur with the face bubble) | fit_blur | crop
+  split_min_cam_px: 120    # smallest camera (height in the stream, px) worth stretching across the top
+  zoom: 1.3                # fit_blur: how far to zoom the gameplay (1.0 = whole frame)
+  face_bubble: true        # streamer's face in a round bubble top-left (positions in faces.yaml)
+  narrate_next: 999        # Shorts that open with the narrator (999 = every one; needs CARTESIA_API_KEY); 0 = off
+  skip_sexual: true        # skip moments whose frames show nudity, sex or strip-club scenes (Claude looks at them)
+  require_face: true       # a stream Short only posts with the streamer's face in the corner (else it's held)
+  chat_overlay: true       # Twitch chat from the moment under the video (filtered: no slurs, links or numbers)
+
+source:
+  max_age_hours: 72        # ignore YouTube uploads older than this
+  min_minutes: 3           # skip creators' own Shorts / very short uploads
+  max_minutes: 300
+  max_sources_per_run: 2   # keep each run bounded; the rest wait for the next run
+  title_keywords: ["gta 6", "gta vi", "gta6", "gtavi", "grand theft auto 6", "grand theft auto vi", "leonida", "vice city"]
+
+# Story spoilers are held (not posted) until this date, then released automatically.
+spoiler_hold_until: "2026-12-03"
+
+llm:
+  model: claude-opus-5-5
+  effort_moments: high
+  effort_qc: medium
+
+whisper:
+  model: small.en          # tiny.en / base.en are faster, medium.en is more accurate
+  compute_type: int8
+  language: en
+  prompt: "GTA 6, Leonida, Vice City, Lucia, Jason, cops, wanted level, five stars, heist."   # helps spell game words
+
+drive:
+  drop_folder_id: ""       # Google Drive folder ID; one subfolder per creator (named after their handle)
+
+youtube:
+  channel_handle: "@GTAVIProMaxClips"   # uploads only go to this channel; signed in to any other, posting stops
+  category_id: "20"        # Gaming
+  language: en
+  tags: ["GTA 6", "GTA VI", "GTA 6 clips", "GTA 6 shorts", "GTA 6 funny moments", "Grand Theft Auto 6", "Grand Theft Auto VI"]
+  playlists:               # moment category -> playlist (created automatically if missing)
+    funny: "GTA 6 Funniest Moments"
+    chase: "GTA 6 Craziest Police Chases"
+    stunt: "GTA 6 Insane Stunts & Jumps"
+    fail: "GTA 6 Fails & Glitches"
+    secret: "GTA 6 Secrets & Easter Eggs"
+  description: |
+    {credit}
+
+    {hook}
+
+    {about}
+
+    🔔 New GTA 6 moments every day → subscribe @GTAVIProMaxClips
+    GTA VI Pro Max clips the best GTA 6 moments from the biggest streamers: the funniest reactions, fails, police chases, stunts and secrets from Leonida and Vice City.
+    Clipped with permission. Fan channel, not affiliated with Rockstar Games.
+
+    {hashtags}
+
+# Twitch: clips from the chat-spike clipper (twitch-clipper/ in this repo) running on the same server.
+# Each clip becomes at most one Short. Only creators with a twitch_login and permission in creators.yaml are used.
+twitch_clips:
+  enabled: true
+  clips_dir: /var/lib/twitch-clipper/clips
+  max_age_hours: 24        # don't post moments older than this
+  max_lead_seconds: 6      # a Short starts at most this long before chat started reacting: open on the moment
+  max_per_run: 8
+  max_per_day: 999         # cost cap: at most this many Twitch clips analysed a day (999 = no cap)
+  min_chat_score: 30       # only big chat spikes post: 30 = over a minute of extra chat (20 = 30 s, 40 = 150 s)
+  always_post: true        # every Twitch clip becomes a Short: Claude picks the window and writes the title, but
+                           # doesn't veto (min_hook_score doesn't apply). The daily caps still do, best clips first
+  gta6_only: true          # stream category or title must be GTA 6 (all_uploads_are_gta6 skips this check)
+  delete_after_posting: true  # once a Short is on YouTube (cover set), delete its video files from this machine
+
+crosspost:                   # every Short posted to YouTube also goes to TikTok and Instagram (once set up)
+  max_age_hours: 24          # a queued Short older than this isn't posted any more
+  tiktok:                    # a browser on this Mac, logged in once with `tiktok-login`
+    enabled: true
+    daily_cap: 10
+    min_gap_minutes: 60
+    headless: false          # a normal visible browser window does the upload
+  instagram:                 # the official Instagram API, set up once with `instagram-setup`
+    enabled: true
+    daily_cap: 10
+    min_gap_minutes: 60
+    graph_version: v25.0
+
+compilation:                 # `compile`: the funniest moments across streamers in one long 16:9 video
+  enabled: true
+  auto: true                 # make and post one by itself (the Mac's compile loop checks every 30 minutes)
+  post_at: "14:00"           # in `timezone` (14:00 New York = 19:00 UK)
+  every_days: 1
+  window_hours: 8            # keep trying for this long after post_at if there aren't enough great moments
+  retry_hours: 3             # between tries
+  min_minutes: 9.5           # wait until there are about 10 minutes of great moments, then post
+  narration: true            # WatchMojo-style narrator before each moment (needs CARTESIA_API_KEY)
+  voice_id: f688c0a6-dddd-48ba-8246-c099d494a162   # Cartesia "Romeo", the narrator of the aiTrends videos
+  voice_model: sonic-3.6
+  voice_speed: 1.0
+  min_chat_score: 30         # moments considered (big chat spikes only)
+  lookback_hours: 96         # from this far back (big-spike clips are kept until a compilation uses them)
+  minutes: 10                # aim; quality first, it can be shorter
+  min_rating: 7              # Claude's 1-10 rating a moment needs to make it in
+  keep_days: 4               # big-spike clips stay on disk until a compilation posts (at most this long)
+  max_candidates: 40
+  preset: medium             # x264 speed/quality for the render
+
+keep_media_days: 3         # delete downloaded sources and rendered clips after this

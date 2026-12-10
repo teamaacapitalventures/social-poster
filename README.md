@@ -8,6 +8,10 @@ Posts on time for two YouTube channels' social accounts, without needing the stu
 YouTube uploads and Facebook Reels are scheduled on the platforms themselves when a Short is finished, so they don't
 need this.
 
+## GTA VI Pro Max
+The GTA 6 Shorts channel also runs here: `.github/workflows/gta6.yml` every 30 minutes, code in `gta6/`, state on the
+`gta6-state` branch. See [gta6/CLOUD.md](gta6/CLOUD.md).
+
 ## How it works
 - **The queue:** the studio PC adds one JSON file per job to `queue/`.
 - **The videos:** each Reel's video is attached to the release `media`, encrypted, so it can't be watched before it's posted.

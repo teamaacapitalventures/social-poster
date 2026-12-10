@@ -1,0 +1,8 @@
+# Agent00's "cops handle a fox" Short (4 views), posted again from the Twitch clip of the same moment with a
+# better title. The new one goes up first; the old one is deleted only once it's up.
+command: repost
+args: ["https://youtube.com/shorts/7LmqNWI64Wg",
+       "--link", "https://www.twitch.tv/agent00/clip/StrongSarcasticDelicataOSsloth-Wg2RXShVplEwahFd",
+       "--title", "GTA 6 cops show zero mercy to someone in a fox suit 😭🦊",
+       "--hook", "GTA 6 COPS VS A FOX SUIT"]
+not_after: "2026-12-16T00:00:00+00:00"
