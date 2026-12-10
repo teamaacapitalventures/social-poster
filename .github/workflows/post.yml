@@ -50,6 +50,10 @@ jobs:
           YRO_YT: ${{ secrets.YRO_YT }}
           GTO_META: ${{ secrets.GTO_META }}
           GTO_YT: ${{ secrets.GTO_YT }}
+          DW_META: ${{ secrets.DW_META }}
+          DW_YT: ${{ secrets.DW_YT }}
+          PK_META: ${{ secrets.PK_META }}
+          PK_YT: ${{ secrets.PK_YT }}
           GH_TOKEN: ${{ github.token }}
           DRY: ${{ inputs.dry || 'false' }}
           FORCE: ${{ inputs.force || 'false' }}

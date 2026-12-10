@@ -12,6 +12,21 @@ need this.
 The GTA 6 Shorts channel also runs here: `.github/workflows/gta6.yml` every 30 minutes, code in `gta6/`, state on the
 `gta6-state` branch. See [gta6/CLOUD.md](gta6/CLOUD.md).
 
+## Dharmic Whys and पौराणिक क्यों (Pauranik Kyun)
+Their videos are made by the studio's weekly cloud session, not the PC. When the owner approves a story there, the
+session pushes a branch `intake/<slug>` with the two videos and `incoming/manifest.json`.
+`.github/workflows/intake.yml` (`poster/intake.py`) encrypts the videos onto the release `media`, writes the jobs into
+`queue/` and deletes the branch. Then `post.yml` does the rest:
+- `yt_upload`: uploads the Short to YouTube at once, private, scheduled to go public at its time (it checks the
+  sign-in belongs to the right channel first).
+- `ig_reel`: publishes the Reel on its minute, like the other channels.
+
+Secrets (Settings → Secrets and variables → Actions), channel codes `dw` (Dharmic Whys) and `pk` (पौराणिक क्यों):
+- `DW_YT`, `PK_YT`: the YouTube sign-in, made once on your computer with `python poster/yt_signin.py client_secret.json`.
+- `DW_META`, `PK_META`: `{"page_token": "...", "ig_user_id": "..."}` for each Instagram account, made the same way as the
+  other channels' (the Instagram account must be Professional and linked to a Facebook Page).
+The intake can only queue jobs for `dw` and `pk`.
+
 ## How it works
 - **The queue:** the studio PC adds one JSON file per job to `queue/`.
 - **The videos:** each Reel's video is attached to the release `media`, encrypted, so it can't be watched before it's posted.
