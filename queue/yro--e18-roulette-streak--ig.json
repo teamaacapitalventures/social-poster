@@ -12,7 +12,7 @@
   "yro--e18-roulette-streak--ig--1.mp4.enc",
   "yro--e18-roulette-streak--ig--2.mp4.enc"
  ],
- "status": "prepared",
+ "status": "publishing",
  "created": "2026-12-08T15:43:27Z",
  "tries": 0,
  "log": [
@@ -23,6 +23,6 @@
   "2026-12-11 requeued after restoring Meta Graph v27.0 and verifying account access",
   "2026-12-11T20:40:08Z uploaded yro--e18-roulette-streak--ig--0.mp4.enc"
  ],
- "updated": "2026-12-11T20:40:08Z",
+ "updated": "2026-12-11T20:40:24Z",
  "container": "17914174317378916"
 }
