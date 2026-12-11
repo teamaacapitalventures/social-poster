@@ -12,14 +12,15 @@
   "yro--e18-roulette-streak--ig--1.mp4.enc",
   "yro--e18-roulette-streak--ig--2.mp4.enc"
  ],
- "status": "pending",
+ "status": "failed",
  "created": "2026-12-08T15:43:27Z",
- "tries": 3,
- "retry_after": "2026-12-11T09:15:50Z",
+ "tries": 4,
+ "retry_after": "2026-12-11T09:20:54Z",
  "log": [
   "2026-12-11T09:00:40Z try 1 failed: 400: {\"message\": \"Unknown path components: /17841471367469649/media\", \"type\": \"OAuthException\", \"code\": 2500, \"fbtrace_id\": \"AOZLyul8ASd_Xah47DIL5k8\"}",
   "2026-12-11T09:05:46Z try 2 failed: 400: {\"message\": \"Unknown path components: /17841471367469649/media\", \"type\": \"OAuthException\", \"code\": 2500, \"fbtrace_id\": \"AJug1Q17vDpqhoEojFWfmwC\"}",
-  "2026-12-11T09:10:50Z try 3 failed: 400: {\"message\": \"Unknown path components: /17841471367469649/media\", \"type\": \"OAuthException\", \"code\": 2500, \"fbtrace_id\": \"AdhZjobL_ekA-yd50v43oTo\"}"
+  "2026-12-11T09:10:50Z try 3 failed: 400: {\"message\": \"Unknown path components: /17841471367469649/media\", \"type\": \"OAuthException\", \"code\": 2500, \"fbtrace_id\": \"AdhZjobL_ekA-yd50v43oTo\"}",
+  "2026-12-11T09:15:54Z try 4 failed: 400: {\"message\": \"Unknown path components: /17841471367469649/media\", \"type\": \"OAuthException\", \"code\": 2500, \"fbtrace_id\": \"Aq-UnzvGkyoeLOV-qvRdLNQ\"}"
  ],
- "updated": "2026-12-11T09:10:50Z"
+ "updated": "2026-12-11T09:15:54Z"
 }
