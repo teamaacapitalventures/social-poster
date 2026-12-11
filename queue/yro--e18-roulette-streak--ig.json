@@ -13,5 +13,11 @@
   "yro--e18-roulette-streak--ig--2.mp4.enc"
  ],
  "status": "pending",
- "created": "2026-12-08T15:43:27Z"
+ "created": "2026-12-08T15:43:27Z",
+ "tries": 1,
+ "retry_after": "2026-12-11T09:05:40Z",
+ "log": [
+  "2026-12-11T09:00:40Z try 1 failed: 400: {\"message\": \"Unknown path components: /17841471367469649/media\", \"type\": \"OAuthException\", \"code\": 2500, \"fbtrace_id\": \"AOZLyul8ASd_Xah47DIL5k8\"}"
+ ],
+ "updated": "2026-12-11T09:00:40Z"
 }
