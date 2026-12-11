@@ -10,7 +10,7 @@
  "assets": [
   "yro--e18-roulette-streak--fb--0.mp4.enc"
  ],
- "status": "pending",
+ "status": "publishing",
  "created": "2026-12-08T15:43:35Z",
  "tries": 0,
  "log": [
@@ -20,5 +20,6 @@
   "2026-12-11T12:14:12Z try 4 failed: 400: {\"message\": \"Unknown path components: /1507102035813487/video_reels\", \"type\": \"OAuthException\", \"code\": 2500, \"fbtrace_id\": \"Ag9SSBavL08_LadliBayUic\"}",
   "2026-12-11 requeued after restoring Meta Graph v27.0 and verifying account access"
  ],
- "updated": "2026-12-11T12:14:12Z"
+ "updated": "2026-12-11T20:40:12Z",
+ "video_id": "1159939800108847"
 }
