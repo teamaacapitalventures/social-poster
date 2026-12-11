@@ -1,0 +1,54 @@
+name: Meta publishing preflight
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: [.github/workflows/meta-preflight.yml]
+permissions:
+  contents: read
+jobs:
+  your-real-odds:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - name: Check Meta account access without publishing
+        env:
+          YRO_META: ${{ secrets.YRO_META }}
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          python3 - <<'PY'
+          import ast, json, os, urllib.error, urllib.parse, urllib.request
+          from pathlib import Path
+          tree = ast.parse(Path("poster/run.py").read_text(encoding="utf-8"))
+          version = next(ast.literal_eval(n.value) for n in tree.body if isinstance(n, ast.Assign) and any(isinstance(t, ast.Name) and t.id == "VERSION" for t in n.targets))
+          if version not in {"v27.0"}:
+              raise SystemExit(f"Graph version {version} has not been approved for this workflow.")
+          config = json.loads(os.environ["YRO_META"])
+          page, ig = str(config["page_id"]), str(config["ig_user_id"])
+          if not page.isdecimal() or not ig.isdecimal():
+              raise SystemExit("Meta account IDs must be numeric.")
+          def read(url, token, label, scheme="Bearer"):
+              try:
+                  request = urllib.request.Request(url, headers={"Authorization": f"{scheme} {token}", "User-Agent": "meta-publishing-preflight"})
+                  with urllib.request.urlopen(request, timeout=20) as response:
+                      return json.load(response)
+              except urllib.error.HTTPError as error:
+                  detail = json.load(error).get("error", {})
+                  raise SystemExit(f"{label}: HTTP {error.code}, API code {detail.get('code')}, trace {detail.get('fbtrace_id')}") from None
+          base = f"https://graph.facebook.com/{version}"
+          def graph(path, query, label):
+              return read(f"{base}/{path}?{urllib.parse.urlencode(query)}", config["page_token"], label, "OAuth")
+          for target, expected, name in [("me", page, "Facebook Page token"), (page, page, "Facebook Page"), (ig, ig, "Instagram account")]:
+              if str(graph(target, {"fields": "id"}, name).get("id")) != expected:
+                  raise SystemExit(f"{name}: returned a different account ID.")
+              print(f"{name}: verified", flush=True)
+          release = read(f"https://api.github.com/repos/{os.environ['GITHUB_REPOSITORY']}/releases/tags/media", os.environ["GH_TOKEN"], "Media release")
+          names = {asset["name"] for asset in release.get("assets", [])}
+          for platform in ("ig", "fb"):
+              job = json.loads(Path(f"queue/yro--e18-roulette-streak--{platform}.json").read_text())
+              if not names.intersection(job["assets"]):
+                  print(f"Roulette Streak {platform}: no matching file in release response; check assets separately.")
+              else:
+                  print(f"Roulette Streak {platform}: queued media file is available.")
+          PY
