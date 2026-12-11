@@ -12,10 +12,11 @@
  ],
  "status": "pending",
  "created": "2026-12-08T15:43:35Z",
- "tries": 1,
- "retry_after": "2026-12-11T12:03:48Z",
+ "tries": 2,
+ "retry_after": "2026-12-11T12:08:51Z",
  "log": [
-  "2026-12-11T11:58:48Z try 1 failed: 400: {\"message\": \"Unknown path components: /1507102035813487/video_reels\", \"type\": \"OAuthException\", \"code\": 2500, \"fbtrace_id\": \"A-BtvfBf-7PbnS2jPiZMO2i\"}"
+  "2026-12-11T11:58:48Z try 1 failed: 400: {\"message\": \"Unknown path components: /1507102035813487/video_reels\", \"type\": \"OAuthException\", \"code\": 2500, \"fbtrace_id\": \"A-BtvfBf-7PbnS2jPiZMO2i\"}",
+  "2026-12-11T12:03:51Z try 2 failed: 400: {\"message\": \"Unknown path components: /1507102035813487/video_reels\", \"type\": \"OAuthException\", \"code\": 2500, \"fbtrace_id\": \"Ai-LFeVuYGbsG_poOkUbB8T\"}"
  ],
- "updated": "2026-12-11T11:58:48Z"
+ "updated": "2026-12-11T12:03:51Z"
 }
