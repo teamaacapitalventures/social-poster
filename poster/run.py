@@ -31,7 +31,7 @@ except ImportError:   # the --check step runs before packages are installed
     requests = None
 
 FMT = "%Y-%m-%dT%H:%M:%SZ"
-VERSION = "v27.1"
+VERSION = "v27.0"
 # Channel hold: leave the other channels enabled.
 PAUSED_CHANNELS = {"sltu"}
 WINDOW = 3 * 3600          # a run handles every job due within this window, waiting in between (GitHub's timer is unreliable)
