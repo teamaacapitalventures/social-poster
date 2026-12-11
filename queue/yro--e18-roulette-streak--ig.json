@@ -12,7 +12,7 @@
   "yro--e18-roulette-streak--ig--1.mp4.enc",
   "yro--e18-roulette-streak--ig--2.mp4.enc"
  ],
- "status": "publishing",
+ "status": "published",
  "created": "2026-12-08T15:43:27Z",
  "tries": 0,
  "log": [
@@ -21,8 +21,12 @@
   "2026-12-11T09:10:50Z try 3 failed: 400: {\"message\": \"Unknown path components: /17841471367469649/media\", \"type\": \"OAuthException\", \"code\": 2500, \"fbtrace_id\": \"AdhZjobL_ekA-yd50v43oTo\"}",
   "2026-12-11T09:15:54Z try 4 failed: 400: {\"message\": \"Unknown path components: /17841471367469649/media\", \"type\": \"OAuthException\", \"code\": 2500, \"fbtrace_id\": \"Aq-UnzvGkyoeLOV-qvRdLNQ\"}",
   "2026-12-11 requeued after restoring Meta Graph v27.0 and verifying account access",
-  "2026-12-11T20:40:08Z uploaded yro--e18-roulette-streak--ig--0.mp4.enc"
+  "2026-12-11T20:40:08Z uploaded yro--e18-roulette-streak--ig--0.mp4.enc",
+  "2026-12-11T20:40:35Z published https://www.instagram.com/reel/Dg0m59dOjSb/ (116 min late)"
  ],
- "updated": "2026-12-11T20:40:24Z",
- "container": "17914174317378916"
+ "updated": "2026-12-11T20:40:35Z",
+ "container": "17914174317378916",
+ "media_id": "18144159727627690",
+ "permalink": "https://www.instagram.com/reel/Dg0m59dOjSb/",
+ "published_at": "2026-12-11T20:40:35Z"
 }
