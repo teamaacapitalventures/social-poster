@@ -16,7 +16,7 @@ It turns the token into a lasting Page token and prints only the secret's JSON t
 import getpass, json, sys
 import requests
 
-G = "https://graph.facebook.com/v27.1"  # same as run.py
+G = "https://graph.facebook.com/v27.0"  # same as run.py
 want = sys.argv[1].lstrip("@").lower()
 app_id = getpass.getpass("App ID: ").strip()
 app_secret = getpass.getpass("App secret (hidden): ").strip()
