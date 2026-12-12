@@ -1,0 +1,39 @@
+{"ts": "2026-12-10T09:59:37+00:00", "level": "info", "kind": "cloud.start", "ref": "", "msg": "mode=live streamers=19"}
+{"ts": "2026-12-10T09:59:38+00:00", "level": "info", "kind": "cloud.bootstrap", "ref": "", "msg": "added 30 of the channel's 31 new video(s) from YouTube"}
+{"ts": "2026-12-10T09:59:38+00:00", "level": "info", "kind": "job.start", "ref": "2026-12-09-a-fox-repost", "msg": "repost https://youtube.com/shorts/7LmqNWI64Wg --link https://www.twitch.tv/agent00/clip/StrongSarcasticDelicataOSsloth-Wg2RXShVplEwahFd --title GTA 6 cops show zero mercy to someone in a fox suit 😭🦊 --hook GTA 6 COPS VS A FOX SUIT"}
+{"ts": "2026-12-10T10:00:01+00:00", "level": "warn", "kind": "clip.no_narration", "ref": "twitch:37884352-link-1796896780@12", "msg": "made without the narrator: no CARTESIA_API_KEY: add your Cartesia API key to ~/ClipBot/keys.env as CARTESIA_API_KEY=... (play.cartesia.ai → API keys)"}
+{"ts": "2026-12-10T10:00:45+00:00", "level": "info", "kind": "clip.ready", "ref": "twitch:37884352-link-1796896780@12", "msg": "GTA 6 cops show zero mercy to someone in a fox suit 😭🦊"}
+{"ts": "2026-12-10T10:00:48+00:00", "level": "info", "kind": "publish.youtube", "ref": "twitch:37884352-link-1796896780@12", "msg": "https://youtube.com/shorts/xIs6KedmaLM (public now, posted by hand) GTA 6 cops show zero mercy to someone in a fox suit 😭🦊"}
+{"ts": "2026-12-10T10:01:24+00:00", "level": "info", "kind": "job.done", "ref": "2026-12-09-a-fox-repost", "msg": "posted https://youtube.com/shorts/xIs6KedmaLM"}
+{"ts": "2026-12-10T10:01:24+00:00", "level": "info", "kind": "job.start", "ref": "2026-12-09-b-prune", "msg": "prune --max-views 10 --older-than 24 --yes"}
+{"ts": "2026-12-10T10:01:26+00:00", "level": "info", "kind": "job.done", "ref": "2026-12-09-b-prune", "msg": "done"}
+{"ts": "2026-12-10T10:01:58+00:00", "level": "info", "kind": "cloud.scan", "ref": "", "msg": "28 new Twitch clip(s) with 150+ views; 0 GTA 6 clip(s) waiting"}
+{"ts": "2026-12-10T10:01:58+00:00", "level": "info", "kind": "cloud.waiting", "ref": "", "msg": "last post was 1 min ago (gap 90 min)"}
+{"ts": "2026-12-10T10:01:58+00:00", "level": "info", "kind": "cleanup.posted", "ref": "twitch:37884352-link-1796896780", "msg": "on YouTube, so deleted its video files (32 MB)"}
+{"ts": "2026-12-10T10:01:58+00:00", "level": "info", "kind": "cloud.end", "ref": "", "msg": ""}
+{"ts": "2026-12-10T10:12:12+00:00", "level": "info", "kind": "cloud.start", "ref": "", "msg": "mode=live streamers=19"}
+{"ts": "2026-12-10T10:12:13+00:00", "level": "info", "kind": "job.start", "ref": "2026-12-10-fox-credit", "msg": "refresh xIs6KedmaLM --streamer agent00"}
+{"ts": "2026-12-10T10:12:16+00:00", "level": "info", "kind": "job.done", "ref": "2026-12-10-fox-credit", "msg": "posted https://youtube.com/shorts/xIs6KedmaLM"}
+{"ts": "2026-12-10T10:12:32+00:00", "level": "info", "kind": "cloud.scan", "ref": "", "msg": "1 new Twitch clip(s) with 150+ views; 0 GTA 6 clip(s) waiting"}
+{"ts": "2026-12-10T10:12:32+00:00", "level": "info", "kind": "cloud.waiting", "ref": "", "msg": "last post was 11 min ago (gap 90 min)"}
+{"ts": "2026-12-10T10:12:32+00:00", "level": "info", "kind": "cloud.end", "ref": "", "msg": ""}
+{"ts": "2026-12-11T02:54:29+00:00", "level": "info", "kind": "cloud.start", "ref": "", "msg": "mode=live streamers=19"}
+{"ts": "2026-12-11T02:55:05+00:00", "level": "info", "kind": "cloud.scan", "ref": "", "msg": "20 new Twitch clip(s) with 150+ views; 0 GTA 6 clip(s) waiting"}
+{"ts": "2026-12-11T02:55:05+00:00", "level": "info", "kind": "cloud.nothing", "ref": "", "msg": "no GTA 6 clip waiting with enough views (or every streamer's share is used)"}
+{"ts": "2026-12-11T02:55:05+00:00", "level": "info", "kind": "compilation.start", "ref": "", "msg": "making the automatic compilation"}
+{"ts": "2026-12-11T02:55:05+00:00", "level": "warn", "kind": "compilation.skipped", "ref": "", "msg": "not enough great moments yet; trying again later"}
+{"ts": "2026-12-11T02:55:05+00:00", "level": "info", "kind": "cloud.end", "ref": "", "msg": ""}
+{"ts": "2026-12-11T19:23:57+00:00", "level": "info", "kind": "cloud.start", "ref": "", "msg": "mode=live streamers=19"}
+{"ts": "2026-12-11T19:24:50+00:00", "level": "info", "kind": "cloud.scan", "ref": "", "msg": "39 new Twitch clip(s) with 150+ views; 1 GTA 6 clip(s) waiting"}
+{"ts": "2026-12-11T19:25:10+00:00", "level": "warn", "kind": "clip.no_narration", "ref": "twitch:kaicenat-clip-1584824829@207", "msg": "made without the narrator: no CARTESIA_API_KEY: add your Cartesia API key to ~/ClipBot/keys.env as CARTESIA_API_KEY=... (play.cartesia.ai → API keys)"}
+{"ts": "2026-12-11T19:25:51+00:00", "level": "info", "kind": "clip.held", "ref": "twitch:kaicenat-clip-1584824829@207", "msg": "Why is KaiCenat happy she's mad at him in GTA 6? #GTA6  [nudity or sexual content: Game scene of a man rubbing oil on a woman's back and buttocks while she lies face-down in a blue thong bikini. The bare buttocks are shown in close-up, and the captions are ]"}
+{"ts": "2026-12-11T19:25:51+00:00", "level": "info", "kind": "compilation.start", "ref": "", "msg": "making the automatic compilation"}
+{"ts": "2026-12-11T19:25:51+00:00", "level": "warn", "kind": "compilation.skipped", "ref": "", "msg": "not enough great moments yet; trying again later"}
+{"ts": "2026-12-11T19:25:51+00:00", "level": "info", "kind": "cloud.end", "ref": "", "msg": ""}
+{"ts": "2026-12-12T10:19:08+00:00", "level": "info", "kind": "cloud.start", "ref": "", "msg": "mode=live streamers=19"}
+{"ts": "2026-12-12T10:19:45+00:00", "level": "info", "kind": "cloud.scan", "ref": "", "msg": "32 new Twitch clip(s) with 150+ views; 1 GTA 6 clip(s) waiting"}
+{"ts": "2026-12-12T10:20:22+00:00", "level": "warn", "kind": "clip.no_narration", "ref": "twitch:fanum-clip-2032576939@17", "msg": "made without the narrator: no CARTESIA_API_KEY: add your Cartesia API key to ~/ClipBot/keys.env as CARTESIA_API_KEY=... (play.cartesia.ai → API keys)"}
+{"ts": "2026-12-12T10:20:51+00:00", "level": "info", "kind": "clip.ready", "ref": "twitch:fanum-clip-2032576939@17", "msg": "Fanum becomes Jason for a first-person bank job #GTA6"}
+{"ts": "2026-12-12T10:20:53+00:00", "level": "info", "kind": "publish.youtube", "ref": "twitch:fanum-clip-2032576939@17", "msg": "https://youtube.com/shorts/ggdT2sfABd0 (public now, posted by hand) Fanum becomes Jason for a first-person bank job #GTA6"}
+{"ts": "2026-12-12T10:21:36+00:00", "level": "info", "kind": "cleanup.posted", "ref": "twitch:fanum-clip-2032576939", "msg": "on YouTube, so deleted its video files (40 MB)"}
+{"ts": "2026-12-12T10:21:36+00:00", "level": "info", "kind": "cloud.end", "ref": "", "msg": ""}
