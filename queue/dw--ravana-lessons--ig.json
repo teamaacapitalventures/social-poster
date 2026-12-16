@@ -7,10 +7,16 @@
  ],
  "status": "pending",
  "created": "2026-12-16T07:56:46Z",
- "log": [],
+ "log": [
+  "2026-12-16T16:00:41Z Instagram couldn't process dw--ravana-lessons--ig--0.mp4.enc in time; trying the next size",
+  "2026-12-16T16:00:41Z try 1 failed: Instagram refused every size of this video"
+ ],
  "kind": "ig_reel",
  "publish_at": "2026-12-16T19:00:00Z",
  "caption": "Why did Rama kneel at Ravana's feet? 🪔\nRavana lay dying, and Rama sent Lakshmana to learn from him. What happened next is one of the best-loved scenes from later Ramayana retellings.\nSources: Devdutt Pattanaik, Outlook India, Valmiki Ramayana (Yuddha Kanda).\n#Ramayana #Ravana #Rama #HinduMythology #DharmicWhys",
  "cover_url": null,
- "first_comment": null
+ "first_comment": null,
+ "tries": 1,
+ "retry_after": "2026-12-16T16:05:41Z",
+ "updated": "2026-12-16T16:00:41Z"
 }
