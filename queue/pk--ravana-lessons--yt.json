@@ -5,7 +5,7 @@
  "assets": [
   "pk--ravana-lessons--yt--0.mp4.enc"
  ],
- "status": "pending",
+ "status": "publishing",
  "created": "2026-12-16T07:56:46Z",
  "log": [],
  "kind": "yt_upload",
@@ -25,5 +25,6 @@
  ],
  "language": "hi",
  "category_id": "27",
- "expect_channel_id": "UCNINnpt3Clr3_piyr1NXg4w"
+ "expect_channel_id": "UCNINnpt3Clr3_piyr1NXg4w",
+ "updated": "2026-12-16T07:57:27Z"
 }
