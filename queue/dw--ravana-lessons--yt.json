@@ -5,9 +5,11 @@
  "assets": [
   "dw--ravana-lessons--yt--0.mp4.enc"
  ],
- "status": "publishing",
+ "status": "published",
  "created": "2026-12-16T07:56:46Z",
- "log": [],
+ "log": [
+  "2026-12-16T07:57:20Z uploaded https://youtube.com/shorts/Vj_TTh2JnDY, goes public 2026-12-16T19:00:00Z UTC"
+ ],
  "kind": "yt_upload",
  "publish_at": "2026-12-16T07:56:46Z",
  "public_at": "2026-12-16T19:00:00Z",
@@ -26,5 +28,8 @@
  "language": "en",
  "category_id": "27",
  "expect_channel_id": "UCY1Hk1NFQigdVKB0WYss0GQ",
- "updated": "2026-12-16T07:57:18Z"
+ "updated": "2026-12-16T07:57:20Z",
+ "video_id": "Vj_TTh2JnDY",
+ "permalink": "https://youtube.com/shorts/Vj_TTh2JnDY",
+ "published_at": "2026-12-16T07:57:20Z"
 }
