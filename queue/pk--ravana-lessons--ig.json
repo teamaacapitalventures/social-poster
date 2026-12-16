@@ -9,14 +9,16 @@
  "created": "2026-12-16T07:56:46Z",
  "log": [
   "2026-12-16T11:01:11Z Instagram couldn't process pk--ravana-lessons--ig--0.mp4.enc in time; trying the next size",
-  "2026-12-16T11:01:11Z try 1 failed: Instagram refused every size of this video"
+  "2026-12-16T11:01:11Z try 1 failed: Instagram refused every size of this video",
+  "2026-12-16T11:06:53Z Instagram couldn't process pk--ravana-lessons--ig--0.mp4.enc in time; trying the next size",
+  "2026-12-16T11:06:53Z try 2 failed: Instagram refused every size of this video"
  ],
  "kind": "ig_reel",
  "publish_at": "2026-12-16T14:00:00Z",
  "caption": "राम रावण के चरणों में क्यों बैठे? 🪔\nरावण मृत्यु-शय्या पर था, और राम ने लक्ष्मण को उससे सीखने भेजा। आगे जो हुआ, वह बाद की रामायण कथाओं का सबसे प्रिय प्रसंग है।\nस्रोत: देवदत्त पट्टनायक, आउटलुक इंडिया, वाल्मीकि रामायण (युद्ध कांड)।\n#रामायण #रावण #राम #Ramayana #PauranikKyun",
  "cover_url": null,
  "first_comment": null,
- "tries": 1,
- "retry_after": "2026-12-16T11:06:11Z",
- "updated": "2026-12-16T11:01:11Z"
+ "tries": 2,
+ "retry_after": "2026-12-16T11:11:53Z",
+ "updated": "2026-12-16T11:06:53Z"
 }
