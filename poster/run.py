@@ -5,7 +5,8 @@ It does the two posting jobs that can't be handed to a platform's own scheduler,
 to be switched on:
   ig_reel     publish an Instagram Reel on its minute (Instagram's API has no scheduling)
   fb_reel     publish a Facebook Page Reel at its minute (scheduled Reels were barely shown)
-  yt_comment  post the channel's own YouTube comment once a scheduled Short has gone public
+  yt_comment  post the channel's own YouTube comment once a scheduled Short has gone public, or (external: true)
+              an approved comment on someone else's video
   yt_upload   upload a Short to YouTube as soon as it's queued, scheduled to go public at its public_at
               (Dharmic Whys and Pauranik Kyun: their videos come in through intake.yml, not the studio PC)
 
@@ -341,7 +342,7 @@ def yt_comment(e):
     if r.status_code >= 400:
         raise RuntimeError(f"comment failed ({r.status_code}): {r.text[:300]}")
     e.update(status="published", comment_id=r.json()["id"], published_at=now().strftime(FMT))
-    note(e, f"comment posted ({e['comment_id']}); pin it by hand"); save(e, "comment posted")
+    note(e, f"comment posted ({e['comment_id']})" + ("" if e.get("external") else "; pin it by hand")); save(e, "comment posted")
 
 
 # ------------------------------------------------------------------ YouTube uploads (scheduled on YouTube itself)

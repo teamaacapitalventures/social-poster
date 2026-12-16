@@ -14,13 +14,20 @@ manifest.json:
                "expect_channel_id": "UC...", "public_at": "2026-12-11T19:00:00Z"},
    "instagram": {"caption": "...", "publish_at": "2026-12-11T19:00:00Z"}}]}
 Either "youtube" or "instagram" may be left out of an item.
+
+Comments on other people's YouTube videos (the daily comment drafts the owner approved) come the same way, as
+{"slug": "comments-2026-12-16", "comments": [{"channel": "dw", "video_id": "...", "text": "...", "at": "2026-12-16T10:05:00Z"}]}
+Each becomes a yt_comment job posted at its time. Checked here: no links or self-promotion, no text used before,
+at most MAX_COMMENTS_A_DAY per channel per day.
 """
-import base64, datetime as dt, json, os, shutil, subprocess, sys, tempfile
+import base64, datetime as dt, glob, json, os, re, shutil, subprocess, sys, tempfile
 import requests
 from cryptography.hazmat.primitives.ciphers.aead import AESGCM
 
 FMT = "%Y-%m-%dT%H:%M:%SZ"
 CHANNELS = {"dw", "pk"}             # this intake may only queue for these two channels
+MAX_COMMENTS_A_DAY = 10             # per channel, comments on other people's videos
+BANNED = re.compile(r"https?://|www\.|\.com\b|youtu\.?be|subscribe|my channel|check out|सब्सक्राइब|मेरे चैनल", re.I)
 REPO = os.environ["GITHUB_REPOSITORY"]
 BRANCH = os.environ["BRANCH"]
 GH = {"Authorization": f"Bearer {os.environ['GH_TOKEN']}", "Accept": "application/vnd.github+json"}
@@ -49,14 +56,50 @@ def alert(msg):
                   json={"title": f"Intake failed: {BRANCH}", "body": f"{msg}\n\nThe branch `{BRANCH}` was left in place so nothing is lost."})
 
 
+def norm(t):
+    return re.sub(r"\W+", " ", t).strip().lower()
+
+
+def comment_jobs(comments, slug):
+    """yt_comment jobs for approved comments on other people's videos, after the checks in the docstring."""
+    old = [json.load(open(f, encoding="utf-8")) for f in glob.glob("queue/*.json")]
+    old = [j for j in old if j.get("kind") == "yt_comment" and j.get("external")]
+    used = {norm(j["text"]) for j in old}
+    per_day = {}
+    for j in old:
+        per_day[(j["channel"], j["publish_at"][:10])] = per_day.get((j["channel"], j["publish_at"][:10]), 0) + 1
+    jobs = []
+    for n, c in enumerate(comments, 1):
+        ch, vid, text = c.get("channel"), c.get("video_id", ""), (c.get("text") or "").strip()
+        jid = f"{ch}--{slug}--c{n:02d}"
+        if ch not in CHANNELS:
+            sys.exit(f"{jid}: channel {ch!r} isn't one this intake may post to")
+        if not re.fullmatch(r"[A-Za-z0-9_-]{11}", vid):
+            sys.exit(f"{jid}: {vid!r} isn't a YouTube video id")
+        if not 10 <= len(text) <= 500 or BANNED.search(text):
+            sys.exit(f"{jid}: the text must be 10 to 500 characters with no links or self-promotion")
+        if norm(text) in used:
+            sys.exit(f"{jid}: this text was already used in another comment")
+        at = stamp(c.get("at"), f"{jid} at")
+        key = (ch, at[:10]); per_day[key] = per_day.get(key, 0) + 1
+        if per_day[key] > MAX_COMMENTS_A_DAY:
+            sys.exit(f"{jid}: more than {MAX_COMMENTS_A_DAY} comments for {ch} on {at[:10]}")
+        if os.path.exists(f"queue/{jid}.json"):
+            sys.exit(f"job {jid} is already queued")
+        used.add(norm(text))
+        jobs.append({"id": jid, "channel": ch, "slug": slug, "kind": "yt_comment", "external": True, "video_id": vid,
+                     "text": text, "publish_at": at, "assets": [], "status": "pending", "created": now().strftime(FMT), "log": []})
+    return jobs
+
+
 def main():
     m = json.load(open("incoming/manifest.json", encoding="utf-8"))
     slug = m["slug"]
     if not slug or any(c not in "abcdefghijklmnopqrstuvwxyz0123456789-" for c in slug):
         sys.exit(f"bad slug {slug!r}")
-    jobs, files = [], []
+    jobs, files = comment_jobs(m.get("comments", []), slug), []
     tmp = tempfile.mkdtemp()
-    for it in m["items"]:
+    for it in m.get("items", []):
         ch = it["channel"]
         if ch not in CHANNELS:
             sys.exit(f"channel {ch!r} isn't one this intake may post to")
