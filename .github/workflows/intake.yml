@@ -1,0 +1,30 @@
+name: intake
+# Dharmic Whys and Pauranik Kyun: the studio's cloud session pushes intake/<slug> once the owner has approved the
+# videos. This encrypts them onto the "media" release, queues the jobs on main and deletes the branch. See poster/intake.py.
+on:
+  push:
+    branches: ["intake/**"]
+permissions:
+  contents: write
+  actions: write
+  issues: write
+concurrency:
+  group: intake
+  cancel-in-progress: false
+jobs:
+  intake:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -q requests cryptography
+      - run: python poster/intake.py
+        env:
+          POSTER_KEY: ${{ secrets.POSTER_KEY }}
+          GH_TOKEN: ${{ github.token }}
+          BRANCH: ${{ github.ref_name }}

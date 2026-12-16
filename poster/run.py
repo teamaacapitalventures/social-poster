@@ -6,6 +6,8 @@ to be switched on:
   ig_reel     publish an Instagram Reel on its minute (Instagram's API has no scheduling)
   fb_reel     publish a Facebook Page Reel at its minute (scheduled Reels were barely shown)
   yt_comment  post the channel's own YouTube comment once a scheduled Short has gone public
+  yt_upload   upload a Short to YouTube as soon as it's queued, scheduled to go public at its public_at
+              (Dharmic Whys and Pauranik Kyun: their videos come in through intake.yml, not the studio PC)
 
 The studio PC adds work with publish/cloud.py: one JSON file per job in queue/, plus the Reel's video as AES-GCM
 encrypted assets on the release "media", so nothing can be watched before it's posted. This script writes each job's
@@ -342,6 +344,62 @@ def yt_comment(e):
     note(e, f"comment posted ({e['comment_id']}); pin it by hand"); save(e, "comment posted")
 
 
+# ------------------------------------------------------------------ YouTube uploads (scheduled on YouTube itself)
+def yt_upload(e):
+    """Upload the Short now, private with publishAt = public_at, so YouTube publishes it on time. Checks first that the
+    sign-in belongs to the expected channel and that the video isn't already there (a run may have died after uploading)."""
+    tok = yt_token(secret(e["channel"], "YT")); h = {"Authorization": f"Bearer {tok}"}
+    api = "https://www.googleapis.com/youtube/v3"
+    me = requests.get(f"{api}/channels", params={"part": "id,snippet,contentDetails", "mine": "true"}, headers=h, timeout=60).json().get("items", [])
+    if not me:
+        raise RuntimeError("the YouTube sign-in has no channel")
+    if e.get("expect_channel_id") and me[0]["id"] != e["expect_channel_id"]:
+        raise RuntimeError(f"the {e['channel'].upper()}_YT sign-in posts to {me[0]['snippet']['title']} ({me[0]['id']}), not {e['expect_channel_id']}")
+    uploads = me[0]["contentDetails"]["relatedPlaylists"]["uploads"]
+    recent = requests.get(f"{api}/playlistItems", params={"part": "snippet", "playlistId": uploads, "maxResults": 25}, headers=h, timeout=60).json()
+    for it in recent.get("items", []):   # never upload it twice
+        if it["snippet"]["title"].strip() == e["title"].strip():
+            vid = it["snippet"]["resourceId"]["videoId"]
+            e.update(status="published", video_id=vid, permalink=f"https://youtube.com/shorts/{vid}"); save(e, "found already uploaded"); return
+    path = asset_file(e["assets"][0])
+    if DRY:
+        note(e, "dry run: video downloaded and decrypted, sign-in checked; not uploaded"); save(e, "dry run ready"); return
+    public_at = dt.datetime.strptime(e["public_at"], FMT).replace(tzinfo=dt.timezone.utc)
+    status = {"privacyStatus": "private", "selfDeclaredMadeForKids": False, "embeddable": True, "license": "youtube",
+              "containsSyntheticMedia": False}
+    if public_at > now() + dt.timedelta(minutes=15):
+        status["publishAt"] = public_at.strftime("%Y-%m-%dT%H:%M:%S.000Z")
+    else:
+        status["privacyStatus"] = "public"
+    body = {"snippet": {"title": e["title"], "description": e.get("description", ""), "tags": e.get("tags", []),
+                        "categoryId": e.get("category_id", "27"), "defaultLanguage": e.get("language", "en"),
+                        "defaultAudioLanguage": e.get("language", "en")}, "status": status}
+    size = os.path.getsize(path)
+    start = requests.post("https://www.googleapis.com/upload/youtube/v3/videos", timeout=120,
+                          params={"uploadType": "resumable", "part": "snippet,status"},
+                          headers={**h, "Content-Type": "application/json; charset=UTF-8", "X-Upload-Content-Type": "video/mp4",
+                                   "X-Upload-Content-Length": str(size)}, json=body)
+    if start.status_code >= 400:
+        raise RuntimeError(f"YouTube refused the upload ({start.status_code}): {start.text[:300]}")
+    e["status"] = "publishing"; save(e, "uploading to YouTube")
+    with open(path, "rb") as f:
+        r = requests.put(start.headers["Location"], data=f, headers={**h, "Content-Type": "video/mp4", "Content-Length": str(size)}, timeout=3600)
+    if r.status_code >= 400:
+        raise RuntimeError(f"YouTube upload failed ({r.status_code}): {r.text[:300]}")
+    vid = r.json()["id"]
+    e.update(status="published", video_id=vid, permalink=f"https://youtube.com/shorts/{vid}", published_at=now().strftime(FMT))
+    got = r.json().get("status", {})
+    if status.get("publishAt") and not got.get("publishAt"):
+        note(e, f"uploaded {vid}, but YouTube dropped the schedule (status {got}); check it in YouTube Studio")
+        save(e, "uploaded without schedule"); alert(e, f"YouTube kept {vid} private without a schedule: {got}")
+    else:
+        note(e, f"uploaded {e['permalink']}, goes public {e['public_at']} UTC"); save(e, "uploaded to YouTube")
+    try:
+        drop_assets(e["assets"])
+    except Exception:
+        pass
+
+
 # ------------------------------------------------------------------ main loop
 def is_open(e):
     return e.get("channel") not in PAUSED_CHANNELS and e.get("status") not in ("published", "failed", "cancelled")
@@ -416,6 +474,8 @@ def main():
                     if DRY:
                         asset_file(e["assets"][0]); note(e, "dry run: video downloaded and decrypted; not posted"); save(e, "dry run ready"); continue
                     fb_reel(e)
+                elif e["kind"] == "yt_upload":
+                    yt_upload(e)
                 else:
                     yt_comment(e)
             except Exception as err:
