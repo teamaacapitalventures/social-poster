@@ -23,6 +23,7 @@ jobs:
         with:
           python-version: "3.12"
       - run: pip install -q requests cryptography
+      - run: command -v ffmpeg || (sudo apt-get update -q && sudo apt-get install -y -q ffmpeg)
       - run: python poster/intake.py
         env:
           POSTER_KEY: ${{ secrets.POSTER_KEY }}

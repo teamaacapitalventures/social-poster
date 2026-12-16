@@ -56,6 +56,26 @@ def alert(msg):
                   json={"title": f"Intake failed: {BRANCH}", "body": f"{msg}\n\nThe branch `{BRANCH}` was left in place so nothing is lost."})
 
 
+IG_VERSIONS = [(1080, 11), (720, 9), (720, 6)]   # (width, target MB): Instagram fails to process large files
+
+
+def ig_versions(src, tmp, jid):
+    """Re-encode the video into the sizes in IG_VERSIONS (H.264 High, AAC, fast start), largest first."""
+    dur = float(subprocess.run(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", src],
+                               capture_output=True, text=True, check=True).stdout.strip())
+    out = []
+    for i, (w, mb) in enumerate(IG_VERSIONS):
+        kbps = max(400, int(mb * 8 * 1024 / dur) - 128)
+        path = os.path.join(tmp, f"{jid}-{i}.mp4")
+        subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", src, "-vf", f"scale={w}:-2", "-c:v", "libx264", "-preset", "medium",
+                        "-profile:v", "high", "-pix_fmt", "yuv420p", "-b:v", f"{kbps}k", "-maxrate", f"{int(kbps * 1.5)}k",
+                        "-bufsize", f"{kbps * 2}k", "-c:a", "aac", "-b:a", "128k", "-ar", "44100", "-movflags", "+faststart", path],
+                       check=True)
+        print(f"{jid}: Instagram version {i}: {w} wide, {os.path.getsize(path) // 1048576} MB")
+        out.append(path)
+    return out
+
+
 def norm(t):
     return re.sub(r"\W+", " ", t).strip().lower()
 
@@ -112,9 +132,13 @@ def main():
             jid = f"{ch}--{slug}--{kind}"
             if os.path.exists(f"queue/{jid}.json"):
                 sys.exit(f"job {jid} is already queued")
-            asset = f"{jid}--0.mp4.enc"
-            files.append((os.path.join(tmp, asset), src, asset))
-            base = {"id": jid, "channel": ch, "slug": slug, "assets": [asset], "status": "pending",
+            if kind == "ig":      # Instagram gets three smaller versions, as the studio PC makes them
+                assets = []
+                for i, version in enumerate(ig_versions(src, tmp, jid)):
+                    asset = f"{jid}--{i}.mp4.enc"; files.append((None, version, asset)); assets.append(asset)
+            else:
+                asset = f"{jid}--0.mp4.enc"; files.append((None, src, asset)); assets = [asset]
+            base = {"id": jid, "channel": ch, "slug": slug, "assets": assets, "status": "pending",
                     "created": now().strftime(FMT), "log": []}
             if kind == "yt":
                 y = part
