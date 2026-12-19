@@ -1,0 +1,70 @@
+creators:
+- handle: '@jynxzi'
+  name: Jynxzi
+  twitch_login: jynxzi
+  credit:
+    twitch: https://www.twitch.tv/jynxzi
+- handle: '@stableronaldo'
+  name: stableronaldo
+  twitch_login: stableronaldo
+  credit:
+    twitch: https://www.twitch.tv/stableronaldo
+- handle: '@kaicenat'
+  name: KaiCenat
+  twitch_login: kaicenat
+  credit:
+    twitch: https://www.twitch.tv/kaicenat
+- handle: '@theburntpeanut'
+  name: TheBurnPeanut
+  twitch_login: theburntpeanut
+  credit:
+    twitch: https://www.twitch.tv/theburntpeanut
+- handle: '@zackrawrr'
+  name: zackrawrr
+  twitch_login: zackrawrr
+  credit:
+    twitch: https://www.twitch.tv/zackrawrr
+- handle: '@xqc'
+  name: xqc
+  twitch_login: xqc
+- handle: '@caseoh_'
+  name: caseoh_
+  twitch_login: caseoh_
+- handle: '@ishowspeed'
+  name: ishowspeed
+  twitch_login: ishowspeed
+- handle: '@summit1g'
+  name: summit1g
+  twitch_login: summit1g
+- handle: '@timthetatman'
+  name: timthetatman
+  twitch_login: timthetatman
+- handle: '@hasanabi'
+  name: hasanabi
+  twitch_login: hasanabi
+- handle: '@fanum'
+  name: fanum
+  twitch_login: fanum
+- handle: '@agent00'
+  name: agent00
+  twitch_login: agent00
+- handle: '@jasontheween'
+  name: jasontheween
+  twitch_login: jasontheween
+- handle: '@extraemily'
+  name: extraemily
+  twitch_login: extraemily
+- handle: '@marlon'
+  name: marlon
+  twitch_login: marlon
+- handle: '@lirik'
+  name: lirik
+  twitch_login: lirik
+- handle: '@penta'
+  name: penta
+  twitch_login: penta
+- handle: '@testyment'
+  name: testyment
+  twitch_login: testyment
+  credit:
+    twitch: https://www.twitch.tv/testyment
