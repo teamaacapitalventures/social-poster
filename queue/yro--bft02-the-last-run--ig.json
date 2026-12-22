@@ -12,6 +12,13 @@
   "yro--bft02-the-last-run--ig--1.mp4.enc",
   "yro--bft02-the-last-run--ig--2.mp4.enc"
  ],
- "status": "pending",
- "created": "2026-12-21T22:35:11Z"
+ "status": "prepared",
+ "created": "2026-12-21T22:35:11Z",
+ "log": [
+  "2026-12-22T14:00:59Z Instagram couldn't process yro--bft02-the-last-run--ig--0.mp4.enc in time; trying the next size",
+  "2026-12-22T14:01:35Z Instagram couldn't process yro--bft02-the-last-run--ig--1.mp4.enc in time; trying the next size",
+  "2026-12-22T14:02:01Z uploaded yro--bft02-the-last-run--ig--2.mp4.enc"
+ ],
+ "container": "17916604983378916",
+ "updated": "2026-12-22T14:02:01Z"
 }
