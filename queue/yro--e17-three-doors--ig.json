@@ -1,0 +1,26 @@
+{
+ "id": "yro--e17-three-doors--ig",
+ "channel": "yro",
+ "kind": "ig_reel",
+ "slug": "e17-three-doors",
+ "publish_at": "2026-12-17T17:00:00Z",
+ "caption": "Three doors, one car. Would you stay or switch?\n\nReal figures from published sources, listed in the YouTube description. Animated with code; narration voice generated with AI.\n\n#montyhall #probability #math #didyouknow #yourrealodds",
+ "cover_url": null,
+ "first_comment": null,
+ "assets": [
+  "yro--e17-three-doors--ig--0.mp4.enc",
+  "yro--e17-three-doors--ig--1.mp4.enc",
+  "yro--e17-three-doors--ig--2.mp4.enc"
+ ],
+ "status": "published",
+ "created": "2026-12-16T22:34:40Z",
+ "log": [
+  "2026-12-17T14:00:52Z uploaded yro--e17-three-doors--ig--0.mp4.enc",
+  "2026-12-17T17:00:14Z published https://www.instagram.com/reel/DhDV-M3ibEZ/"
+ ],
+ "container": "17915491233378916",
+ "updated": "2026-12-17T17:00:14Z",
+ "media_id": "17910207744356714",
+ "permalink": "https://www.instagram.com/reel/DhDV-M3ibEZ/",
+ "published_at": "2026-12-17T17:00:14Z"
+}

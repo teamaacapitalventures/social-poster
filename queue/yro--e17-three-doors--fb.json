@@ -1,0 +1,22 @@
+{
+ "id": "yro--e17-three-doors--fb",
+ "channel": "yro",
+ "kind": "fb_reel",
+ "slug": "e17-three-doors",
+ "publish_at": "2026-12-17T17:00:00Z",
+ "description": "Three doors, one car. Would you stay or switch?\n\nReal figures from published sources, listed in the YouTube description. Animated with code; narration voice generated with AI.\n\n#montyhall #probability #math #didyouknow #yourrealodds",
+ "title": "Three doors, one car. Would you stay or switch?",
+ "cover_url": null,
+ "assets": [
+  "yro--e17-three-doors--fb--0.mp4.enc"
+ ],
+ "status": "published",
+ "created": "2026-12-16T22:34:47Z",
+ "video_id": "29505503049118273",
+ "updated": "2026-12-17T16:59:11Z",
+ "permalink": "https://www.facebook.com/reel/29505503049118273",
+ "published_at": "2026-12-17T16:59:11Z",
+ "log": [
+  "2026-12-17T16:59:11Z published https://www.facebook.com/reel/29505503049118273"
+ ]
+}
