@@ -1,0 +1,16 @@
+{
+ "id": "gto--pa-memory-pads--ig",
+ "channel": "gto",
+ "kind": "ig_reel",
+ "slug": "pa-memory-pads",
+ "publish_at": "2026-12-27T19:00:00Z",
+ "caption": "8 lights, getting faster. Comment the numbers in order before the replay.\n\n#memorytest #braingames #puzzle",
+ "cover_url": "https://teamaacapitalventures.github.io/sltu-publisher/covers/gto/pa-memory-pads.jpg",
+ "first_comment": null,
+ "assets": [
+  "gto--pa-memory-pads--ig--0.mp4.enc",
+  "gto--pa-memory-pads--ig--1.mp4.enc"
+ ],
+ "status": "pending",
+ "created": "2026-12-24T20:21:11Z"
+}
