@@ -1,0 +1,17 @@
+{
+ "id": "gto--pa-rhythm--ig",
+ "channel": "gto",
+ "kind": "ig_reel",
+ "slug": "pa-rhythm",
+ "publish_at": "2026-12-24T20:45:00Z",
+ "caption": "Tap along with BOTH hands (a table works). Four levels, each harder than the last. Which level stopped you? Comment 1, 2, 3 or 4.\n\n#rhythm #playalong #braingames",
+ "cover_url": "https://teamaacapitalventures.github.io/sltu-publisher/covers/gto/pa-rhythm.jpg",
+ "first_comment": null,
+ "assets": [
+  "gto--pa-rhythm--ig--0.mp4.enc",
+  "gto--pa-rhythm--ig--1.mp4.enc",
+  "gto--pa-rhythm--ig--2.mp4.enc"
+ ],
+ "status": "pending",
+ "created": "2026-12-24T20:16:41Z"
+}
