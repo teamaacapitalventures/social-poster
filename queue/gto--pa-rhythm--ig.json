@@ -12,7 +12,7 @@
   "gto--pa-rhythm--ig--1.mp4.enc",
   "gto--pa-rhythm--ig--2.mp4.enc"
  ],
- "status": "prepared",
+ "status": "publishing",
  "created": "2026-12-24T20:16:41Z",
  "log": [
   "2026-12-24T20:24:05Z Instagram couldn't process gto--pa-rhythm--ig--0.mp4.enc in time; trying the next size",
@@ -24,6 +24,6 @@
  ],
  "tries": 1,
  "retry_after": "2026-12-24T20:30:12Z",
- "updated": "2026-12-24T20:31:43Z",
+ "updated": "2026-12-24T20:45:00Z",
  "container": "18120852419614490"
 }
