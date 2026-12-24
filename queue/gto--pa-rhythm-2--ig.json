@@ -1,0 +1,17 @@
+{
+ "id": "gto--pa-rhythm-2--ig",
+ "channel": "gto",
+ "kind": "ig_reel",
+ "slug": "pa-rhythm-2",
+ "publish_at": "2026-12-30T12:00:00Z",
+ "caption": "Round 2. Tap along with BOTH hands, and this time the hands trade jobs. Which level stopped you? Comment 1, 2, 3 or 4.\n\n#rhythm #playalong #braingames",
+ "cover_url": "https://teamaacapitalventures.github.io/sltu-publisher/covers/gto/pa-rhythm-2.jpg",
+ "first_comment": null,
+ "assets": [
+  "gto--pa-rhythm-2--ig--0.mp4.enc",
+  "gto--pa-rhythm-2--ig--1.mp4.enc",
+  "gto--pa-rhythm-2--ig--2.mp4.enc"
+ ],
+ "status": "pending",
+ "created": "2026-12-24T20:45:46Z"
+}
