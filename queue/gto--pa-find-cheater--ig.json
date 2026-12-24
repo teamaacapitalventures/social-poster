@@ -11,11 +11,15 @@
   "gto--pa-find-cheater--ig--0.mp4.enc",
   "gto--pa-find-cheater--ig--1.mp4.enc"
  ],
- "status": "publishing",
+ "status": "published",
  "created": "2026-12-24T20:17:17Z",
  "log": [
-  "2026-12-24T20:25:46Z uploaded gto--pa-find-cheater--ig--0.mp4.enc"
+  "2026-12-24T20:25:46Z uploaded gto--pa-find-cheater--ig--0.mp4.enc",
+  "2026-12-24T21:30:11Z published https://www.instagram.com/reel/DhWDloASEtm/"
  ],
  "container": "18120851714614490",
- "updated": "2026-12-24T21:30:00Z"
+ "updated": "2026-12-24T21:30:11Z",
+ "media_id": "18087780716445426",
+ "permalink": "https://www.instagram.com/reel/DhWDloASEtm/",
+ "published_at": "2026-12-24T21:30:11Z"
 }
