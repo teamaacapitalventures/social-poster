@@ -1,0 +1,17 @@
+{
+ "id": "gto--pa-track-balls--ig",
+ "channel": "gto",
+ "kind": "ig_reel",
+ "slug": "pa-track-balls",
+ "publish_at": "2026-12-27T12:00:00Z",
+ "caption": "3 red balls, 12 in total. Follow them to the end, then comment the 3 numbers before the reveal.\n\n#eyetest #focus #braingames",
+ "cover_url": "https://teamaacapitalventures.github.io/sltu-publisher/covers/gto/pa-track-balls.jpg",
+ "first_comment": null,
+ "assets": [
+  "gto--pa-track-balls--ig--0.mp4.enc",
+  "gto--pa-track-balls--ig--1.mp4.enc",
+  "gto--pa-track-balls--ig--2.mp4.enc"
+ ],
+ "status": "pending",
+ "created": "2026-12-24T20:20:53Z"
+}
