@@ -1,0 +1,17 @@
+{
+ "id": "gto--pa-stroop-speed--ig",
+ "channel": "gto",
+ "kind": "ig_reel",
+ "slug": "pa-stroop-speed",
+ "publish_at": "2026-12-25T19:00:00Z",
+ "caption": "12 words. Say the ink color, not what it spells. Comment your score out of 12.\n\n#braintest #puzzle #braingames",
+ "cover_url": "https://teamaacapitalventures.github.io/sltu-publisher/covers/gto/pa-stroop-speed.jpg",
+ "first_comment": null,
+ "assets": [
+  "gto--pa-stroop-speed--ig--0.mp4.enc",
+  "gto--pa-stroop-speed--ig--1.mp4.enc",
+  "gto--pa-stroop-speed--ig--2.mp4.enc"
+ ],
+ "status": "pending",
+ "created": "2026-12-24T20:18:33Z"
+}
