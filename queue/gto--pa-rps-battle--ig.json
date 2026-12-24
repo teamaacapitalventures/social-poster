@@ -1,0 +1,17 @@
+{
+ "id": "gto--pa-rps-battle--ig",
+ "channel": "gto",
+ "kind": "ig_reel",
+ "slug": "pa-rps-battle",
+ "publish_at": "2026-12-26T12:00:00Z",
+ "caption": "Pick your winner before the fight starts. Rock, paper or scissors? Comment your pick, then watch.\n\n#rockpaperscissors #simulation #satisfying",
+ "cover_url": "https://teamaacapitalventures.github.io/sltu-publisher/covers/gto/pa-rps-battle.jpg",
+ "first_comment": null,
+ "assets": [
+  "gto--pa-rps-battle--ig--0.mp4.enc",
+  "gto--pa-rps-battle--ig--1.mp4.enc",
+  "gto--pa-rps-battle--ig--2.mp4.enc"
+ ],
+ "status": "pending",
+ "created": "2026-12-24T20:19:25Z"
+}
