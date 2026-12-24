@@ -1,0 +1,17 @@
+{
+ "id": "gto--pa-find-spinner-2--ig",
+ "channel": "gto",
+ "kind": "ig_reel",
+ "slug": "pa-find-spinner-2",
+ "publish_at": "2027-01-01T19:00:00Z",
+ "caption": "One arrow is spinning against the rest. Comment its coordinate before the ring lands.\n\n#puzzle #findit #eyetest",
+ "cover_url": "https://teamaacapitalventures.github.io/sltu-publisher/covers/gto/pa-find-spinner-2.jpg",
+ "first_comment": null,
+ "assets": [
+  "gto--pa-find-spinner-2--ig--0.mp4.enc",
+  "gto--pa-find-spinner-2--ig--1.mp4.enc",
+  "gto--pa-find-spinner-2--ig--2.mp4.enc"
+ ],
+ "status": "pending",
+ "created": "2026-12-24T20:49:16Z"
+}
