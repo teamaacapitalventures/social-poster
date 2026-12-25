@@ -12,15 +12,18 @@
   "gto--pa-stroop-speed--ig--1.mp4.enc",
   "gto--pa-stroop-speed--ig--2.mp4.enc"
  ],
- "status": "pending",
+ "status": "prepared",
  "created": "2026-12-24T20:18:33Z",
  "log": [
   "2026-12-25T16:00:49Z Instagram couldn't process gto--pa-stroop-speed--ig--0.mp4.enc in time; trying the next size",
   "2026-12-25T16:01:23Z Instagram couldn't process gto--pa-stroop-speed--ig--1.mp4.enc in time; trying the next size",
   "2026-12-25T16:01:56Z Instagram couldn't process gto--pa-stroop-speed--ig--2.mp4.enc in time; trying the next size",
-  "2026-12-25T16:01:56Z try 1 failed: Instagram refused every size of this video"
+  "2026-12-25T16:01:56Z try 1 failed: Instagram refused every size of this video",
+  "2026-12-25T16:07:31Z Instagram couldn't process gto--pa-stroop-speed--ig--0.mp4.enc in time; trying the next size",
+  "2026-12-25T16:07:52Z uploaded gto--pa-stroop-speed--ig--1.mp4.enc"
  ],
  "tries": 1,
  "retry_after": "2026-12-25T16:06:56Z",
- "updated": "2026-12-25T16:01:56Z"
+ "updated": "2026-12-25T16:07:52Z",
+ "container": "18121021676614490"
 }
