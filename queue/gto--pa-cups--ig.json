@@ -12,11 +12,15 @@
   "gto--pa-cups--ig--1.mp4.enc",
   "gto--pa-cups--ig--2.mp4.enc"
  ],
- "status": "publishing",
+ "status": "published",
  "created": "2026-12-24T20:18:02Z",
  "log": [
-  "2026-12-25T09:01:00Z uploaded gto--pa-cups--ig--0.mp4.enc"
+  "2026-12-25T09:01:00Z uploaded gto--pa-cups--ig--0.mp4.enc",
+  "2026-12-25T12:00:12Z published https://www.instagram.com/reel/DhXaBgmOyMd/"
  ],
  "container": "18120958322614490",
- "updated": "2026-12-25T12:00:00Z"
+ "updated": "2026-12-25T12:00:12Z",
+ "media_id": "18070570688650163",
+ "permalink": "https://www.instagram.com/reel/DhXaBgmOyMd/",
+ "published_at": "2026-12-25T12:00:12Z"
 }
