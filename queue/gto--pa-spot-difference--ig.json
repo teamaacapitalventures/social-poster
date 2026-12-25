@@ -1,0 +1,17 @@
+{
+ "id": "gto--pa-spot-difference--ig",
+ "channel": "gto",
+ "kind": "ig_reel",
+ "slug": "pa-spot-difference",
+ "publish_at": "2026-12-27T16:00:00Z",
+ "caption": "Night market, three changes, 16 seconds. How many did you find before the reveal? Comment 0, 1, 2 or 3.\n\n#spotthedifference #puzzle #braingames",
+ "cover_url": "https://teamaacapitalventures.github.io/sltu-publisher/covers/gto/pa-spot-difference.jpg",
+ "first_comment": null,
+ "assets": [
+  "gto--pa-spot-difference--ig--0.mp4.enc",
+  "gto--pa-spot-difference--ig--1.mp4.enc",
+  "gto--pa-spot-difference--ig--2.mp4.enc"
+ ],
+ "status": "pending",
+ "created": "2026-12-25T14:02:11Z"
+}
