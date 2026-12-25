@@ -1,0 +1,17 @@
+{
+ "id": "gto--pa-quick-math--ig",
+ "channel": "gto",
+ "kind": "ig_reel",
+ "slug": "pa-quick-math",
+ "publish_at": "2026-12-28T16:00:00Z",
+ "caption": "10 sums, less time on every one. Say each answer out loud, then comment your score out of 10.\n\n#math #mentalmath #braingames",
+ "cover_url": "https://teamaacapitalventures.github.io/sltu-publisher/covers/gto/pa-quick-math.jpg",
+ "first_comment": null,
+ "assets": [
+  "gto--pa-quick-math--ig--0.mp4.enc",
+  "gto--pa-quick-math--ig--1.mp4.enc",
+  "gto--pa-quick-math--ig--2.mp4.enc"
+ ],
+ "status": "pending",
+ "created": "2026-12-25T14:02:32Z"
+}
