@@ -1,0 +1,17 @@
+{
+ "id": "gto--pa-copy-beat--ig",
+ "channel": "gto",
+ "kind": "ig_reel",
+ "slug": "pa-copy-beat",
+ "publish_at": "2026-12-26T16:00:00Z",
+ "caption": "Listen, then tap it back on a table. Five rounds, two hands from round 3. Which round broke you? Comment 1, 2, 3, 4 or 5.\n\n#rhythm #playalong #braingames",
+ "cover_url": "https://teamaacapitalventures.github.io/sltu-publisher/covers/gto/pa-copy-beat.jpg",
+ "first_comment": null,
+ "assets": [
+  "gto--pa-copy-beat--ig--0.mp4.enc",
+  "gto--pa-copy-beat--ig--1.mp4.enc",
+  "gto--pa-copy-beat--ig--2.mp4.enc"
+ ],
+ "status": "pending",
+ "created": "2026-12-25T14:01:46Z"
+}
