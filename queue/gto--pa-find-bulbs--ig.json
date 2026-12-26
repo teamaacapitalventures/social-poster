@@ -4,14 +4,13 @@
  "kind": "ig_reel",
  "slug": "pa-find-bulbs",
  "publish_at": "2026-12-29T19:00:00Z",
- "caption": "80 bulbs. One never turns off. Find it, then comment the coordinate (like D6) before the reveal.\n\n#puzzle #findit #eyetest",
+ "caption": "30 bulbs. One never turns off. Find it, then comment the coordinate (like C2) before the reveal.\n\n#puzzle #findit #eyetest",
  "cover_url": "https://teamaacapitalventures.github.io/sltu-publisher/covers/gto/pa-find-bulbs.jpg",
  "first_comment": null,
  "assets": [
   "gto--pa-find-bulbs--ig--0.mp4.enc",
-  "gto--pa-find-bulbs--ig--1.mp4.enc",
-  "gto--pa-find-bulbs--ig--2.mp4.enc"
+  "gto--pa-find-bulbs--ig--1.mp4.enc"
  ],
  "status": "pending",
- "created": "2026-12-24T20:24:57Z"
+ "created": "2026-12-26T12:16:50Z"
 }
