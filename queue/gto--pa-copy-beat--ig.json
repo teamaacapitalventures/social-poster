@@ -12,11 +12,11 @@
   "gto--pa-copy-beat--ig--1.mp4.enc",
   "gto--pa-copy-beat--ig--2.mp4.enc"
  ],
- "status": "prepared",
+ "status": "publishing",
  "created": "2026-12-25T14:01:46Z",
  "log": [
   "2026-12-26T13:00:53Z uploaded gto--pa-copy-beat--ig--0.mp4.enc"
  ],
  "container": "18121187591614490",
- "updated": "2026-12-26T13:00:53Z"
+ "updated": "2026-12-26T16:01:05Z"
 }
