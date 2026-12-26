@@ -56,7 +56,9 @@ def alert(msg):
                   json={"title": f"Intake failed: {BRANCH}", "body": f"{msg}\n\nThe branch `{BRANCH}` was left in place so nothing is lost."})
 
 
-IG_VERSIONS = [(1080, 11), (720, 9), (720, 6)]   # (width, target MB): Instagram fails to process large files
+# (width, target MB), largest first. Instagram gives up after about 30 seconds of processing, which depends on the picture
+# size and the length, not the file size: for a 1:56 video 1080 and 720 wide mostly fail and 540 wide takes 22 s (26 Dec 2026).
+IG_VERSIONS = [(720, 6), (640, 6), (540, 6), (540, 4)]
 
 
 def ig_versions(src, tmp, jid):
@@ -65,11 +67,11 @@ def ig_versions(src, tmp, jid):
                                capture_output=True, text=True, check=True).stdout.strip())
     out = []
     for i, (w, mb) in enumerate(IG_VERSIONS):
-        kbps = max(400, int(mb * 8 * 1024 / dur) - 128)
+        kbps = max(250, int(mb * 8 * 1024 / dur) - 96)
         path = os.path.join(tmp, f"{jid}-{i}.mp4")
         subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", src, "-vf", f"scale={w}:-2", "-c:v", "libx264", "-preset", "medium",
                         "-profile:v", "high", "-pix_fmt", "yuv420p", "-b:v", f"{kbps}k", "-maxrate", f"{int(kbps * 1.5)}k",
-                        "-bufsize", f"{kbps * 2}k", "-c:a", "aac", "-b:a", "128k", "-ar", "44100", "-movflags", "+faststart", path],
+                        "-bufsize", f"{kbps * 2}k", "-c:a", "aac", "-b:a", "96k", "-ar", "44100", "-movflags", "+faststart", path],
                        check=True)
         print(f"{jid}: Instagram version {i}: {w} wide, {os.path.getsize(path) // 1048576} MB")
         out.append(path)
@@ -132,7 +134,7 @@ def main():
             jid = f"{ch}--{slug}--{kind}"
             if os.path.exists(f"queue/{jid}.json"):
                 sys.exit(f"job {jid} is already queued")
-            if kind == "ig":      # Instagram gets three smaller versions, as the studio PC makes them
+            if kind == "ig":      # Instagram gets smaller versions; the poster uses the first it accepts
                 assets = []
                 for i, version in enumerate(ig_versions(src, tmp, jid)):
                     asset = f"{jid}--{i}.mp4.enc"; files.append((None, version, asset)); assets.append(asset)

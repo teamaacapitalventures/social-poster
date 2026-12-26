@@ -1,6 +1,5 @@
 name: ig-size-check
-# Temporary: uploads a 1:56 test video (the Ravana one, looped) to Instagram as unpublished containers, to see which
-# settings it can process. Nothing is published; Instagram discards an unpublished container after a day.
+# Temporary: runs the intake's own Instagram versions of the Ravana videos through Instagram, unpublished.
 on:
   push:
     branches: ["claude/dharmic-whys"]
@@ -14,13 +13,7 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        include:
-          - {w: 1080, mb: 11, chunk: 64}
-          - {w: 720, mb: 6, chunk: 64}
-          - {w: 720, mb: 5, chunk: 2}
-          - {w: 720, mb: 4, chunk: 2}
-          - {w: 540, mb: 6, chunk: 2}
-          - {w: 540, mb: 4, chunk: 2}
+        ch: [dw, pk]
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -30,38 +23,22 @@ jobs:
       - run: command -v ffmpeg || (sudo apt-get update -q && sudo apt-get install -y -q ffmpeg)
       - env:
           POSTER_KEY: ${{ secrets.POSTER_KEY }}
+          DW_META: ${{ secrets.DW_META }}
           PK_META: ${{ secrets.PK_META }}
           GH_TOKEN: ${{ github.token }}
-          W: ${{ matrix.w }}
-          MB: ${{ matrix.mb }}
-          CHUNK: ${{ matrix.chunk }}
+          BRANCH: check
+          CH: ${{ matrix.ch }}
         run: |
           cat > /tmp/check.py <<'PY'
-          import os, subprocess, sys, time
+          import os, sys, tempfile
           sys.path.insert(0, "poster")
-          import run
-          W, MB, CHUNK = (int(os.environ[k]) for k in ("W", "MB", "CHUNK"))
-          c = run.secret("pk", "META"); g = run.Graph(c["page_token"]); ig = c["ig_user_id"]
-          src = run.asset_file("pk--ravana-lessons--ig--0.mp4.enc"); out = "/tmp/out.mp4"; dur = 116
-          kbps = int(MB * 8 * 1024 / dur) - 96
-          subprocess.run(["ffmpeg", "-v", "error", "-y", "-stream_loop", "1", "-i", src, "-t", str(dur), "-vf", f"scale={W}:-2", "-c:v", "libx264",
-                          "-preset", "medium", "-profile:v", "high", "-pix_fmt", "yuv420p", "-b:v", f"{kbps}k", "-maxrate", f"{int(kbps * 1.5)}k",
-                          "-bufsize", f"{kbps * 2}k", "-c:a", "aac", "-b:a", "96k", "-ar", "44100", "-movflags", "+faststart", out], check=True)
-          size = os.path.getsize(out) / 1048576
-          for n in (1, 2):
-              t0 = time.time()
-              box = g.post(f"{ig}/media", media_type="REELS", upload_type="resumable", caption="size check, never published", share_to_feed="true", thumb_offset="1500")
-              try:
-                  g.upload(box.get("uri") or f"https://rupload.facebook.com/ig-api-upload/{run.VERSION}/{box['id']}", out, chunk=CHUNK * 1024 * 1024)
-                  up = time.time() - t0
-                  while True:
-                      st = g.get(box["id"], fields="status_code,status")
-                      if st.get("status_code") != "IN_PROGRESS" or time.time() - t0 > 180:
-                          break
-                      time.sleep(5)
-                  res = f"{st.get('status_code')} (upload {up:.0f}s)"
-              except run.MetaError as err:
-                  res = f"REFUSED {str(err)[:160]}"
-              print(f"RESULT {W} wide, {size:.1f} MB, chunk {CHUNK} MB, try {n}: {res} ({time.time() - t0:.0f}s)", flush=True)
+          import run, intake
+          ch = os.environ["CH"]; run.save = lambda e, msg: None   # the poster's own upload step, without the queue file
+          src = run.asset_file(f"{ch}--ravana-lessons--ig--0.mp4.enc")
+          paths = {os.path.basename(p): p for p in intake.ig_versions(src, tempfile.mkdtemp(), ch)}
+          run.asset_file = lambda name: paths[name]
+          e = {"id": ch, "channel": ch, "assets": list(paths), "caption": "size check, never published"}
+          g, ig, cid = run.ig_prepare(e)
+          print("RESULT", ch, "ready to publish:", e["log"][-1], flush=True)
           PY
           python /tmp/check.py
