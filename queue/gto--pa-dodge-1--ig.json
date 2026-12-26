@@ -12,6 +12,11 @@
   "gto--pa-dodge-1--ig--1.mp4.enc",
   "gto--pa-dodge-1--ig--2.mp4.enc"
  ],
- "status": "pending",
- "created": "2026-12-26T16:45:11Z"
+ "status": "prepared",
+ "created": "2026-12-26T16:45:11Z",
+ "log": [
+  "2026-12-26T16:46:04Z uploaded gto--pa-dodge-1--ig--0.mp4.enc"
+ ],
+ "container": "18121221389614490",
+ "updated": "2026-12-26T16:46:04Z"
 }
