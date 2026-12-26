@@ -12,11 +12,15 @@
   "gto--pa-copy-beat--ig--1.mp4.enc",
   "gto--pa-copy-beat--ig--2.mp4.enc"
  ],
- "status": "publishing",
+ "status": "published",
  "created": "2026-12-25T14:01:46Z",
  "log": [
-  "2026-12-26T13:00:53Z uploaded gto--pa-copy-beat--ig--0.mp4.enc"
+  "2026-12-26T13:00:53Z uploaded gto--pa-copy-beat--ig--0.mp4.enc",
+  "2026-12-26T16:01:18Z published https://www.instagram.com/reel/DhaaRTvJy7O/"
  ],
  "container": "18121187591614490",
- "updated": "2026-12-26T16:01:05Z"
+ "updated": "2026-12-26T16:01:18Z",
+ "media_id": "18165893896508016",
+ "permalink": "https://www.instagram.com/reel/DhaaRTvJy7O/",
+ "published_at": "2026-12-26T16:01:18Z"
 }
