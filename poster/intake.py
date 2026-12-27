@@ -58,7 +58,8 @@ def alert(msg):
 
 # (width, target MB), largest first. Instagram gives up after about 30 seconds of processing, which depends on the picture
 # size and the length, not the file size: for a 1:56 video 1080 and 720 wide mostly fail and 540 wide takes 22 s (26 Dec 2026).
-IG_VERSIONS = [(720, 6), (640, 6), (540, 6), (540, 4)]
+# For a 2:30 video, 540 wide would take about 28 s, so the last one is 480 wide (about 23 s).
+IG_VERSIONS = [(720, 6), (640, 6), (540, 6), (480, 5)]
 
 
 def ig_versions(src, tmp, jid):
