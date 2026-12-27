@@ -54,6 +54,8 @@ jobs:
           DW_YT: ${{ secrets.DW_YT }}
           PK_META: ${{ secrets.PK_META }}
           PK_YT: ${{ secrets.PK_YT }}
+          NC_META: ${{ secrets.NC_META }}
+          NC_YT: ${{ secrets.NC_YT }}
           GH_TOKEN: ${{ github.token }}
           DRY: ${{ inputs.dry || 'false' }}
           FORCE: ${{ inputs.force || 'false' }}
