@@ -5,7 +5,7 @@
  "assets": [
   "nc--01-antiperspirant-full--yt--0.mp4.enc"
  ],
- "status": "pending",
+ "status": "publishing",
  "created": "2026-12-27T19:26:30Z",
  "log": [
   "2026-12-27T19:30:26Z try 1 failed: no NC_YT secret",
@@ -29,5 +29,5 @@
  "category_id": "27",
  "expect_channel_id": "UCS4_2ReKE2PbV2ZAFxjWdFg",
  "synthetic": true,
- "updated": "2026-12-27T20:50:16Z"
+ "updated": "2026-12-27T20:51:21Z"
 }
