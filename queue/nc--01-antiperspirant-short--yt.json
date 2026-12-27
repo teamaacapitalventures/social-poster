@@ -7,7 +7,9 @@
  ],
  "status": "pending",
  "created": "2026-12-27T19:25:52Z",
- "log": [],
+ "log": [
+  "2026-12-27T19:30:25Z try 1 failed: no NC_YT secret"
+ ],
  "kind": "yt_upload",
  "publish_at": "2026-12-27T19:25:52Z",
  "public_at": "2026-12-28T12:30:00Z",
@@ -22,5 +24,8 @@
  "language": "en",
  "category_id": "27",
  "expect_channel_id": "UCS4_2ReKE2PbV2ZAFxjWdFg",
- "synthetic": true
+ "synthetic": true,
+ "tries": 1,
+ "retry_after": "2026-12-27T19:35:25Z",
+ "updated": "2026-12-27T19:30:25Z"
 }
