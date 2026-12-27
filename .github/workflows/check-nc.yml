@@ -1,0 +1,83 @@
+name: check Nosy Cupboard sign-ins
+# Temporary, on a side branch: asks YouTube and Instagram who the two secrets belong to. Posts nothing.
+on:
+  push:
+    branches: [claude/beautiful-hamilton-r18i1l]
+    paths: [.github/workflows/check-nc.yml]
+permissions: {}
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: YouTube
+        env:
+          NC_YT: ${{ secrets.NC_YT }}
+        run: |
+          python3 - <<'PY'
+          import json, os, sys, urllib.error, urllib.parse, urllib.request
+          def fail(m):
+              print(f"::error title=YouTube::{m}"); sys.exit(1)
+          def call(url, data=None, headers={}):
+              try:
+                  with urllib.request.urlopen(urllib.request.Request(url, data=data, headers=headers), timeout=30) as r:
+                      return json.load(r)
+              except urllib.error.HTTPError as e:
+                  fail(f"refused, HTTP {e.code}: {str(json.load(e).get('error'))[:200]}")
+              except Exception as e:
+                  fail(f"couldn't connect ({type(e).__name__})")
+          raw = os.environ.get("NC_YT", "").strip()
+          if not raw:
+              fail("NC_YT is not set")
+          try:
+              c = json.loads(raw); form = {k: c[k] for k in ("client_id", "client_secret", "refresh_token")}
+          except Exception:
+              fail("NC_YT is not the sign-in JSON")
+          t = call("https://oauth2.googleapis.com/token", urllib.parse.urlencode({**form, "grant_type": "refresh_token"}).encode())
+          if "youtube.upload" not in t.get("scope", ""):
+              fail("the sign-in has no permission to upload")
+          items = call("https://www.googleapis.com/youtube/v3/channels?part=snippet&mine=true",
+                       headers={"Authorization": f"Bearer {t['access_token']}"}).get("items", [])
+          if [i["id"] for i in items] != ["UCS4_2ReKE2PbV2ZAFxjWdFg"]:
+              fail(f"signed in to {[i['snippet']['title'] for i in items]}, not Nosy Cupboard")
+          print(f"::notice title=YouTube::signed in to {items[0]['snippet']['title']}, with permission to upload")
+          PY
+      - name: Instagram
+        if: always()
+        env:
+          NC_META: ${{ secrets.NC_META }}
+        run: |
+          python3 - <<'PY'
+          import json, os, sys, urllib.error, urllib.request
+          def fail(m):
+              print(f"::error title=Instagram::{m}"); sys.exit(1)
+          raw = os.environ.get("NC_META", "").strip()
+          if not raw:
+              fail("NC_META is not set")
+          try:
+              c = json.loads(raw); token, ig, page = c["page_token"], str(c["ig_user_id"]), str(c["page_id"])
+          except Exception:
+              fail("NC_META is not the sign-in JSON")
+          def call(path, soft=False):
+              req = urllib.request.Request(f"https://graph.facebook.com/v27.0/{path}", headers={"Authorization": f"OAuth {token}"})
+              try:
+                  with urllib.request.urlopen(req, timeout=30) as r:
+                      return json.load(r)
+              except urllib.error.HTTPError as e:
+                  if soft:
+                      return {}
+                  fail(f"refused, HTTP {e.code}: {str(json.load(e).get('error', {}).get('message'))[:200]}")
+              except Exception as e:
+                  fail(f"couldn't connect ({type(e).__name__})")
+          if str(call("me?fields=id").get("id")) != page:
+              fail("the token is not the Page's own token")
+          name = call(f"{ig}?fields=username").get("username", "")
+          if not name.startswith("nosycupboard"):
+              fail(f"signed in to @{name}, not @nosycupboard")
+          call(f"{ig}/content_publishing_limit?fields=quota_usage")
+          expires = call(f"debug_token?input_token={token}", soft=True).get("data", {}).get("expires_at")
+          if expires:
+              fail(f"the token runs out (at {expires}); make it again with the long-lived token")
+          print(f"::notice title=Instagram::signed in to @{name}, publishing allowed"
+                + (", token does not expire" if expires == 0 else ", expiry not readable"))
+          PY
