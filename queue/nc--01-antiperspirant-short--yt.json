@@ -5,12 +5,13 @@
  "assets": [
   "nc--01-antiperspirant-short--yt--0.mp4.enc"
  ],
- "status": "pending",
+ "status": "failed",
  "created": "2026-12-27T19:25:52Z",
  "log": [
   "2026-12-27T19:30:25Z try 1 failed: no NC_YT secret",
   "2026-12-27T19:35:31Z try 2 failed: no NC_YT secret",
-  "2026-12-27T19:40:37Z try 3 failed: no NC_YT secret"
+  "2026-12-27T19:40:37Z try 3 failed: no NC_YT secret",
+  "2026-12-27T19:45:43Z try 4 failed: no NC_YT secret"
  ],
  "kind": "yt_upload",
  "publish_at": "2026-12-27T19:25:52Z",
@@ -27,7 +28,7 @@
  "category_id": "27",
  "expect_channel_id": "UCS4_2ReKE2PbV2ZAFxjWdFg",
  "synthetic": true,
- "tries": 3,
- "retry_after": "2026-12-27T19:45:37Z",
- "updated": "2026-12-27T19:40:37Z"
+ "tries": 4,
+ "retry_after": "2026-12-27T19:50:43Z",
+ "updated": "2026-12-27T19:45:43Z"
 }
