@@ -1,0 +1,19 @@
+{
+ "id": "nc--02-toothpaste-short--ig",
+ "channel": "nc",
+ "slug": "02-toothpaste-short",
+ "assets": [
+  "nc--02-toothpaste-short--ig--0.mp4.enc",
+  "nc--02-toothpaste-short--ig--1.mp4.enc",
+  "nc--02-toothpaste-short--ig--2.mp4.enc",
+  "nc--02-toothpaste-short--ig--3.mp4.enc"
+ ],
+ "status": "pending",
+ "created": "2026-12-27T19:28:16Z",
+ "log": [],
+ "kind": "ig_reel",
+ "publish_at": "2026-12-29T12:30:00Z",
+ "caption": "The NHS says not to use toothpaste containing sodium lauryl sulphate while you have a mouth ulcer. Here is how strong the research is.\n\nNeither brand has approved this film. Brand names and pictures belong to their owners. General information, not medical advice.\n\n#toothpaste #mouthulcers #SLS #consumeradvice",
+ "cover_url": null,
+ "first_comment": null
+}

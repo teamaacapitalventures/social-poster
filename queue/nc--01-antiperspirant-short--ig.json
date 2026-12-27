@@ -1,0 +1,19 @@
+{
+ "id": "nc--01-antiperspirant-short--ig",
+ "channel": "nc",
+ "slug": "01-antiperspirant-short",
+ "assets": [
+  "nc--01-antiperspirant-short--ig--0.mp4.enc",
+  "nc--01-antiperspirant-short--ig--1.mp4.enc",
+  "nc--01-antiperspirant-short--ig--2.mp4.enc",
+  "nc--01-antiperspirant-short--ig--3.mp4.enc"
+ ],
+ "status": "pending",
+ "created": "2026-12-27T19:26:30Z",
+ "log": [],
+ "kind": "ig_reel",
+ "publish_at": "2026-12-28T12:30:00Z",
+ "caption": "Cancer Research UK says the best studies haven't found a link between aluminium, deodorants and breast cancer. One study did find one, and here is why it isn't proof.\n\nNeither brand has approved this film. Brand names and pictures belong to their owners. General information, not medical advice.\n\n#antiperspirant #deodorant #aluminium #consumeradvice",
+ "cover_url": null,
+ "first_comment": null
+}

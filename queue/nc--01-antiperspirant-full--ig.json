@@ -1,0 +1,19 @@
+{
+ "id": "nc--01-antiperspirant-full--ig",
+ "channel": "nc",
+ "slug": "01-antiperspirant-full",
+ "assets": [
+  "nc--01-antiperspirant-full--ig--0.mp4.enc",
+  "nc--01-antiperspirant-full--ig--1.mp4.enc",
+  "nc--01-antiperspirant-full--ig--2.mp4.enc",
+  "nc--01-antiperspirant-full--ig--3.mp4.enc"
+ ],
+ "status": "pending",
+ "created": "2026-12-27T19:27:41Z",
+ "log": [],
+ "kind": "ig_reel",
+ "publish_at": "2026-12-28T19:00:00Z",
+ "caption": "NIVEA Pearl & Beauty spray and Wild's stick deodorant: what the evidence says about aluminium. One stops sweat, one doesn't.\n\nNeither brand has approved this film. Brand names and pictures belong to their owners. General information, not medical advice.\n\n#antiperspirant #deodorant #aluminium #consumeradvice",
+ "cover_url": null,
+ "first_comment": null
+}
