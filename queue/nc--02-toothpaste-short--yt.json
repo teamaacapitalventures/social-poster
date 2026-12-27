@@ -9,7 +9,8 @@
  "created": "2026-12-27T19:27:41Z",
  "log": [
   "2026-12-27T19:30:28Z try 1 failed: no NC_YT secret",
-  "2026-12-27T19:35:34Z try 2 failed: no NC_YT secret"
+  "2026-12-27T19:35:34Z try 2 failed: no NC_YT secret",
+  "2026-12-27T19:40:40Z try 3 failed: no NC_YT secret"
  ],
  "kind": "yt_upload",
  "publish_at": "2026-12-27T19:27:41Z",
@@ -26,7 +27,7 @@
  "category_id": "27",
  "expect_channel_id": "UCS4_2ReKE2PbV2ZAFxjWdFg",
  "synthetic": true,
- "tries": 2,
- "retry_after": "2026-12-27T19:40:34Z",
- "updated": "2026-12-27T19:35:34Z"
+ "tries": 3,
+ "retry_after": "2026-12-27T19:45:40Z",
+ "updated": "2026-12-27T19:40:40Z"
 }
