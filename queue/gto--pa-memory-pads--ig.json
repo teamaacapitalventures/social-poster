@@ -11,6 +11,11 @@
   "gto--pa-memory-pads--ig--0.mp4.enc",
   "gto--pa-memory-pads--ig--1.mp4.enc"
  ],
- "status": "pending",
- "created": "2026-12-26T12:16:18Z"
+ "status": "prepared",
+ "created": "2026-12-26T12:16:18Z",
+ "log": [
+  "2026-12-27T16:00:27Z uploaded gto--pa-memory-pads--ig--0.mp4.enc"
+ ],
+ "container": "18121377119614490",
+ "updated": "2026-12-27T16:00:27Z"
 }
