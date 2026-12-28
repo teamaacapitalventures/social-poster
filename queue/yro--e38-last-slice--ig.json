@@ -1,0 +1,17 @@
+{
+ "id": "yro--e38-last-slice--ig",
+ "channel": "yro",
+ "kind": "ig_reel",
+ "slug": "e38-last-slice",
+ "publish_at": "2026-12-28T17:00:00Z",
+ "caption": "Someone ate your last slice of pizza 🍕 and one of these four did it. Comment the colour: Red, Blue, Green or Pink? Then like and follow for the answer.\n\nAnimated with code; narration voice generated with AI.\n\n#whodunnit #riddle #spotit #yourrealodds",
+ "cover_url": null,
+ "first_comment": null,
+ "assets": [
+  "yro--e38-last-slice--ig--0.mp4.enc",
+  "yro--e38-last-slice--ig--1.mp4.enc",
+  "yro--e38-last-slice--ig--2.mp4.enc"
+ ],
+ "status": "pending",
+ "created": "2026-12-28T13:14:14Z"
+}
