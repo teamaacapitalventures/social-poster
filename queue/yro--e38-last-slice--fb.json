@@ -10,8 +10,13 @@
  "assets": [
   "yro--e38-last-slice--fb--0.mp4.enc"
  ],
- "status": "publishing",
+ "status": "published",
  "created": "2026-12-28T13:14:42Z",
  "video_id": "1162995689674097",
- "updated": "2026-12-28T16:58:47Z"
+ "updated": "2026-12-28T16:58:57Z",
+ "permalink": "https://www.facebook.com/reel/1162995689674097",
+ "published_at": "2026-12-28T16:58:57Z",
+ "log": [
+  "2026-12-28T16:58:57Z published https://www.facebook.com/reel/1162995689674097"
+ ]
 }
