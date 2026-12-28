@@ -6,6 +6,12 @@
  "video_id": "j-M1fSOWli4",
  "publish_at": "2026-12-28T17:00:00Z",
  "text": "Red, Blue, Green or Pink? Drop your colour and your evidence, detective. No spoilers in replies, bestie.",
- "status": "pending",
- "created": "2026-12-28T13:12:23Z"
+ "status": "published",
+ "created": "2026-12-28T13:12:23Z",
+ "comment_id": "Ugy2Of1Noq_vb4WKa8l4AaABAg",
+ "published_at": "2026-12-28T17:01:15Z",
+ "log": [
+  "2026-12-28T17:01:15Z comment posted (Ugy2Of1Noq_vb4WKa8l4AaABAg); pin it by hand"
+ ],
+ "updated": "2026-12-28T17:01:15Z"
 }
