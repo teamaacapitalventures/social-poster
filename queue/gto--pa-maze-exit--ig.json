@@ -12,11 +12,15 @@
   "gto--pa-maze-exit--ig--1.mp4.enc",
   "gto--pa-maze-exit--ig--2.mp4.enc"
  ],
- "status": "publishing",
+ "status": "published",
  "created": "2026-12-24T20:21:50Z",
  "log": [
-  "2026-12-28T09:00:42Z uploaded gto--pa-maze-exit--ig--0.mp4.enc"
+  "2026-12-28T09:00:42Z uploaded gto--pa-maze-exit--ig--0.mp4.enc",
+  "2026-12-28T12:00:13Z published https://www.instagram.com/reel/DhfIXSKCKwb/"
  ],
  "container": "18121473785614490",
- "updated": "2026-12-28T12:00:00Z"
+ "updated": "2026-12-28T12:00:13Z",
+ "media_id": "17923176843551872",
+ "permalink": "https://www.instagram.com/reel/DhfIXSKCKwb/",
+ "published_at": "2026-12-28T12:00:13Z"
 }
