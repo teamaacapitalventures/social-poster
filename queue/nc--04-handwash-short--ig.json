@@ -8,12 +8,15 @@
   "nc--04-handwash-short--ig--2.mp4.enc",
   "nc--04-handwash-short--ig--3.mp4.enc"
  ],
- "status": "pending",
+ "status": "cancelled",
  "created": "2026-12-28T09:46:00Z",
- "log": [],
+ "log": [
+  "2026-12-28T22:43:55Z held: the owner wants a version with the side-by-side comparison"
+ ],
  "kind": "ig_reel",
  "publish_at": "2026-12-30T12:30:00Z",
  "caption": "The label says it kills 99.9% of bacteria. Does that mean less illness than with plain soap?\n\nLike and follow for the next one.\n\nBoth products are one tap away: the link in our profile.\n\nFind them:\nCarex Original: https://www.amazon.co.uk/s?k=Carex+Original+antibacterial+hand+wash+250ml&tag=nosycupboard-21\nFaith in Nature coconut: https://www.amazon.co.uk/dp/B086926KF4?tag=nosycupboard-21\n\nAffiliate links: we may earn a commission if you buy. As an Amazon Associate we earn from qualifying purchases. Neither brand has approved this film. Brand names and pictures belong to their owners. General information, not medical advice.\n\n#handwash #soap #hygiene #consumeradvice #ad",
  "cover_url": null,
- "first_comment": null
+ "first_comment": null,
+ "updated": "2026-12-28T22:43:55Z"
 }
