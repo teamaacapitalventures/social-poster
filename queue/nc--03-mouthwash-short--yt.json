@@ -5,9 +5,11 @@
  "assets": [
   "nc--03-mouthwash-short--yt--0.mp4.enc"
  ],
- "status": "publishing",
+ "status": "published",
  "created": "2026-12-28T09:43:58Z",
- "log": [],
+ "log": [
+  "2026-12-28T09:51:02Z uploaded https://youtube.com/shorts/BBFpPopvgng, goes public 2026-12-30T08:30:00Z UTC"
+ ],
  "kind": "yt_upload",
  "publish_at": "2026-12-28T09:43:58Z",
  "public_at": "2026-12-30T08:30:00Z",
@@ -23,5 +25,8 @@
  "category_id": "27",
  "expect_channel_id": "UCS4_2ReKE2PbV2ZAFxjWdFg",
  "synthetic": true,
- "updated": "2026-12-28T09:51:00Z"
+ "updated": "2026-12-28T09:51:02Z",
+ "video_id": "BBFpPopvgng",
+ "permalink": "https://youtube.com/shorts/BBFpPopvgng",
+ "published_at": "2026-12-28T09:51:02Z"
 }
