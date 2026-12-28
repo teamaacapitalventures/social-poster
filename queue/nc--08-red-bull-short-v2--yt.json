@@ -8,7 +8,8 @@
  "status": "pending",
  "created": "2026-12-28T21:23:10Z",
  "log": [
-  "2026-12-28T21:24:32Z try 1 failed: YouTube refused the upload (429): {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"Quota exceeded for quota metric 'Video Uploads' and limit 'Video Uploads per day' of service 'youtube.googleapis.com' for consumer 'project_number:325091525956'.\",\n    \"errors\": [\n      {\n        \"message\": \"Quota exce"
+  "2026-12-28T21:24:32Z try 1 failed: YouTube refused the upload (429): {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"Quota exceeded for quota metric 'Video Uploads' and limit 'Video Uploads per day' of service 'youtube.googleapis.com' for consumer 'project_number:325091525956'.\",\n    \"errors\": [\n      {\n        \"message\": \"Quota exce",
+  "2026-12-28T21:29:21Z held until the daily upload quota resets"
  ],
  "kind": "yt_upload",
  "publish_at": "2026-12-28T21:23:10Z",
@@ -25,7 +26,7 @@
  "category_id": "27",
  "expect_channel_id": "UCS4_2ReKE2PbV2ZAFxjWdFg",
  "synthetic": true,
- "tries": 1,
- "retry_after": "2026-12-28T21:29:32Z",
+ "tries": 0,
+ "retry_after": "2026-12-29T08:15:00Z",
  "updated": "2026-12-28T21:24:32Z"
 }
