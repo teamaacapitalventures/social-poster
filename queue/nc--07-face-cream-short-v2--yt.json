@@ -5,9 +5,11 @@
  "assets": [
   "nc--07-face-cream-short-v2--yt--0.mp4.enc"
  ],
- "status": "publishing",
+ "status": "published",
  "created": "2026-12-28T21:23:10Z",
- "log": [],
+ "log": [
+  "2026-12-28T21:24:28Z uploaded https://youtube.com/shorts/L0PAPtd8brM, goes public 2026-12-31T12:30:00Z UTC"
+ ],
  "kind": "yt_upload",
  "publish_at": "2026-12-28T21:23:10Z",
  "public_at": "2026-12-31T12:30:00Z",
@@ -23,5 +25,8 @@
  "category_id": "27",
  "expect_channel_id": "UCS4_2ReKE2PbV2ZAFxjWdFg",
  "synthetic": true,
- "updated": "2026-12-28T21:24:26Z"
+ "updated": "2026-12-28T21:24:28Z",
+ "video_id": "L0PAPtd8brM",
+ "permalink": "https://youtube.com/shorts/L0PAPtd8brM",
+ "published_at": "2026-12-28T21:24:28Z"
 }
