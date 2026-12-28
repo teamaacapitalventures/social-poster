@@ -5,9 +5,11 @@
  "assets": [
   "nc--05-diet-coke-short--yt--0.mp4.enc"
  ],
- "status": "publishing",
+ "status": "published",
  "created": "2026-12-28T09:47:00Z",
- "log": [],
+ "log": [
+  "2026-12-28T09:51:31Z uploaded https://youtube.com/shorts/63OHD53C_Jg, goes public 2026-12-30T17:30:00Z UTC"
+ ],
  "kind": "yt_upload",
  "publish_at": "2026-12-28T09:47:00Z",
  "public_at": "2026-12-30T17:30:00Z",
@@ -23,5 +25,8 @@
  "category_id": "27",
  "expect_channel_id": "UCS4_2ReKE2PbV2ZAFxjWdFg",
  "synthetic": true,
- "updated": "2026-12-28T09:51:29Z"
+ "updated": "2026-12-28T09:51:31Z",
+ "video_id": "63OHD53C_Jg",
+ "permalink": "https://youtube.com/shorts/63OHD53C_Jg",
+ "published_at": "2026-12-28T09:51:31Z"
 }
