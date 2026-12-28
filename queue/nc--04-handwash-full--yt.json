@@ -5,9 +5,11 @@
  "assets": [
   "nc--04-handwash-full--yt--0.mp4.enc"
  ],
- "status": "publishing",
+ "status": "published",
  "created": "2026-12-28T09:46:00Z",
- "log": [],
+ "log": [
+  "2026-12-28T09:51:24Z uploaded https://youtube.com/shorts/JsGvL7BT9x4, goes public 2026-12-30T15:00:00Z UTC"
+ ],
  "kind": "yt_upload",
  "publish_at": "2026-12-28T09:46:00Z",
  "public_at": "2026-12-30T15:00:00Z",
@@ -23,5 +25,8 @@
  "category_id": "27",
  "expect_channel_id": "UCS4_2ReKE2PbV2ZAFxjWdFg",
  "synthetic": true,
- "updated": "2026-12-28T09:51:23Z"
+ "updated": "2026-12-28T09:51:24Z",
+ "video_id": "JsGvL7BT9x4",
+ "permalink": "https://youtube.com/shorts/JsGvL7BT9x4",
+ "published_at": "2026-12-28T09:51:24Z"
 }
