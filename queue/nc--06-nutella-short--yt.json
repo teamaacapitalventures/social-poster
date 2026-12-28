@@ -8,7 +8,8 @@
  "status": "pending",
  "created": "2026-12-28T12:46:13Z",
  "log": [
-  "2026-12-28T12:53:42Z try 1 failed: YouTube refused the upload (400): {\n  \"error\": {\n    \"code\": 400,\n    \"message\": \"The user has exceeded the number of videos they may upload.\",\n    \"errors\": [\n      {\n        \"message\": \"The user has exceeded the number of videos they may upload.\",\n        \"domain\": \"youtube.video\",\n        \"reason"
+  "2026-12-28T12:53:42Z try 1 failed: YouTube refused the upload (400): {\n  \"error\": {\n    \"code\": 400,\n    \"message\": \"The user has exceeded the number of videos they may upload.\",\n    \"errors\": [\n      {\n        \"message\": \"The user has exceeded the number of videos they may upload.\",\n        \"domain\": \"youtube.video\",\n        \"reason",
+  "2026-12-28T12:58:58Z try 2 failed: YouTube refused the upload (400): {\n  \"error\": {\n    \"code\": 400,\n    \"message\": \"The user has exceeded the number of videos they may upload.\",\n    \"errors\": [\n      {\n        \"message\": \"The user has exceeded the number of videos they may upload.\",\n        \"domain\": \"youtube.video\",\n        \"reason"
  ],
  "kind": "yt_upload",
  "publish_at": "2026-12-28T12:46:13Z",
@@ -25,7 +26,7 @@
  "category_id": "27",
  "expect_channel_id": "UCS4_2ReKE2PbV2ZAFxjWdFg",
  "synthetic": true,
- "tries": 1,
- "retry_after": "2026-12-28T12:58:42Z",
- "updated": "2026-12-28T12:53:42Z"
+ "tries": 2,
+ "retry_after": "2026-12-28T13:03:58Z",
+ "updated": "2026-12-28T12:58:58Z"
 }
