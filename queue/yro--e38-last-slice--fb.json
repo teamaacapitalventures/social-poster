@@ -10,6 +10,8 @@
  "assets": [
   "yro--e38-last-slice--fb--0.mp4.enc"
  ],
- "status": "pending",
- "created": "2026-12-28T13:14:42Z"
+ "status": "publishing",
+ "created": "2026-12-28T13:14:42Z",
+ "video_id": "1162995689674097",
+ "updated": "2026-12-28T16:58:47Z"
 }
