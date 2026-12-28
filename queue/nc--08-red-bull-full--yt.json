@@ -5,12 +5,13 @@
  "assets": [
   "nc--08-red-bull-full--yt--0.mp4.enc"
  ],
- "status": "pending",
+ "status": "failed",
  "created": "2026-12-28T12:50:45Z",
  "log": [
   "2026-12-28T12:53:55Z try 1 failed: YouTube refused the upload (400): {\n  \"error\": {\n    \"code\": 400,\n    \"message\": \"The user has exceeded the number of videos they may upload.\",\n    \"errors\": [\n      {\n        \"message\": \"The user has exceeded the number of videos they may upload.\",\n        \"domain\": \"youtube.video\",\n        \"reason",
   "2026-12-28T12:59:11Z try 2 failed: YouTube refused the upload (400): {\n  \"error\": {\n    \"code\": 400,\n    \"message\": \"The user has exceeded the number of videos they may upload.\",\n    \"errors\": [\n      {\n        \"message\": \"The user has exceeded the number of videos they may upload.\",\n        \"domain\": \"youtube.video\",\n        \"reason",
-  "2026-12-28T13:04:53Z try 3 failed: YouTube refused the upload (400): {\n  \"error\": {\n    \"code\": 400,\n    \"message\": \"The user has exceeded the number of videos they may upload.\",\n    \"errors\": [\n      {\n        \"message\": \"The user has exceeded the number of videos they may upload.\",\n        \"domain\": \"youtube.video\",\n        \"reason"
+  "2026-12-28T13:04:53Z try 3 failed: YouTube refused the upload (400): {\n  \"error\": {\n    \"code\": 400,\n    \"message\": \"The user has exceeded the number of videos they may upload.\",\n    \"errors\": [\n      {\n        \"message\": \"The user has exceeded the number of videos they may upload.\",\n        \"domain\": \"youtube.video\",\n        \"reason",
+  "2026-12-28T13:10:13Z try 4 failed: YouTube refused the upload (400): {\n  \"error\": {\n    \"code\": 400,\n    \"message\": \"The user has exceeded the number of videos they may upload.\",\n    \"errors\": [\n      {\n        \"message\": \"The user has exceeded the number of videos they may upload.\",\n        \"domain\": \"youtube.video\",\n        \"reason"
  ],
  "kind": "yt_upload",
  "publish_at": "2026-12-28T12:50:45Z",
@@ -27,7 +28,7 @@
  "category_id": "27",
  "expect_channel_id": "UCS4_2ReKE2PbV2ZAFxjWdFg",
  "synthetic": true,
- "tries": 3,
- "retry_after": "2026-12-28T13:09:53Z",
- "updated": "2026-12-28T13:04:53Z"
+ "tries": 4,
+ "retry_after": "2026-12-28T13:15:13Z",
+ "updated": "2026-12-28T13:10:13Z"
 }
