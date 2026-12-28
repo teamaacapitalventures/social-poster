@@ -12,12 +12,12 @@
   "yro--e24-bear--ig--1.mp4.enc",
   "yro--e24-bear--ig--2.mp4.enc"
  ],
- "status": "prepared",
+ "status": "publishing",
  "created": "2026-12-28T13:16:06Z",
  "log": [
   "2026-12-28T17:00:35Z Instagram couldn't process yro--e24-bear--ig--0.mp4.enc in time; trying the next size",
   "2026-12-28T17:00:59Z uploaded yro--e24-bear--ig--1.mp4.enc"
  ],
  "container": "17917920390378916",
- "updated": "2026-12-28T17:00:59Z"
+ "updated": "2026-12-28T20:00:00Z"
 }
