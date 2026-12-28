@@ -1,0 +1,26 @@
+{
+ "id": "nc--08-red-bull-full--yt",
+ "channel": "nc",
+ "slug": "08-red-bull-full",
+ "assets": [
+  "nc--08-red-bull-full--yt--0.mp4.enc"
+ ],
+ "status": "pending",
+ "created": "2026-12-28T12:50:45Z",
+ "log": [],
+ "kind": "yt_upload",
+ "publish_at": "2026-12-28T12:50:45Z",
+ "public_at": "2026-12-31T19:30:00Z",
+ "title": "Red Bull: is it the caffeine or the sugar?",
+ "description": "One can is under the caffeine limit for healthy adults. The sugar is close to a whole day. Here is what a swap changes, and what it does not.\n\nLike and subscribe for the next one.\n\nAffiliate links: we may earn a commission if you buy. As an Amazon Associate we earn from qualifying purchases. Neither brand has approved this film. Brand names and pictures belong to their owners. General information, not medical advice.\n\nBoth products are one tap away: the link in our profile.\n\nFind them:\nRed Bull: https://www.amazon.co.uk/dp/B094W6V9XB?tag=nosycupboard-21\nTenzing: https://www.amazon.co.uk/dp/B07BQ4J39G?tag=nosycupboard-21\n\nSources:\nNHS, sugar: https://www.nhs.uk/live-well/eat-well/food-types/how-does-sugar-in-our-diet-affect-our-health/\nNHS, caffeine in pregnancy: https://www.nhs.uk/pregnancy/keeping-well/foods-to-avoid/\nBfR, caffeine: https://www.bfr.bund.de/en/release/frequently-asked-questions-on-caffeine-and-foods-containing-caffeine-including-energy-drinks/\n\n#redbull #energydrink #sugar #caffeine",
+ "tags": [
+  "redbull",
+  "energydrink",
+  "sugar",
+  "caffeine"
+ ],
+ "language": "en",
+ "category_id": "27",
+ "expect_channel_id": "UCS4_2ReKE2PbV2ZAFxjWdFg",
+ "synthetic": true
+}
