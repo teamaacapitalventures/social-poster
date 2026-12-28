@@ -5,13 +5,14 @@
  "assets": [
   "nc--07-face-cream-full--yt--0.mp4.enc"
  ],
- "status": "failed",
+ "status": "pending",
  "created": "2026-12-28T12:48:49Z",
  "log": [
   "2026-12-28T12:53:49Z try 1 failed: YouTube refused the upload (400): {\n  \"error\": {\n    \"code\": 400,\n    \"message\": \"The user has exceeded the number of videos they may upload.\",\n    \"errors\": [\n      {\n        \"message\": \"The user has exceeded the number of videos they may upload.\",\n        \"domain\": \"youtube.video\",\n        \"reason",
   "2026-12-28T12:59:06Z try 2 failed: YouTube refused the upload (400): {\n  \"error\": {\n    \"code\": 400,\n    \"message\": \"The user has exceeded the number of videos they may upload.\",\n    \"errors\": [\n      {\n        \"message\": \"The user has exceeded the number of videos they may upload.\",\n        \"domain\": \"youtube.video\",\n        \"reason",
   "2026-12-28T13:04:48Z try 3 failed: YouTube refused the upload (400): {\n  \"error\": {\n    \"code\": 400,\n    \"message\": \"The user has exceeded the number of videos they may upload.\",\n    \"errors\": [\n      {\n        \"message\": \"The user has exceeded the number of videos they may upload.\",\n        \"domain\": \"youtube.video\",\n        \"reason",
-  "2026-12-28T13:10:07Z try 4 failed: YouTube refused the upload (400): {\n  \"error\": {\n    \"code\": 400,\n    \"message\": \"The user has exceeded the number of videos they may upload.\",\n    \"errors\": [\n      {\n        \"message\": \"The user has exceeded the number of videos they may upload.\",\n        \"domain\": \"youtube.video\",\n        \"reason"
+  "2026-12-28T13:10:07Z try 4 failed: YouTube refused the upload (400): {\n  \"error\": {\n    \"code\": 400,\n    \"message\": \"The user has exceeded the number of videos they may upload.\",\n    \"errors\": [\n      {\n        \"message\": \"The user has exceeded the number of videos they may upload.\",\n        \"domain\": \"youtube.video\",\n        \"reason",
+  "2026-12-28T13:58:34Z reset by the owner's approval: YouTube daily upload limit, try again from 29 Dec 12:00 UTC"
  ],
  "kind": "yt_upload",
  "publish_at": "2026-12-28T12:48:49Z",
@@ -28,7 +29,7 @@
  "category_id": "27",
  "expect_channel_id": "UCS4_2ReKE2PbV2ZAFxjWdFg",
  "synthetic": true,
- "tries": 4,
- "retry_after": "2026-12-28T13:15:07Z",
+ "tries": 0,
+ "retry_after": "2026-12-29T12:00:00Z",
  "updated": "2026-12-28T13:10:07Z"
 }
