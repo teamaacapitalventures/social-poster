@@ -5,9 +5,11 @@
  "assets": [
   "nc--06-nutella-short-v2--yt--0.mp4.enc"
  ],
- "status": "publishing",
+ "status": "published",
  "created": "2026-12-28T21:23:10Z",
- "log": [],
+ "log": [
+  "2026-12-28T21:24:21Z uploaded https://youtube.com/shorts/vwrdxnj8kKY, goes public 2026-12-31T08:30:00Z UTC"
+ ],
  "kind": "yt_upload",
  "publish_at": "2026-12-28T21:23:10Z",
  "public_at": "2026-12-31T08:30:00Z",
@@ -23,5 +25,8 @@
  "category_id": "27",
  "expect_channel_id": "UCS4_2ReKE2PbV2ZAFxjWdFg",
  "synthetic": true,
- "updated": "2026-12-28T21:24:20Z"
+ "updated": "2026-12-28T21:24:21Z",
+ "video_id": "vwrdxnj8kKY",
+ "permalink": "https://youtube.com/shorts/vwrdxnj8kKY",
+ "published_at": "2026-12-28T21:24:21Z"
 }
