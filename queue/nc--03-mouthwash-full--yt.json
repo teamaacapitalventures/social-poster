@@ -5,9 +5,11 @@
  "assets": [
   "nc--03-mouthwash-full--yt--0.mp4.enc"
  ],
- "status": "publishing",
+ "status": "published",
  "created": "2026-12-28T09:44:31Z",
- "log": [],
+ "log": [
+  "2026-12-28T09:51:10Z uploaded https://youtube.com/shorts/dlZePvHollg, goes public 2026-12-30T11:00:00Z UTC"
+ ],
  "kind": "yt_upload",
  "publish_at": "2026-12-28T09:44:31Z",
  "public_at": "2026-12-30T11:00:00Z",
@@ -23,5 +25,8 @@
  "category_id": "27",
  "expect_channel_id": "UCS4_2ReKE2PbV2ZAFxjWdFg",
  "synthetic": true,
- "updated": "2026-12-28T09:51:08Z"
+ "updated": "2026-12-28T09:51:10Z",
+ "video_id": "dlZePvHollg",
+ "permalink": "https://youtube.com/shorts/dlZePvHollg",
+ "published_at": "2026-12-28T09:51:10Z"
 }
