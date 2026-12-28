@@ -5,14 +5,15 @@
  "assets": [
   "nc--08-red-bull-full--yt--0.mp4.enc"
  ],
- "status": "pending",
+ "status": "cancelled",
  "created": "2026-12-28T12:50:45Z",
  "log": [
   "2026-12-28T12:53:55Z try 1 failed: YouTube refused the upload (400): {\n  \"error\": {\n    \"code\": 400,\n    \"message\": \"The user has exceeded the number of videos they may upload.\",\n    \"errors\": [\n      {\n        \"message\": \"The user has exceeded the number of videos they may upload.\",\n        \"domain\": \"youtube.video\",\n        \"reason",
   "2026-12-28T12:59:11Z try 2 failed: YouTube refused the upload (400): {\n  \"error\": {\n    \"code\": 400,\n    \"message\": \"The user has exceeded the number of videos they may upload.\",\n    \"errors\": [\n      {\n        \"message\": \"The user has exceeded the number of videos they may upload.\",\n        \"domain\": \"youtube.video\",\n        \"reason",
   "2026-12-28T13:04:53Z try 3 failed: YouTube refused the upload (400): {\n  \"error\": {\n    \"code\": 400,\n    \"message\": \"The user has exceeded the number of videos they may upload.\",\n    \"errors\": [\n      {\n        \"message\": \"The user has exceeded the number of videos they may upload.\",\n        \"domain\": \"youtube.video\",\n        \"reason",
   "2026-12-28T13:10:13Z try 4 failed: YouTube refused the upload (400): {\n  \"error\": {\n    \"code\": 400,\n    \"message\": \"The user has exceeded the number of videos they may upload.\",\n    \"errors\": [\n      {\n        \"message\": \"The user has exceeded the number of videos they may upload.\",\n        \"domain\": \"youtube.video\",\n        \"reason",
-  "2026-12-28T13:58:34Z reset by the owner's approval: YouTube daily upload limit, try again from 29 Dec 12:00 UTC"
+  "2026-12-28T13:58:34Z reset by the owner's approval: YouTube daily upload limit, try again from 29 Dec 12:00 UTC",
+  "2026-12-28T20:28:21Z held on the owner's instruction: one film per product, so the full version is held"
  ],
  "kind": "yt_upload",
  "publish_at": "2026-12-28T12:50:45Z",
@@ -30,6 +31,5 @@
  "expect_channel_id": "UCS4_2ReKE2PbV2ZAFxjWdFg",
  "synthetic": true,
  "tries": 0,
- "retry_after": "2026-12-29T12:00:00Z",
- "updated": "2026-12-28T13:10:13Z"
+ "updated": "2026-12-28T20:28:21Z"
 }

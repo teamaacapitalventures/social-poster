@@ -8,12 +8,15 @@
   "nc--05-diet-coke-full--ig--2.mp4.enc",
   "nc--05-diet-coke-full--ig--3.mp4.enc"
  ],
- "status": "pending",
+ "status": "cancelled",
  "created": "2026-12-28T09:48:24Z",
- "log": [],
+ "log": [
+  "2026-12-28T20:28:21Z held on the owner's instruction: one film per product, so the full version is held"
+ ],
  "kind": "ig_reel",
  "publish_at": "2026-12-30T19:30:00Z",
  "caption": "The WHO's cancer agency called aspartame possibly carcinogenic. Here's what that means, what the daily limit is, and what a swap looks like.\n\nLike and follow for the next one.\n\nBoth products are one tap away: the link in our profile.\n\nFind them:\nDiet Coke: https://www.amazon.co.uk/dp/B0D8KVBFF4?tag=nosycupboard-21\nDash Lemon: https://www.amazon.co.uk/dp/B071FFNZ4S?tag=nosycupboard-21\n\nAffiliate links: we may earn a commission if you buy. As an Amazon Associate we earn from qualifying purchases. Neither brand has approved this film. Brand names and pictures belong to their owners. General information, not medical advice.\n\n#dietcoke #aspartame #sparklingwater #consumeradvice #ad",
  "cover_url": null,
- "first_comment": null
+ "first_comment": null,
+ "updated": "2026-12-28T20:28:21Z"
 }

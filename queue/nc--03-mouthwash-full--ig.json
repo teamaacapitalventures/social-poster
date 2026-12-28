@@ -8,12 +8,15 @@
   "nc--03-mouthwash-full--ig--2.mp4.enc",
   "nc--03-mouthwash-full--ig--3.mp4.enc"
  ],
- "status": "pending",
+ "status": "cancelled",
  "created": "2026-12-28T09:45:29Z",
- "log": [],
+ "log": [
+  "2026-12-28T20:28:21Z held on the owner's instruction: one film per product, so the full version is held"
+ ],
  "kind": "ig_reel",
  "publish_at": "2026-12-30T11:00:00Z",
  "caption": "The NHS says not to use mouthwash straight after brushing. And what the research says about alcohol mouthwash and mouth cancer.\n\nLike and follow for the next one.\n\nBoth products are one tap away: the link in our profile.\n\nFind them:\nListerine Cool Mint: https://www.amazon.co.uk/dp/B000KUAKRS?tag=nosycupboard-21\nColgate Plax Cool Mint: https://www.amazon.co.uk/dp/B014DDNXAS?tag=nosycupboard-21\n\nAffiliate links: we may earn a commission if you buy. As an Amazon Associate we earn from qualifying purchases. Neither brand has approved this film. Brand names and pictures belong to their owners. General information, not medical advice.\n\n#mouthwash #oralhealth #dentist #consumeradvice #ad",
  "cover_url": null,
- "first_comment": null
+ "first_comment": null,
+ "updated": "2026-12-28T20:28:21Z"
 }
