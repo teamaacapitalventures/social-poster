@@ -1,0 +1,26 @@
+{
+ "id": "nc--05-diet-coke-short--yt",
+ "channel": "nc",
+ "slug": "05-diet-coke-short",
+ "assets": [
+  "nc--05-diet-coke-short--yt--0.mp4.enc"
+ ],
+ "status": "pending",
+ "created": "2026-12-28T09:47:00Z",
+ "log": [],
+ "kind": "yt_upload",
+ "publish_at": "2026-12-28T09:47:00Z",
+ "public_at": "2026-12-30T17:30:00Z",
+ "title": "Does Diet Coke cause cancer?",
+ "description": "Aspartame was called 'possibly carcinogenic'. So how many cans is too many?\n\nLike and subscribe for the next one.\n\nAffiliate links: we may earn a commission if you buy. As an Amazon Associate we earn from qualifying purchases. Neither brand has approved this film. Brand names and pictures belong to their owners. General information, not medical advice.\n\nBoth products are one tap away: the link in our profile.\n\nFind them:\nDiet Coke: https://www.amazon.co.uk/dp/B0D8KVBFF4?tag=nosycupboard-21\nDash Lemon: https://www.amazon.co.uk/dp/B071FFNZ4S?tag=nosycupboard-21\n\nSources:\nWHO, aspartame assessment: https://www.who.int/news/item/14-07-2023-aspartame-hazard-and-risk-assessment-results-released\nCancer Research UK: https://www.cancerresearchuk.org/about-cancer/causes-of-cancer/cancer-myths-questions/do-artificial-sweeteners-cause-cancer\n\n#dietcoke #aspartame #sparklingwater #consumeradvice",
+ "tags": [
+  "dietcoke",
+  "aspartame",
+  "sparklingwater",
+  "consumeradvice"
+ ],
+ "language": "en",
+ "category_id": "27",
+ "expect_channel_id": "UCS4_2ReKE2PbV2ZAFxjWdFg",
+ "synthetic": true
+}
