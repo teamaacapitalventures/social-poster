@@ -10,8 +10,13 @@
  "assets": [
   "yro--e21-snail--fb--0.mp4.enc"
  ],
- "status": "publishing",
+ "status": "published",
  "created": "2026-12-28T09:25:50Z",
  "video_id": "1160104873310778",
- "updated": "2026-12-28T11:58:50Z"
+ "updated": "2026-12-28T11:59:21Z",
+ "permalink": "https://www.facebook.com/reel/1160104873310778",
+ "published_at": "2026-12-28T11:59:21Z",
+ "log": [
+  "2026-12-28T11:59:21Z published https://www.facebook.com/reel/1160104873310778"
+ ]
 }
