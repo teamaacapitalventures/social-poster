@@ -1,0 +1,15 @@
+{
+ "id": "yro--e33-kangaroo--fb",
+ "channel": "yro",
+ "kind": "fb_reel",
+ "slug": "e33-kangaroo",
+ "publish_at": "2027-01-02T20:00:00Z",
+ "description": "A kangaroo wants to fight you. Guess your chances of walking away before the number shows.\n\nlike + follow, we won't kick you 🦘",
+ "title": "A Kangaroo Wants To Fight You",
+ "cover_url": null,
+ "assets": [
+  "yro--e33-kangaroo--fb--0.mp4.enc"
+ ],
+ "status": "pending",
+ "created": "2026-12-28T17:13:59Z"
+}
