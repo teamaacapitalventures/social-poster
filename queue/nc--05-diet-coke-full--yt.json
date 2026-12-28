@@ -5,9 +5,11 @@
  "assets": [
   "nc--05-diet-coke-full--yt--0.mp4.enc"
  ],
- "status": "publishing",
+ "status": "published",
  "created": "2026-12-28T09:47:29Z",
- "log": [],
+ "log": [
+  "2026-12-28T09:51:37Z uploaded https://youtube.com/shorts/BSiD7eG4DyE, goes public 2026-12-30T19:30:00Z UTC"
+ ],
  "kind": "yt_upload",
  "publish_at": "2026-12-28T09:47:29Z",
  "public_at": "2026-12-30T19:30:00Z",
@@ -23,5 +25,8 @@
  "category_id": "27",
  "expect_channel_id": "UCS4_2ReKE2PbV2ZAFxjWdFg",
  "synthetic": true,
- "updated": "2026-12-28T09:51:35Z"
+ "updated": "2026-12-28T09:51:37Z",
+ "video_id": "BSiD7eG4DyE",
+ "permalink": "https://youtube.com/shorts/BSiD7eG4DyE",
+ "published_at": "2026-12-28T09:51:37Z"
 }
