@@ -12,11 +12,15 @@
   "yro--e21-snail--ig--1.mp4.enc",
   "yro--e21-snail--ig--2.mp4.enc"
  ],
- "status": "publishing",
+ "status": "published",
  "created": "2026-12-28T09:25:39Z",
  "log": [
-  "2026-12-28T09:26:16Z uploaded yro--e21-snail--ig--0.mp4.enc"
+  "2026-12-28T09:26:16Z uploaded yro--e21-snail--ig--0.mp4.enc",
+  "2026-12-28T12:00:30Z published https://www.instagram.com/reel/DhfLTefCbGw/"
  ],
  "container": "17917843485378916",
- "updated": "2026-12-28T12:00:17Z"
+ "updated": "2026-12-28T12:00:30Z",
+ "media_id": "18004121495825790",
+ "permalink": "https://www.instagram.com/reel/DhfLTefCbGw/",
+ "published_at": "2026-12-28T12:00:30Z"
 }
