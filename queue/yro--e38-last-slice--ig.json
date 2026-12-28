@@ -12,6 +12,11 @@
   "yro--e38-last-slice--ig--1.mp4.enc",
   "yro--e38-last-slice--ig--2.mp4.enc"
  ],
- "status": "pending",
- "created": "2026-12-28T13:14:14Z"
+ "status": "prepared",
+ "created": "2026-12-28T13:14:14Z",
+ "log": [
+  "2026-12-28T14:00:52Z uploaded yro--e38-last-slice--ig--0.mp4.enc"
+ ],
+ "container": "17917883541378916",
+ "updated": "2026-12-28T14:00:52Z"
 }
