@@ -10,13 +10,15 @@
  "assets": [
   "gto--pa-waterslide-1--ig--0.mp4.enc"
  ],
- "status": "pending",
+ "status": "prepared",
  "created": "2026-12-27T21:12:16Z",
  "log": [
   "2026-12-29T13:00:44Z Instagram couldn't process gto--pa-waterslide-1--ig--0.mp4.enc in time; trying the next size",
-  "2026-12-29T13:00:44Z try 1 failed: Instagram refused every size of this video"
+  "2026-12-29T13:00:44Z try 1 failed: Instagram refused every size of this video",
+  "2026-12-29T13:06:16Z uploaded gto--pa-waterslide-1--ig--0.mp4.enc"
  ],
  "tries": 1,
  "retry_after": "2026-12-29T13:05:44Z",
- "updated": "2026-12-29T13:00:44Z"
+ "updated": "2026-12-29T13:06:16Z",
+ "container": "18121604255614490"
 }
