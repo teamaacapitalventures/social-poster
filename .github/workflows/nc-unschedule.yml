@@ -17,7 +17,7 @@ jobs:
           NC_YT: ${{ secrets.NC_YT }}
         run: |
           python3 - <<'PY'
-          import json, os, sys, urllib.error, urllib.parse, urllib.request
+          import json, os, sys, time, urllib.error, urllib.parse, urllib.request
           CHANNEL = "UCS4_2ReKE2PbV2ZAFxjWdFg"
           OLD = {
               "HoSGmcl9mgc": "Keep getting mouth ulcers? Check your toothpaste for SLS",
@@ -62,8 +62,12 @@ jobs:
                       raise RuntimeError("already public; left alone")
                   if s["privacyStatus"] == "private" and not s.get("publishAt"):
                       print(f"{vid}: already private, not scheduled"); continue
-                  body = {"id": vid, "status": {**{k: s[k] for k in KEEP if k in s}, "privacyStatus": "private"}}
-                  call(f"{API}?part=status", json.dumps(body).encode(), "PUT", {**auth, "Content-Type": "application/json"})
+                  # "private" alone leaves the schedule in place: going through "unlisted" clears it
+                  kept = {k: s[k] for k in KEEP if k in s}
+                  for privacy in ("unlisted", "private"):
+                      body = {"id": vid, "status": {**kept, "privacyStatus": privacy}}
+                      call(f"{API}?part=status", json.dumps(body).encode(), "PUT", {**auth, "Content-Type": "application/json"})
+                  time.sleep(5)
                   s = read(vid)["status"]
                   if s["privacyStatus"] != "private" or s.get("publishAt"):
                       raise RuntimeError(f"still {s['privacyStatus']}, publishAt {s.get('publishAt')}")
