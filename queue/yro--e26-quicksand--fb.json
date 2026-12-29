@@ -10,8 +10,13 @@
  "assets": [
   "yro--e26-quicksand--fb--0.mp4.enc"
  ],
- "status": "publishing",
+ "status": "published",
  "created": "2026-12-28T19:26:26Z",
  "video_id": "4549481951930535",
- "updated": "2026-12-29T16:58:51Z"
+ "updated": "2026-12-29T16:59:09Z",
+ "permalink": "https://www.facebook.com/reel/4549481951930535",
+ "published_at": "2026-12-29T16:59:09Z",
+ "log": [
+  "2026-12-29T16:59:09Z published https://www.facebook.com/reel/4549481951930535"
+ ]
 }
