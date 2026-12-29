@@ -10,8 +10,13 @@
  "assets": [
   "yro--e23-goose--fb--0.mp4.enc"
  ],
- "status": "publishing",
+ "status": "published",
  "created": "2026-12-28T19:26:50Z",
  "video_id": "4839816219674498",
- "updated": "2026-12-29T11:58:48Z"
+ "updated": "2026-12-29T11:59:00Z",
+ "permalink": "https://www.facebook.com/reel/4839816219674498",
+ "published_at": "2026-12-29T11:59:00Z",
+ "log": [
+  "2026-12-29T11:59:00Z published https://www.facebook.com/reel/4839816219674498"
+ ]
 }
