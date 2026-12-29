@@ -5,7 +5,7 @@
  "assets": [
   "pk--karna-armour--yt--0.mp4.enc"
  ],
- "status": "pending",
+ "status": "publishing",
  "created": "2026-12-29T12:45:01Z",
  "log": [],
  "kind": "yt_upload",
@@ -27,5 +27,6 @@
  "language": "hi",
  "category_id": "27",
  "expect_channel_id": "UCNINnpt3Clr3_piyr1NXg4w",
- "synthetic": false
+ "synthetic": false,
+ "updated": "2026-12-29T12:51:56Z"
 }
