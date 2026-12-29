@@ -5,9 +5,11 @@
  "assets": [
   "nc--04-handwash-short-v3--yt--0.mp4.enc"
  ],
- "status": "publishing",
+ "status": "published",
  "created": "2026-12-29T08:25:09Z",
- "log": [],
+ "log": [
+  "2026-12-29T08:27:51Z uploaded https://youtube.com/shorts/IeLgmqGhEkg, goes public 2026-12-30T12:30:00Z UTC"
+ ],
  "kind": "yt_upload",
  "publish_at": "2026-12-29T08:25:09Z",
  "public_at": "2026-12-30T12:30:00Z",
@@ -23,5 +25,8 @@
  "category_id": "27",
  "expect_channel_id": "UCS4_2ReKE2PbV2ZAFxjWdFg",
  "synthetic": true,
- "updated": "2026-12-29T08:27:49Z"
+ "updated": "2026-12-29T08:27:51Z",
+ "video_id": "IeLgmqGhEkg",
+ "permalink": "https://youtube.com/shorts/IeLgmqGhEkg",
+ "published_at": "2026-12-29T08:27:51Z"
 }
