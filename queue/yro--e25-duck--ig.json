@@ -12,6 +12,11 @@
   "yro--e25-duck--ig--1.mp4.enc",
   "yro--e25-duck--ig--2.mp4.enc"
  ],
- "status": "pending",
- "created": "2026-12-28T13:36:11Z"
+ "status": "prepared",
+ "created": "2026-12-28T13:36:11Z",
+ "log": [
+  "2026-12-29T17:00:36Z uploaded yro--e25-duck--ig--0.mp4.enc"
+ ],
+ "container": "17918121174378916",
+ "updated": "2026-12-29T17:00:36Z"
 }
