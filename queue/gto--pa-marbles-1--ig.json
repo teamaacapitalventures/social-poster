@@ -12,6 +12,12 @@
   "gto--pa-marbles-1--ig--1.mp4.enc",
   "gto--pa-marbles-1--ig--2.mp4.enc"
  ],
- "status": "pending",
- "created": "2026-12-27T21:11:59Z"
+ "status": "prepared",
+ "created": "2026-12-27T21:11:59Z",
+ "log": [
+  "2026-12-29T09:00:48Z Instagram couldn't process gto--pa-marbles-1--ig--0.mp4.enc in time; trying the next size",
+  "2026-12-29T09:01:20Z uploaded gto--pa-marbles-1--ig--1.mp4.enc"
+ ],
+ "container": "18121588007614490",
+ "updated": "2026-12-29T09:01:20Z"
 }
