@@ -5,9 +5,11 @@
  "assets": [
   "dw--kumbhakarna-sleep--yt--0.mp4.enc"
  ],
- "status": "publishing",
+ "status": "published",
  "created": "2026-12-29T20:20:55Z",
- "log": [],
+ "log": [
+  "2026-12-29T20:28:14Z uploaded https://youtube.com/shorts/Hdt4XLiRLQA, goes public 2026-12-30T19:00:00Z UTC"
+ ],
  "kind": "yt_upload",
  "publish_at": "2026-12-29T20:20:55Z",
  "public_at": "2026-12-30T19:00:00Z",
@@ -28,5 +30,8 @@
  "category_id": "27",
  "expect_channel_id": "UCY1Hk1NFQigdVKB0WYss0GQ",
  "synthetic": false,
- "updated": "2026-12-29T20:28:10Z"
+ "updated": "2026-12-29T20:28:14Z",
+ "video_id": "Hdt4XLiRLQA",
+ "permalink": "https://youtube.com/shorts/Hdt4XLiRLQA",
+ "published_at": "2026-12-29T20:28:14Z"
 }
