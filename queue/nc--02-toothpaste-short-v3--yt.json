@@ -5,9 +5,11 @@
  "assets": [
   "nc--02-toothpaste-short-v3--yt--0.mp4.enc"
  ],
- "status": "publishing",
+ "status": "published",
  "created": "2026-12-29T08:22:51Z",
- "log": [],
+ "log": [
+  "2026-12-29T08:24:36Z uploaded https://youtube.com/shorts/34QGpsI71rs, goes public 2026-12-29T12:30:00Z UTC"
+ ],
  "kind": "yt_upload",
  "publish_at": "2026-12-29T08:22:51Z",
  "public_at": "2026-12-29T12:30:00Z",
@@ -23,5 +25,8 @@
  "category_id": "27",
  "expect_channel_id": "UCS4_2ReKE2PbV2ZAFxjWdFg",
  "synthetic": true,
- "updated": "2026-12-29T08:24:33Z"
+ "updated": "2026-12-29T08:24:36Z",
+ "video_id": "34QGpsI71rs",
+ "permalink": "https://youtube.com/shorts/34QGpsI71rs",
+ "published_at": "2026-12-29T08:24:36Z"
 }
