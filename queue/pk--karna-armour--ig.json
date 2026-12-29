@@ -8,11 +8,12 @@
   "pk--karna-armour--ig--2.mp4.enc",
   "pk--karna-armour--ig--3.mp4.enc"
  ],
- "status": "publishing",
+ "status": "published",
  "created": "2026-12-29T12:46:59Z",
  "log": [
   "2026-12-29T12:51:17Z Instagram couldn't process pk--karna-armour--ig--0.mp4.enc in time; trying the next size",
-  "2026-12-29T12:51:41Z uploaded pk--karna-armour--ig--1.mp4.enc"
+  "2026-12-29T12:51:41Z uploaded pk--karna-armour--ig--1.mp4.enc",
+  "2026-12-29T12:52:17Z published https://www.instagram.com/reel/DhiHmyZATu_/ (3 min late)"
  ],
  "kind": "ig_reel",
  "publish_at": "2026-12-29T12:49:43Z",
@@ -20,5 +21,8 @@
  "cover_url": null,
  "first_comment": null,
  "container": "17892985284564901",
- "updated": "2026-12-29T12:52:04Z"
+ "updated": "2026-12-29T12:52:17Z",
+ "media_id": "18183306772453806",
+ "permalink": "https://www.instagram.com/reel/DhiHmyZATu_/",
+ "published_at": "2026-12-29T12:52:17Z"
 }
