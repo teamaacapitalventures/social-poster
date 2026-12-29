@@ -6,6 +6,12 @@
  "video_id": "xgluAaxt62U",
  "publish_at": "2026-12-29T12:00:00Z",
  "text": "Me or the goose? Be honest. The 99% is our own estimate, bestie.",
- "status": "pending",
- "created": "2026-12-28T19:24:30Z"
+ "status": "published",
+ "created": "2026-12-28T19:24:30Z",
+ "comment_id": "Ugyrfw2n2iMastcpz3d4AaABAg",
+ "published_at": "2026-12-29T12:00:47Z",
+ "log": [
+  "2026-12-29T12:00:47Z comment posted (Ugyrfw2n2iMastcpz3d4AaABAg); pin it by hand"
+ ],
+ "updated": "2026-12-29T12:00:47Z"
 }
