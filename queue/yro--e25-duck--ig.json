@@ -16,10 +16,11 @@
  "created": "2026-12-28T13:36:11Z",
  "log": [
   "2026-12-29T17:00:36Z uploaded yro--e25-duck--ig--0.mp4.enc",
-  "2026-12-29T20:00:10Z published https://www.instagram.com/reel/DhikE8uI97x/"
+  "2026-12-29T20:00:10Z published https://www.instagram.com/reel/DhikE8uI97x/",
+  "2026-12-29T20:00:12Z first comment failed: 400: {\"message\": \"(#10) Application does not have permission for this action\", \"code\": 10, \"type\": \"OAuthException\", \"fbtrace_id\": \"AXmVed0w2enK-WEtW5RXNV0\"}"
  ],
  "container": "17918121174378916",
- "updated": "2026-12-29T20:00:10Z",
+ "updated": "2026-12-29T20:00:12Z",
  "media_id": "17919353997480289",
  "permalink": "https://www.instagram.com/reel/DhikE8uI97x/",
  "published_at": "2026-12-29T20:00:10Z"
