@@ -8,7 +8,7 @@
   "nc--02-toothpaste-short-v3--ig--2.mp4.enc",
   "nc--02-toothpaste-short-v3--ig--3.mp4.enc"
  ],
- "status": "prepared",
+ "status": "publishing",
  "created": "2026-12-29T08:23:46Z",
  "log": [
   "2026-12-29T09:31:25Z uploaded nc--02-toothpaste-short-v3--ig--0.mp4.enc"
@@ -19,5 +19,5 @@
  "cover_url": null,
  "first_comment": null,
  "container": "17968784337015011",
- "updated": "2026-12-29T09:31:25Z"
+ "updated": "2026-12-29T12:30:04Z"
 }
