@@ -8,7 +8,7 @@
   "dw--ravana-lessons-r1--ig--2.mp4.enc",
   "dw--ravana-lessons-r1--ig--3.mp4.enc"
  ],
- "status": "prepared",
+ "status": "publishing",
  "created": "2026-12-29T13:12:08Z",
  "log": [
   "2026-12-29T13:15:56Z Instagram couldn't process dw--ravana-lessons-r1--ig--0.mp4.enc in time; trying the next size",
@@ -20,5 +20,5 @@
  "cover_url": null,
  "first_comment": null,
  "container": "17931680559241655",
- "updated": "2026-12-29T13:16:25Z"
+ "updated": "2026-12-29T13:43:00Z"
 }
