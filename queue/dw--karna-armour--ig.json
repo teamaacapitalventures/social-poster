@@ -8,7 +8,7 @@
   "dw--karna-armour--ig--2.mp4.enc",
   "dw--karna-armour--ig--3.mp4.enc"
  ],
- "status": "prepared",
+ "status": "publishing",
  "created": "2026-12-29T12:45:01Z",
  "log": [
   "2026-12-29T12:49:03Z Instagram couldn't process dw--karna-armour--ig--0.mp4.enc in time; trying the next size",
@@ -27,6 +27,6 @@
  "first_comment": null,
  "tries": 1,
  "retry_after": "2026-12-29T12:55:42Z",
- "updated": "2026-12-29T12:57:50Z",
+ "updated": "2026-12-29T12:57:52Z",
  "container": "17931675018241655"
 }
