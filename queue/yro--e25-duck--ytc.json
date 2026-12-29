@@ -6,6 +6,12 @@
  "video_id": "AjyrM_HGvMQ",
  "publish_at": "2026-12-29T20:00:00Z",
  "text": "Duck or herd, and why? The 80% and 50% are our own guesses, bestie.",
- "status": "pending",
- "created": "2026-12-28T13:35:17Z"
+ "status": "published",
+ "created": "2026-12-28T13:35:17Z",
+ "comment_id": "UgyDuElblNTAVFo19nJ4AaABAg",
+ "published_at": "2026-12-29T20:00:46Z",
+ "log": [
+  "2026-12-29T20:00:46Z comment posted (UgyDuElblNTAVFo19nJ4AaABAg); pin it by hand"
+ ],
+ "updated": "2026-12-29T20:00:46Z"
 }
