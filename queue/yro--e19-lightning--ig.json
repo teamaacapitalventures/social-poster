@@ -1,0 +1,17 @@
+{
+ "id": "yro--e19-lightning--ig",
+ "channel": "yro",
+ "kind": "ig_reel",
+ "slug": "e19-lightning",
+ "publish_at": "2026-12-31T17:00:00Z",
+ "caption": "Lightning just hit you. Guess your chance of living through it.\n\nReal figures from published sources, listed in the YouTube description. Animated with code; narration voice generated with AI.\n\nLike and follow for more odds.\n\n#lightning #survival #science #didyouknow #yourrealodds",
+ "cover_url": null,
+ "first_comment": null,
+ "assets": [
+  "yro--e19-lightning--ig--0.mp4.enc",
+  "yro--e19-lightning--ig--1.mp4.enc",
+  "yro--e19-lightning--ig--2.mp4.enc"
+ ],
+ "status": "pending",
+ "created": "2026-12-28T09:29:13Z"
+}

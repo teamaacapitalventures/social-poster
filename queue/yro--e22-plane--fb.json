@@ -1,0 +1,15 @@
+{
+ "id": "yro--e22-plane--fb",
+ "channel": "yro",
+ "kind": "fb_reel",
+ "slug": "e22-plane",
+ "publish_at": "2027-01-01T12:00:00Z",
+ "description": "Your pilot just passed out. Could you land it, or are you lowkey cooked? ✈️\n\nThe 10-15% is one airline pilot's estimate for a small plane, not a measured rate. Animated with code; narration voice generated with AI.\n\nNo cap, like and follow before your next flight.\n\n#wouldyourather #hypothetical #plane #yourrealodds",
+ "title": "The Pilot's Out. Could You Land the Plane?",
+ "cover_url": null,
+ "assets": [
+  "yro--e22-plane--fb--0.mp4.enc"
+ ],
+ "status": "pending",
+ "created": "2026-12-28T09:31:26Z"
+}

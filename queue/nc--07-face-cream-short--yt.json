@@ -1,0 +1,35 @@
+{
+ "id": "nc--07-face-cream-short--yt",
+ "channel": "nc",
+ "slug": "07-face-cream-short",
+ "assets": [
+  "nc--07-face-cream-short--yt--0.mp4.enc"
+ ],
+ "status": "cancelled",
+ "created": "2026-12-28T12:48:09Z",
+ "log": [
+  "2026-12-28T12:53:47Z try 1 failed: YouTube refused the upload (400): {\n  \"error\": {\n    \"code\": 400,\n    \"message\": \"The user has exceeded the number of videos they may upload.\",\n    \"errors\": [\n      {\n        \"message\": \"The user has exceeded the number of videos they may upload.\",\n        \"domain\": \"youtube.video\",\n        \"reason",
+  "2026-12-28T12:59:03Z try 2 failed: YouTube refused the upload (400): {\n  \"error\": {\n    \"code\": 400,\n    \"message\": \"The user has exceeded the number of videos they may upload.\",\n    \"errors\": [\n      {\n        \"message\": \"The user has exceeded the number of videos they may upload.\",\n        \"domain\": \"youtube.video\",\n        \"reason",
+  "2026-12-28T13:04:45Z try 3 failed: YouTube refused the upload (400): {\n  \"error\": {\n    \"code\": 400,\n    \"message\": \"The user has exceeded the number of videos they may upload.\",\n    \"errors\": [\n      {\n        \"message\": \"The user has exceeded the number of videos they may upload.\",\n        \"domain\": \"youtube.video\",\n        \"reason",
+  "2026-12-28T13:10:03Z try 4 failed: YouTube refused the upload (400): {\n  \"error\": {\n    \"code\": 400,\n    \"message\": \"The user has exceeded the number of videos they may upload.\",\n    \"errors\": [\n      {\n        \"message\": \"The user has exceeded the number of videos they may upload.\",\n        \"domain\": \"youtube.video\",\n        \"reason",
+  "2026-12-28T13:58:34Z reset by the owner's approval: YouTube daily upload limit, try again from 29 Dec 12:00 UTC",
+  "2026-12-28T20:28:21Z held on the owner's instruction: to be rebuilt; a new version will replace it"
+ ],
+ "kind": "yt_upload",
+ "publish_at": "2026-12-28T12:48:09Z",
+ "public_at": "2026-12-31T12:30:00Z",
+ "title": "What’s on the back of the Nivea tin?",
+ "description": "Seven named scent ingredients. Most people are fine, and some are not.\n\nLike and subscribe for the next one.\n\nAffiliate links: we may earn a commission if you buy. As an Amazon Associate we earn from qualifying purchases. Neither brand has approved this film. Brand names and pictures belong to their owners. General information, not medical advice.\n\nBoth products are one tap away: the link in our profile.\n\nFind them:\nNivea Creme: https://www.amazon.co.uk/dp/B014DDFO0K?tag=nosycupboard-21\nCeraVe Moisturising Cream: https://www.amazon.co.uk/dp/B07CHPWFXK?tag=nosycupboard-21\n\nSources:\nEU scientific committee, fragrance allergens: https://health.ec.europa.eu/system/files/2016-11/sccs_o_102_0.pdf\n\n#niveacreme #cerave #skincare #fragrancefree",
+ "tags": [
+  "niveacreme",
+  "cerave",
+  "skincare",
+  "fragrancefree"
+ ],
+ "language": "en",
+ "category_id": "27",
+ "expect_channel_id": "UCS4_2ReKE2PbV2ZAFxjWdFg",
+ "synthetic": true,
+ "tries": 0,
+ "updated": "2026-12-28T20:28:21Z"
+}

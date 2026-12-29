@@ -1,0 +1,21 @@
+{
+ "id": "nc--11-lip-balm-short-v2--ig",
+ "channel": "nc",
+ "slug": "11-lip-balm-short-v2",
+ "assets": [
+  "nc--11-lip-balm-short-v2--ig--0.mp4.enc",
+  "nc--11-lip-balm-short-v2--ig--1.mp4.enc",
+  "nc--11-lip-balm-short-v2--ig--2.mp4.enc",
+  "nc--11-lip-balm-short-v2--ig--3.mp4.enc"
+ ],
+ "status": "cancelled",
+ "created": "2026-12-28T21:09:53Z",
+ "log": [
+  "2026-12-28T21:42:03Z held: the owner wants a longer version with the comparison"
+ ],
+ "kind": "ig_reel",
+ "publish_at": "2027-01-01T17:30:00Z",
+ "caption": "A German risk review found no harm from food or medicine grade oils. Here is the one catch for lips.\n\nLike and follow for the next one.\n\nBoth products are one tap away: the link in our profile.\n\nFind them:\nVaseline Original: https://www.amazon.co.uk/dp/B004345SP6?tag=nosycupboard-21\nBurt’s Bees lip balm: https://www.amazon.co.uk/dp/B00012NDH4?tag=nosycupboard-21\n\nAffiliate links: we may earn a commission if you buy. As an Amazon Associate we earn from qualifying purchases. Neither brand has approved this film. Brand names and pictures belong to their owners. General information, not medical advice.\n\n#vaseline #lipbalm #burtsbees #consumeradvice #ad",
+ "cover_url": null,
+ "first_comment": null
+}

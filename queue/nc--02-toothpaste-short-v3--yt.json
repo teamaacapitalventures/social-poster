@@ -1,0 +1,32 @@
+{
+ "id": "nc--02-toothpaste-short-v3--yt",
+ "channel": "nc",
+ "slug": "02-toothpaste-short-v3",
+ "assets": [
+  "nc--02-toothpaste-short-v3--yt--0.mp4.enc"
+ ],
+ "status": "published",
+ "created": "2026-12-29T08:22:51Z",
+ "log": [
+  "2026-12-29T08:24:36Z uploaded https://youtube.com/shorts/34QGpsI71rs, goes public 2026-12-29T12:30:00Z UTC"
+ ],
+ "kind": "yt_upload",
+ "publish_at": "2026-12-29T08:22:51Z",
+ "public_at": "2026-12-29T12:30:00Z",
+ "title": "Colgate or TePe? Check your toothpaste if you get ulcers",
+ "description": "The NHS says not to use toothpaste with sodium lauryl sulfate while you have a mouth ulcer. Colgate Total has it. TePe Pure doesn’t.\n\nLike and subscribe for the next one.\n\nAffiliate links: we may earn a commission if you buy. As an Amazon Associate we earn from qualifying purchases. Neither brand has approved this film. Brand names and pictures belong to their owners. General information, not medical advice.\n\nBoth products are one tap away: the link in our profile.\n\nFind them:\nColgate Total: https://www.amazon.co.uk/dp/B07LGMH4ZV?tag=nosycupboard-21\nTePe Pure toothpaste: https://www.amazon.co.uk/dp/B0C28T2D4Q?tag=nosycupboard-21\n\nSources:\nNHS, mouth ulcers: https://www.nhs.uk/conditions/mouth-ulcers/\nNHS, how to keep your teeth clean: https://www.nhs.uk/live-well/healthy-teeth-and-gums/how-to-keep-your-teeth-clean/\nReview of SLS and the mouth, 2023: https://pmc.ncbi.nlm.nih.gov/articles/PMC10506142\nColgate Total: https://www.colgate.com/en-gb/products/toothpaste/colgate-total-original-toothpaste\nTePe Pure: https://www.tepe.com/uk/tepe-toothpaste/pure-toothpaste\n\n#toothpaste #mouthulcers #SLS #consumeradvice",
+ "tags": [
+  "toothpaste",
+  "mouthulcers",
+  "SLS",
+  "consumeradvice"
+ ],
+ "language": "en",
+ "category_id": "27",
+ "expect_channel_id": "UCS4_2ReKE2PbV2ZAFxjWdFg",
+ "synthetic": true,
+ "updated": "2026-12-29T08:24:36Z",
+ "video_id": "34QGpsI71rs",
+ "permalink": "https://youtube.com/shorts/34QGpsI71rs",
+ "published_at": "2026-12-29T08:24:36Z"
+}

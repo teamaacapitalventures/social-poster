@@ -25,7 +25,15 @@ Secrets (Settings → Secrets and variables → Actions), channel codes `dw` (Dh
 - `DW_YT`, `PK_YT`: the YouTube sign-in, made once on your computer with `poster/yt_signin.py` (its header has the commands).
 - `DW_META`, `PK_META`: `{"page_token", "ig_user_id", "page_id"}` for each Instagram account, made with `poster/meta_signin.py`
   (the Instagram account must be Professional and linked to a Facebook Page).
-The intake can only queue jobs for `dw` and `pk`.
+The intake can only queue jobs for `dw`, `pk` and `nc`.
+
+## Nosy Cupboard
+Channel code `nc`, YouTube channel `UCS4_2ReKE2PbV2ZAFxjWdFg`, Instagram `@nosycupboard`. The studio's
+`product-films/publish.py` pushes the approved videos as `intake/nc-...`, and everything after that is as above.
+Secrets `NC_YT` and `NC_META`:
+
+    python poster/yt_signin.py client_secret.json UCS4_2ReKE2PbV2ZAFxjWdFg | gh secret set NC_YT -R teamaacapitalventures/social-poster
+    python poster/meta_signin.py nosycupboard | gh secret set NC_META -R teamaacapitalventures/social-poster
 
 ## How it works
 - **The queue:** the studio PC adds one JSON file per job to `queue/`.

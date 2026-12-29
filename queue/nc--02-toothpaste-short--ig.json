@@ -1,0 +1,25 @@
+{
+ "id": "nc--02-toothpaste-short--ig",
+ "channel": "nc",
+ "slug": "02-toothpaste-short",
+ "assets": [
+  "nc--02-toothpaste-short--ig--0.mp4.enc",
+  "nc--02-toothpaste-short--ig--1.mp4.enc",
+  "nc--02-toothpaste-short--ig--2.mp4.enc",
+  "nc--02-toothpaste-short--ig--3.mp4.enc"
+ ],
+ "status": "cancelled",
+ "created": "2026-12-27T19:28:16Z",
+ "log": [
+  "2026-12-27T20:50:16Z follow line and product links added by the owner's request",
+  "2026-12-27T21:35:26Z caption now points to the profile link, marked Ad, with the Amazon links, by the owner's request",
+  "2026-12-27T21:36:57Z \"Ad |\" removed from the caption by the owner's request",
+  "2026-12-28T22:43:55Z held: the owner wants a version with the side-by-side comparison"
+ ],
+ "kind": "ig_reel",
+ "publish_at": "2026-12-29T12:30:00Z",
+ "caption": "The NHS says not to use toothpaste containing sodium lauryl sulphate while you have a mouth ulcer. Here is how strong the research is.\n\nLike and follow for the next one.\n\nBoth products are one tap away: the link in our profile.\n\nFind them:\nColgate Total: https://www.amazon.co.uk/dp/B07LGMH4ZV?tag=nosycupboard-21\nTePe Pure toothpaste: https://www.amazon.co.uk/dp/B0C28T2D4Q?tag=nosycupboard-21\n\nAffiliate links: we may earn a commission if you buy. As an Amazon Associate we earn from qualifying purchases. Neither brand has approved this film. Brand names and pictures belong to their owners. General information, not medical advice.\n\n#toothpaste #mouthulcers #SLS #consumeradvice #ad",
+ "cover_url": null,
+ "first_comment": null,
+ "updated": "2026-12-28T22:43:55Z"
+}

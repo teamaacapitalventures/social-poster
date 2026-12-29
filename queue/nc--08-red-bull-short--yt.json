@@ -1,0 +1,35 @@
+{
+ "id": "nc--08-red-bull-short--yt",
+ "channel": "nc",
+ "slug": "08-red-bull-short",
+ "assets": [
+  "nc--08-red-bull-short--yt--0.mp4.enc"
+ ],
+ "status": "cancelled",
+ "created": "2026-12-28T12:50:06Z",
+ "log": [
+  "2026-12-28T12:53:52Z try 1 failed: YouTube refused the upload (400): {\n  \"error\": {\n    \"code\": 400,\n    \"message\": \"The user has exceeded the number of videos they may upload.\",\n    \"errors\": [\n      {\n        \"message\": \"The user has exceeded the number of videos they may upload.\",\n        \"domain\": \"youtube.video\",\n        \"reason",
+  "2026-12-28T12:59:09Z try 2 failed: YouTube refused the upload (400): {\n  \"error\": {\n    \"code\": 400,\n    \"message\": \"The user has exceeded the number of videos they may upload.\",\n    \"errors\": [\n      {\n        \"message\": \"The user has exceeded the number of videos they may upload.\",\n        \"domain\": \"youtube.video\",\n        \"reason",
+  "2026-12-28T13:04:50Z try 3 failed: YouTube refused the upload (400): {\n  \"error\": {\n    \"code\": 400,\n    \"message\": \"The user has exceeded the number of videos they may upload.\",\n    \"errors\": [\n      {\n        \"message\": \"The user has exceeded the number of videos they may upload.\",\n        \"domain\": \"youtube.video\",\n        \"reason",
+  "2026-12-28T13:10:10Z try 4 failed: YouTube refused the upload (400): {\n  \"error\": {\n    \"code\": 400,\n    \"message\": \"The user has exceeded the number of videos they may upload.\",\n    \"errors\": [\n      {\n        \"message\": \"The user has exceeded the number of videos they may upload.\",\n        \"domain\": \"youtube.video\",\n        \"reason",
+  "2026-12-28T13:58:34Z reset by the owner's approval: YouTube daily upload limit, try again from 29 Dec 12:00 UTC",
+  "2026-12-28T20:28:21Z held on the owner's instruction: to be rebuilt; a new version will replace it"
+ ],
+ "kind": "yt_upload",
+ "publish_at": "2026-12-28T12:50:06Z",
+ "public_at": "2026-12-31T17:30:00Z",
+ "title": "Red Bull: caffeine or sugar?",
+ "description": "One of them is nearly your whole day.\n\nLike and subscribe for the next one.\n\nAffiliate links: we may earn a commission if you buy. As an Amazon Associate we earn from qualifying purchases. Neither brand has approved this film. Brand names and pictures belong to their owners. General information, not medical advice.\n\nBoth products are one tap away: the link in our profile.\n\nFind them:\nRed Bull: https://www.amazon.co.uk/dp/B094W6V9XB?tag=nosycupboard-21\nTenzing: https://www.amazon.co.uk/dp/B07BQ4J39G?tag=nosycupboard-21\n\nSources:\nNHS, sugar: https://www.nhs.uk/live-well/eat-well/food-types/how-does-sugar-in-our-diet-affect-our-health/\nBfR, caffeine: https://www.bfr.bund.de/en/release/frequently-asked-questions-on-caffeine-and-foods-containing-caffeine-including-energy-drinks/\n\n#redbull #energydrink #sugar #caffeine",
+ "tags": [
+  "redbull",
+  "energydrink",
+  "sugar",
+  "caffeine"
+ ],
+ "language": "en",
+ "category_id": "27",
+ "expect_channel_id": "UCS4_2ReKE2PbV2ZAFxjWdFg",
+ "synthetic": true,
+ "tries": 0,
+ "updated": "2026-12-28T20:28:21Z"
+}

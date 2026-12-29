@@ -1,0 +1,35 @@
+{
+ "id": "nc--06-nutella-full--yt",
+ "channel": "nc",
+ "slug": "06-nutella-full",
+ "assets": [
+  "nc--06-nutella-full--yt--0.mp4.enc"
+ ],
+ "status": "cancelled",
+ "created": "2026-12-28T12:46:52Z",
+ "log": [
+  "2026-12-28T12:53:44Z try 1 failed: YouTube refused the upload (400): {\n  \"error\": {\n    \"code\": 400,\n    \"message\": \"The user has exceeded the number of videos they may upload.\",\n    \"errors\": [\n      {\n        \"message\": \"The user has exceeded the number of videos they may upload.\",\n        \"domain\": \"youtube.video\",\n        \"reason",
+  "2026-12-28T12:59:01Z try 2 failed: YouTube refused the upload (400): {\n  \"error\": {\n    \"code\": 400,\n    \"message\": \"The user has exceeded the number of videos they may upload.\",\n    \"errors\": [\n      {\n        \"message\": \"The user has exceeded the number of videos they may upload.\",\n        \"domain\": \"youtube.video\",\n        \"reason",
+  "2026-12-28T13:04:42Z try 3 failed: YouTube refused the upload (400): {\n  \"error\": {\n    \"code\": 400,\n    \"message\": \"The user has exceeded the number of videos they may upload.\",\n    \"errors\": [\n      {\n        \"message\": \"The user has exceeded the number of videos they may upload.\",\n        \"domain\": \"youtube.video\",\n        \"reason",
+  "2026-12-28T13:10:00Z try 4 failed: YouTube refused the upload (400): {\n  \"error\": {\n    \"code\": 400,\n    \"message\": \"The user has exceeded the number of videos they may upload.\",\n    \"errors\": [\n      {\n        \"message\": \"The user has exceeded the number of videos they may upload.\",\n        \"domain\": \"youtube.video\",\n        \"reason",
+  "2026-12-28T13:58:34Z reset by the owner's approval: YouTube daily upload limit, try again from 29 Dec 12:00 UTC",
+  "2026-12-28T20:28:21Z held on the owner's instruction: one film per product, so the full version is held"
+ ],
+ "kind": "yt_upload",
+ "publish_at": "2026-12-28T12:46:52Z",
+ "public_at": "2026-12-31T11:00:00Z",
+ "title": "Nutella: what is first on the label?",
+ "description": "Sugar comes first, then palm oil, then hazelnuts. Here is how that sits against the NHS limits, and what a swap changes.\n\nLike and subscribe for the next one.\n\nAffiliate links: we may earn a commission if you buy. As an Amazon Associate we earn from qualifying purchases. Neither brand has approved this film. Brand names and pictures belong to their owners. General information, not medical advice.\n\nBoth products are one tap away: the link in our profile.\n\nFind them:\nNutella: https://www.amazon.co.uk/s?k=Nutella+hazelnut+spread+750g&tag=nosycupboard-21\nMeridian peanut butter: https://www.amazon.co.uk/s?k=Meridian+organic+smooth+peanut+butter+with+salt+280g&tag=nosycupboard-21\n\nSources:\nNHS, sugar: https://www.nhs.uk/live-well/eat-well/food-types/how-does-sugar-in-our-diet-affect-our-health/\n\n#nutella #sugar #peanutbutter #consumeradvice",
+ "tags": [
+  "nutella",
+  "sugar",
+  "peanutbutter",
+  "consumeradvice"
+ ],
+ "language": "en",
+ "category_id": "27",
+ "expect_channel_id": "UCS4_2ReKE2PbV2ZAFxjWdFg",
+ "synthetic": true,
+ "tries": 0,
+ "updated": "2026-12-28T20:28:21Z"
+}

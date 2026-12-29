@@ -1,0 +1,17 @@
+{
+ "id": "yro--e27-lift--ig",
+ "channel": "yro",
+ "kind": "ig_reel",
+ "slug": "e27-lift",
+ "publish_at": "2026-12-30T17:00:00Z",
+ "caption": "Can You Jump Just Before a Falling Lift Lands? 🛗\n\nThe ~10% is speed removed, not a survival chance: our arithmetic on Baird's figures (7 mph off 72 mph), air resistance ignored, brakes assumed to have failed too. This is general information, not safety training.\n\nAnimated with code; narration voice generated with AI.\n\nWe did the maths so your head doesn't have to 🛗 like + follow, no jumping required.\n\n#elevator #physics #hypothetical #yourrealodds",
+ "cover_url": null,
+ "first_comment": null,
+ "assets": [
+  "yro--e27-lift--ig--0.mp4.enc",
+  "yro--e27-lift--ig--1.mp4.enc",
+  "yro--e27-lift--ig--2.mp4.enc"
+ ],
+ "status": "pending",
+ "created": "2026-12-28T17:52:04Z"
+}

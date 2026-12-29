@@ -1,0 +1,32 @@
+{
+ "id": "nc--04-handwash-short-v3--yt",
+ "channel": "nc",
+ "slug": "04-handwash-short-v3",
+ "assets": [
+  "nc--04-handwash-short-v3--yt--0.mp4.enc"
+ ],
+ "status": "published",
+ "created": "2026-12-29T08:25:09Z",
+ "log": [
+  "2026-12-29T08:27:51Z uploaded https://youtube.com/shorts/IeLgmqGhEkg, goes public 2026-12-30T12:30:00Z UTC"
+ ],
+ "kind": "yt_upload",
+ "publish_at": "2026-12-29T08:25:09Z",
+ "public_at": "2026-12-30T12:30:00Z",
+ "title": "Carex or Faith in Nature? Antibacterial or plain",
+ "description": "The US drug regulator says antibacterial soap hasn’t been shown to prevent more illness than plain soap.\n\nLike and subscribe for the next one.\n\nAffiliate links: we may earn a commission if you buy. As an Amazon Associate we earn from qualifying purchases. Neither brand has approved this film. Brand names and pictures belong to their owners. General information, not medical advice.\n\nBoth products are one tap away: the link in our profile.\n\nFind them:\nCarex Original: https://www.amazon.co.uk/s?k=Carex+Original+antibacterial+hand+wash+250ml&tag=nosycupboard-21\nFaith in Nature coconut: https://www.amazon.co.uk/dp/B086926KF4?tag=nosycupboard-21\n\nSources:\nFDA, antibacterial soap: https://www.fda.gov/consumers/consumer-updates/skip-antibacterial-soap-use-plain-soap-and-water\nCochrane review with the Karachi trial: https://pmc.ncbi.nlm.nih.gov/articles/PMC8094623/\nNHS, washing your hands: https://www.nhs.uk/live-well/best-way-to-wash-your-hands/\nNHS, common cold: https://www.nhs.uk/conditions/common-cold/\nCarex Original: https://www.cussonscarex.com/uk/product/carex-original-antibacterial-hand-wash-250ml/\n\n#handwash #soap #hygiene #consumeradvice",
+ "tags": [
+  "handwash",
+  "soap",
+  "hygiene",
+  "consumeradvice"
+ ],
+ "language": "en",
+ "category_id": "27",
+ "expect_channel_id": "UCS4_2ReKE2PbV2ZAFxjWdFg",
+ "synthetic": true,
+ "updated": "2026-12-29T08:27:51Z",
+ "video_id": "IeLgmqGhEkg",
+ "permalink": "https://youtube.com/shorts/IeLgmqGhEkg",
+ "published_at": "2026-12-29T08:27:51Z"
+}

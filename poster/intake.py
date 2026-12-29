@@ -1,8 +1,9 @@
-"""Intake for Dharmic Whys (dw) and Pauranik Kyun (pk): turns an approved intake/<slug> branch into queued jobs.
+"""Intake for Dharmic Whys (dw), Pauranik Kyun (pk) and Nosy Cupboard (nc): turns an approved intake/<slug> branch into
+queued jobs.
 
 The studio's cloud session pushes intake/<slug> only after the owner has approved the videos. The branch holds
 incoming/manifest.json and the MP4s. This script (run by .github/workflows/intake.yml):
-  1. checks the manifest (only the dw and pk channels, times in the future, no job that already exists),
+  1. checks the manifest (only the channels in CHANNELS, times in the future, no job that already exists),
   2. encrypts each video with POSTER_KEY and attaches it to the release "media", as the studio PC does,
   3. writes the jobs into queue/ on main (yt_upload goes up to YouTube at once, scheduled; ig_reel waits for its minute),
   4. deletes the intake branch, so the plain videos don't stay in the repository, and starts post.yml.
@@ -13,7 +14,8 @@ manifest.json:
    "youtube": {"title": "...", "description": "...", "tags": [], "language": "en", "category_id": "27",
                "expect_channel_id": "UC...", "public_at": "2026-12-11T19:00:00Z"},
    "instagram": {"caption": "...", "publish_at": "2026-12-11T19:00:00Z"}}]}
-Either "youtube" or "instagram" may be left out of an item.
+Either "youtube" or "instagram" may be left out of an item. An item may have its own "slug", so that one branch can
+carry several videos for one channel; "youtube": {"synthetic": true} marks the video as made with AI on YouTube.
 
 Comments on other people's YouTube videos (the daily comment drafts the owner approved) come the same way, as
 {"slug": "comments-2026-12-16", "comments": [{"channel": "dw", "video_id": "...", "text": "...", "at": "2026-12-16T10:05:00Z"}]}
@@ -25,7 +27,7 @@ import requests
 from cryptography.hazmat.primitives.ciphers.aead import AESGCM
 
 FMT = "%Y-%m-%dT%H:%M:%SZ"
-CHANNELS = {"dw", "pk"}             # this intake may only queue for these two channels
+CHANNELS = {"dw", "pk", "nc"}       # this intake may only queue for these channels
 MAX_COMMENTS_A_DAY = 10             # per channel, comments on other people's videos
 BANNED = re.compile(r"https?://|www\.|\.com\b|youtu\.?be|subscribe|my channel|check out|सब्सक्राइब|मेरे चैनल", re.I)
 REPO = os.environ["GITHUB_REPOSITORY"]
@@ -132,8 +134,11 @@ def main():
         for kind, part in (("yt", it.get("youtube")), ("ig", it.get("instagram"))):
             if not part:
                 continue
-            jid = f"{ch}--{slug}--{kind}"
-            if os.path.exists(f"queue/{jid}.json"):
+            own = it.get("slug", slug)
+            if not re.fullmatch(r"[a-z0-9-]+", own):
+                sys.exit(f"bad slug {own!r}")
+            jid = f"{ch}--{own}--{kind}"
+            if os.path.exists(f"queue/{jid}.json") or any(j["id"] == jid for j in jobs):
                 sys.exit(f"job {jid} is already queued")
             if kind == "ig":      # Instagram gets smaller versions; the poster uses the first it accepts
                 assets = []
@@ -141,7 +146,7 @@ def main():
                     asset = f"{jid}--{i}.mp4.enc"; files.append((None, version, asset)); assets.append(asset)
             else:
                 asset = f"{jid}--0.mp4.enc"; files.append((None, src, asset)); assets = [asset]
-            base = {"id": jid, "channel": ch, "slug": slug, "assets": assets, "status": "pending",
+            base = {"id": jid, "channel": ch, "slug": own, "assets": assets, "status": "pending",
                     "created": now().strftime(FMT), "log": []}
             if kind == "yt":
                 y = part
@@ -149,7 +154,7 @@ def main():
                              "public_at": stamp(y["public_at"], f"{jid} public_at"), "title": y["title"][:100],
                              "description": y.get("description", "")[:4900], "tags": y.get("tags", [])[:30],
                              "language": y.get("language", "en"), "category_id": str(y.get("category_id", "27")),
-                             "expect_channel_id": y.get("expect_channel_id")})
+                             "expect_channel_id": y.get("expect_channel_id"), "synthetic": bool(y.get("synthetic"))})
             else:
                 jobs.append({**base, "kind": "ig_reel", "publish_at": stamp(part["publish_at"], f"{jid} publish_at"),
                              "caption": part["caption"][:2200], "cover_url": None, "first_comment": None})

@@ -1,0 +1,21 @@
+{
+ "id": "nc--10-coco-pops-short-v2--ig",
+ "channel": "nc",
+ "slug": "10-coco-pops-short-v2",
+ "assets": [
+  "nc--10-coco-pops-short-v2--ig--0.mp4.enc",
+  "nc--10-coco-pops-short-v2--ig--1.mp4.enc",
+  "nc--10-coco-pops-short-v2--ig--2.mp4.enc",
+  "nc--10-coco-pops-short-v2--ig--3.mp4.enc"
+ ],
+ "status": "cancelled",
+ "created": "2026-12-28T21:09:34Z",
+ "log": [
+  "2026-12-28T21:42:03Z held: the owner wants a longer version with the comparison"
+ ],
+ "kind": "ig_reel",
+ "publish_at": "2027-01-01T12:30:00Z",
+ "caption": "Adults should aim for 30 g of fibre a day. Here is what a swap changes.\n\nLike and follow for the next one.\n\nBoth products are one tap away: the link in our profile.\n\nFind them:\nCoco Pops: https://www.amazon.co.uk/dp/B0C5JS61B2?tag=nosycupboard-21\nWeetabix: https://www.amazon.co.uk/s?k=Weetabix+original+24+biscuits&tag=nosycupboard-21\n\nAffiliate links: we may earn a commission if you buy. As an Amazon Associate we earn from qualifying purchases. Neither brand has approved this film. Brand names and pictures belong to their owners. General information, not medical advice.\n\n#cocopops #weetabix #breakfast #fibre #ad",
+ "cover_url": null,
+ "first_comment": null
+}

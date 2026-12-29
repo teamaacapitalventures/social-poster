@@ -1,0 +1,28 @@
+{
+ "id": "gto--pa-waterslide-1--ig",
+ "channel": "gto",
+ "kind": "ig_reel",
+ "slug": "pa-waterslide-1",
+ "publish_at": "2026-12-29T16:00:00Z",
+ "caption": "30, 45, 60, 75, 90 or 106 degrees: which drop would you stop at? Comment your number. Like and follow for more.\n\n#waterslide #wouldyou #pov",
+ "cover_url": "https://teamaacapitalventures.github.io/sltu-publisher/covers/gto/pa-waterslide-1.jpg",
+ "first_comment": null,
+ "assets": [
+  "gto--pa-waterslide-1--ig--0.mp4.enc"
+ ],
+ "status": "published",
+ "created": "2026-12-27T21:12:16Z",
+ "log": [
+  "2026-12-29T13:00:44Z Instagram couldn't process gto--pa-waterslide-1--ig--0.mp4.enc in time; trying the next size",
+  "2026-12-29T13:00:44Z try 1 failed: Instagram refused every size of this video",
+  "2026-12-29T13:06:16Z uploaded gto--pa-waterslide-1--ig--0.mp4.enc",
+  "2026-12-29T16:00:45Z published https://www.instagram.com/reel/DhiJQ7Ng4Cc/"
+ ],
+ "tries": 1,
+ "retry_after": "2026-12-29T13:05:44Z",
+ "updated": "2026-12-29T16:00:45Z",
+ "container": "18121604255614490",
+ "media_id": "18120385640134395",
+ "permalink": "https://www.instagram.com/reel/DhiJQ7Ng4Cc/",
+ "published_at": "2026-12-29T16:00:45Z"
+}

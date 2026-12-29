@@ -367,7 +367,7 @@ def yt_upload(e):
         note(e, "dry run: video downloaded and decrypted, sign-in checked; not uploaded"); save(e, "dry run ready"); return
     public_at = dt.datetime.strptime(e["public_at"], FMT).replace(tzinfo=dt.timezone.utc)
     status = {"privacyStatus": "private", "selfDeclaredMadeForKids": False, "embeddable": True, "license": "youtube",
-              "containsSyntheticMedia": False}
+              "containsSyntheticMedia": bool(e.get("synthetic"))}
     if public_at > now() + dt.timedelta(minutes=15):
         status["publishAt"] = public_at.strftime("%Y-%m-%dT%H:%M:%S.000Z")
     else:

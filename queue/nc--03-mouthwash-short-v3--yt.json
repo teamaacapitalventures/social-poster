@@ -1,0 +1,32 @@
+{
+ "id": "nc--03-mouthwash-short-v3--yt",
+ "channel": "nc",
+ "slug": "03-mouthwash-short-v3",
+ "assets": [
+  "nc--03-mouthwash-short-v3--yt--0.mp4.enc"
+ ],
+ "status": "published",
+ "created": "2026-12-29T08:24:36Z",
+ "log": [
+  "2026-12-29T08:27:44Z uploaded https://youtube.com/shorts/IChUlmS0jTg, goes public 2026-12-30T08:30:00Z UTC"
+ ],
+ "kind": "yt_upload",
+ "publish_at": "2026-12-29T08:24:36Z",
+ "public_at": "2026-12-30T08:30:00Z",
+ "title": "Listerine or Plax? Not straight after brushing",
+ "description": "The NHS says mouthwash straight after brushing washes away your toothpaste’s fluoride. Listerine Cool Mint has alcohol. Colgate Plax Cool Mint doesn’t.\n\nLike and subscribe for the next one.\n\nAffiliate links: we may earn a commission if you buy. As an Amazon Associate we earn from qualifying purchases. Neither brand has approved this film. Brand names and pictures belong to their owners. General information, not medical advice.\n\nBoth products are one tap away: the link in our profile.\n\nFind them:\nListerine Cool Mint: https://www.amazon.co.uk/dp/B000KUAKRS?tag=nosycupboard-21\nColgate Plax Cool Mint: https://www.amazon.co.uk/dp/B014DDNXAS?tag=nosycupboard-21\n\nSources:\nNHS, how to keep your teeth clean: https://www.nhs.uk/live-well/healthy-teeth-and-gums/how-to-keep-your-teeth-clean/\nMouthwash use and head and neck cancer, 2021: https://pmc.ncbi.nlm.nih.gov/articles/PMC8345986/\nAlcohol-based mouthwash and oral cancer, 2020: https://pmc.ncbi.nlm.nih.gov/articles/PMC6982979/\nColgate Plax: https://www.colgate.com/en-gb/products/mouthwash/colgate-plax-cool-mint-mouthwash\n\n#mouthwash #oralhealth #dentist #consumeradvice",
+ "tags": [
+  "mouthwash",
+  "oralhealth",
+  "dentist",
+  "consumeradvice"
+ ],
+ "language": "en",
+ "category_id": "27",
+ "expect_channel_id": "UCS4_2ReKE2PbV2ZAFxjWdFg",
+ "synthetic": true,
+ "updated": "2026-12-29T08:27:44Z",
+ "video_id": "IChUlmS0jTg",
+ "permalink": "https://youtube.com/shorts/IChUlmS0jTg",
+ "published_at": "2026-12-29T08:27:44Z"
+}

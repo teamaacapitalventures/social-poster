@@ -1,0 +1,32 @@
+{
+ "id": "nc--06-nutella-short-v2--yt",
+ "channel": "nc",
+ "slug": "06-nutella-short-v2",
+ "assets": [
+  "nc--06-nutella-short-v2--yt--0.mp4.enc"
+ ],
+ "status": "published",
+ "created": "2026-12-28T21:23:10Z",
+ "log": [
+  "2026-12-28T21:24:21Z uploaded https://youtube.com/shorts/vwrdxnj8kKY, goes public 2026-12-31T08:30:00Z UTC"
+ ],
+ "kind": "yt_upload",
+ "publish_at": "2026-12-28T21:23:10Z",
+ "public_at": "2026-12-31T08:30:00Z",
+ "title": "More than half of this jar is sugar",
+ "description": "56 g in every 100 g. A 15 g serving has about 8 g, and the NHS adult limit is 30 g a day.\n\nLike and subscribe for the next one.\n\nAffiliate links: we may earn a commission if you buy. As an Amazon Associate we earn from qualifying purchases. Neither brand has approved this film. Brand names and pictures belong to their owners. General information, not medical advice.\n\nBoth products are one tap away: the link in our profile.\n\nFind them:\nNutella: https://www.amazon.co.uk/s?k=Nutella+hazelnut+spread+750g&tag=nosycupboard-21\nMeridian peanut butter: https://www.amazon.co.uk/s?k=Meridian+organic+smooth+peanut+butter+with+salt+280g&tag=nosycupboard-21\n\nSources:\nNHS, sugar: https://www.nhs.uk/live-well/eat-well/food-types/how-does-sugar-in-our-diet-affect-our-health/\n\n#nutella #sugar #peanutbutter #consumeradvice",
+ "tags": [
+  "nutella",
+  "sugar",
+  "peanutbutter",
+  "consumeradvice"
+ ],
+ "language": "en",
+ "category_id": "27",
+ "expect_channel_id": "UCS4_2ReKE2PbV2ZAFxjWdFg",
+ "synthetic": true,
+ "updated": "2026-12-28T21:24:21Z",
+ "video_id": "vwrdxnj8kKY",
+ "permalink": "https://youtube.com/shorts/vwrdxnj8kKY",
+ "published_at": "2026-12-28T21:24:21Z"
+}

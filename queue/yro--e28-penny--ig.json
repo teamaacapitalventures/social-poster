@@ -1,0 +1,17 @@
+{
+ "id": "yro--e28-penny--ig",
+ "channel": "yro",
+ "kind": "ig_reel",
+ "slug": "e28-penny",
+ "publish_at": "2026-12-30T20:00:00Z",
+ "caption": "A penny drops from a skyscraper and you're underneath. Guess your odds before the number shows.\n\nThe \"about 0%\" is our rounding of physicist Louis Bloomfield's finding that a falling penny feels like a flick. Heavier objects are a different story. Animated with code; narration voice generated with AI.\n\ndodge it or keep the coin, be so for real 🪙 like + follow, it's free\n\n#physics #mythbusting #whatif #yourrealodds",
+ "cover_url": null,
+ "first_comment": "Dodging it, or taking the flick and keeping the coin? Don't throw anything off a building.",
+ "assets": [
+  "yro--e28-penny--ig--0.mp4.enc",
+  "yro--e28-penny--ig--1.mp4.enc",
+  "yro--e28-penny--ig--2.mp4.enc"
+ ],
+ "status": "pending",
+ "created": "2026-12-28T14:52:52Z"
+}

@@ -1,0 +1,37 @@
+{
+ "id": "pk--karna-armour--yt",
+ "channel": "pk",
+ "slug": "karna-armour",
+ "assets": [
+  "pk--karna-armour--yt--0.mp4.enc"
+ ],
+ "status": "published",
+ "created": "2026-12-29T12:45:01Z",
+ "log": [
+  "2026-12-29T12:51:58Z uploaded https://youtube.com/shorts/MRy2wp5hEz0, goes public 2026-12-30T14:00:00Z UTC"
+ ],
+ "kind": "yt_upload",
+ "publish_at": "2026-12-29T12:45:01Z",
+ "public_at": "2026-12-30T14:00:00Z",
+ "title": "कर्ण ने अपना सोने का कवच क्यों दान किया? #Shorts",
+ "description": "कर्ण जन्म से ऐसा कवच पहने थे जिसके रहते कोई उन्हें मार नहीं सकता था। फिर इंद्र ब्राह्मण के भेष में आए, और कर्ण ने जानते हुए भी कवच दान कर दिया।\n\nस्रोत: महाभारत, वन पर्व (कुंडल-हरण) और द्रोण पर्व, के. एम. गांगुली का अनुवाद।\nहर प्रसंग महाभारत के मूल पाठ से है, बाद की कथाओं से नहीं।\n\n#महाभारत #कर्ण #इंद्र #Mahabharata #Shorts",
+ "tags": [
+  "महाभारत",
+  "कर्ण",
+  "कर्ण कवच कुंडल",
+  "इंद्र",
+  "सूर्य देव",
+  "पौराणिक कथा",
+  "Mahabharata",
+  "Karna",
+  "Hindu mythology"
+ ],
+ "language": "hi",
+ "category_id": "27",
+ "expect_channel_id": "UCNINnpt3Clr3_piyr1NXg4w",
+ "synthetic": false,
+ "updated": "2026-12-29T12:51:58Z",
+ "video_id": "MRy2wp5hEz0",
+ "permalink": "https://youtube.com/shorts/MRy2wp5hEz0",
+ "published_at": "2026-12-29T12:51:58Z"
+}
