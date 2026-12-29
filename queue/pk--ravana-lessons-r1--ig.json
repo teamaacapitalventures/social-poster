@@ -8,7 +8,7 @@
   "pk--ravana-lessons-r1--ig--2.mp4.enc",
   "pk--ravana-lessons-r1--ig--3.mp4.enc"
  ],
- "status": "prepared",
+ "status": "publishing",
  "created": "2026-12-29T13:13:47Z",
  "log": [
   "2026-12-29T13:16:57Z uploaded pk--ravana-lessons-r1--ig--0.mp4.enc"
@@ -19,5 +19,5 @@
  "cover_url": null,
  "first_comment": null,
  "container": "17892989424564901",
- "updated": "2026-12-29T13:16:57Z"
+ "updated": "2026-12-29T13:49:00Z"
 }
