@@ -12,6 +12,11 @@
   "gto--pa-swing-1--ig--1.mp4.enc",
   "gto--pa-swing-1--ig--2.mp4.enc"
  ],
- "status": "pending",
- "created": "2026-12-27T21:13:24Z"
+ "status": "prepared",
+ "created": "2026-12-27T21:13:24Z",
+ "log": [
+  "2026-12-29T16:00:30Z uploaded gto--pa-swing-1--ig--0.mp4.enc"
+ ],
+ "container": "18121621355614490",
+ "updated": "2026-12-29T16:00:30Z"
 }
