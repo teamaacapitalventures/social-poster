@@ -12,12 +12,12 @@
   "yro--e26-quicksand--ig--1.mp4.enc",
   "yro--e26-quicksand--ig--2.mp4.enc"
  ],
- "status": "prepared",
+ "status": "publishing",
  "created": "2026-12-28T19:25:54Z",
  "log": [
   "2026-12-29T14:01:06Z Instagram couldn't process yro--e26-quicksand--ig--0.mp4.enc in time; trying the next size",
   "2026-12-29T14:01:30Z uploaded yro--e26-quicksand--ig--1.mp4.enc"
  ],
  "container": "17918087202378916",
- "updated": "2026-12-29T14:01:30Z"
+ "updated": "2026-12-29T17:00:38Z"
 }
