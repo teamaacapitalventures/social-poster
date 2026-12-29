@@ -5,9 +5,11 @@
  "assets": [
   "pk--karna-armour--yt--0.mp4.enc"
  ],
- "status": "publishing",
+ "status": "published",
  "created": "2026-12-29T12:45:01Z",
- "log": [],
+ "log": [
+  "2026-12-29T12:51:58Z uploaded https://youtube.com/shorts/MRy2wp5hEz0, goes public 2026-12-30T14:00:00Z UTC"
+ ],
  "kind": "yt_upload",
  "publish_at": "2026-12-29T12:45:01Z",
  "public_at": "2026-12-30T14:00:00Z",
@@ -28,5 +30,8 @@
  "category_id": "27",
  "expect_channel_id": "UCNINnpt3Clr3_piyr1NXg4w",
  "synthetic": false,
- "updated": "2026-12-29T12:51:56Z"
+ "updated": "2026-12-29T12:51:58Z",
+ "video_id": "MRy2wp5hEz0",
+ "permalink": "https://youtube.com/shorts/MRy2wp5hEz0",
+ "published_at": "2026-12-29T12:51:58Z"
 }
