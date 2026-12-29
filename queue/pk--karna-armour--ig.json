@@ -8,7 +8,7 @@
   "pk--karna-armour--ig--2.mp4.enc",
   "pk--karna-armour--ig--3.mp4.enc"
  ],
- "status": "prepared",
+ "status": "publishing",
  "created": "2026-12-29T12:46:59Z",
  "log": [
   "2026-12-29T12:51:17Z Instagram couldn't process pk--karna-armour--ig--0.mp4.enc in time; trying the next size",
@@ -20,5 +20,5 @@
  "cover_url": null,
  "first_comment": null,
  "container": "17892985284564901",
- "updated": "2026-12-29T12:51:41Z"
+ "updated": "2026-12-29T12:52:04Z"
 }
