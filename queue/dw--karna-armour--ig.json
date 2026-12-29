@@ -10,10 +10,19 @@
  ],
  "status": "pending",
  "created": "2026-12-29T12:45:01Z",
- "log": [],
+ "log": [
+  "2026-12-29T12:49:03Z Instagram couldn't process dw--karna-armour--ig--0.mp4.enc in time; trying the next size",
+  "2026-12-29T12:49:36Z Instagram couldn't process dw--karna-armour--ig--1.mp4.enc in time; trying the next size",
+  "2026-12-29T12:50:09Z Instagram couldn't process dw--karna-armour--ig--2.mp4.enc in time; trying the next size",
+  "2026-12-29T12:50:42Z Instagram couldn't process dw--karna-armour--ig--3.mp4.enc in time; trying the next size",
+  "2026-12-29T12:50:42Z try 1 failed: Instagram refused every size of this video"
+ ],
  "kind": "ig_reel",
  "publish_at": "2026-12-29T12:49:43Z",
  "caption": "Why did Karna give away his golden armour? 🪔\nHe was born with it, and while he had it no one could kill him.\nThen Indra came in disguise, and Karna knew exactly who he was.\nSources: Mahabharata, Vana Parva and Drona Parva (Ganguli translation).\n#Mahabharata #Karna #Indra #HinduMythology #DharmicWhys",
  "cover_url": null,
- "first_comment": null
+ "first_comment": null,
+ "tries": 1,
+ "retry_after": "2026-12-29T12:55:42Z",
+ "updated": "2026-12-29T12:50:42Z"
 }
