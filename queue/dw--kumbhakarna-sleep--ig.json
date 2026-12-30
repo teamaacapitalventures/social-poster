@@ -8,7 +8,7 @@
   "dw--kumbhakarna-sleep--ig--2.mp4.enc",
   "dw--kumbhakarna-sleep--ig--3.mp4.enc"
  ],
- "status": "prepared",
+ "status": "publishing",
  "created": "2026-12-29T20:23:17Z",
  "log": [
   "2026-12-30T16:00:34Z Instagram couldn't process dw--kumbhakarna-sleep--ig--0.mp4.enc in time; trying the next size",
@@ -21,5 +21,5 @@
  "cover_url": null,
  "first_comment": null,
  "container": "17932011186241655",
- "updated": "2026-12-30T16:01:39Z"
+ "updated": "2026-12-30T19:00:01Z"
 }
