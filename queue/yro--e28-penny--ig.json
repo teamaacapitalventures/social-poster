@@ -12,11 +12,15 @@
   "yro--e28-penny--ig--1.mp4.enc",
   "yro--e28-penny--ig--2.mp4.enc"
  ],
- "status": "publishing",
+ "status": "published",
  "created": "2026-12-28T14:52:52Z",
  "log": [
-  "2026-12-30T17:00:24Z uploaded yro--e28-penny--ig--0.mp4.enc"
+  "2026-12-30T17:00:24Z uploaded yro--e28-penny--ig--0.mp4.enc",
+  "2026-12-30T20:00:11Z published https://www.instagram.com/reel/DhlI3Z0PQEC/"
  ],
  "container": "17918316468378916",
- "updated": "2026-12-30T20:00:00Z"
+ "updated": "2026-12-30T20:00:11Z",
+ "media_id": "17976108186233260",
+ "permalink": "https://www.instagram.com/reel/DhlI3Z0PQEC/",
+ "published_at": "2026-12-30T20:00:11Z"
 }
