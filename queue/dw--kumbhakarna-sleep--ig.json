@@ -8,12 +8,18 @@
   "dw--kumbhakarna-sleep--ig--2.mp4.enc",
   "dw--kumbhakarna-sleep--ig--3.mp4.enc"
  ],
- "status": "pending",
+ "status": "prepared",
  "created": "2026-12-29T20:23:17Z",
- "log": [],
+ "log": [
+  "2026-12-30T16:00:34Z Instagram couldn't process dw--kumbhakarna-sleep--ig--0.mp4.enc in time; trying the next size",
+  "2026-12-30T16:01:08Z Instagram couldn't process dw--kumbhakarna-sleep--ig--1.mp4.enc in time; trying the next size",
+  "2026-12-30T16:01:39Z uploaded dw--kumbhakarna-sleep--ig--2.mp4.enc"
+ ],
  "kind": "ig_reel",
  "publish_at": "2026-12-30T19:00:00Z",
  "caption": "Kumbhakarna never chose to sleep. So who made his wish? 🪔\nSomeone else spoke it through his mouth.\nWas he right to fight for a brother he knew was wrong?\nSources: Valmiki Ramayana (Uttara and Yuddha Kanda). The Nidrasana wordplay is a later telling.\n#Ramayana #Kumbhakarna #Ravana #HinduMythology #DharmicWhys",
  "cover_url": null,
- "first_comment": null
+ "first_comment": null,
+ "container": "17932011186241655",
+ "updated": "2026-12-30T16:01:39Z"
 }
