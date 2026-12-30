@@ -12,11 +12,15 @@
   "yro--e20-gorilla--ig--1.mp4.enc",
   "yro--e20-gorilla--ig--2.mp4.enc"
  ],
- "status": "publishing",
+ "status": "published",
  "created": "2026-12-28T19:31:22Z",
  "log": [
-  "2026-12-30T09:01:23Z uploaded yro--e20-gorilla--ig--0.mp4.enc"
+  "2026-12-30T09:01:23Z uploaded yro--e20-gorilla--ig--0.mp4.enc",
+  "2026-12-30T12:00:34Z published https://www.instagram.com/reel/DhkSC3EJeTm/"
  ],
  "container": "17918232135378916",
- "updated": "2026-12-30T12:00:21Z"
+ "updated": "2026-12-30T12:00:34Z",
+ "media_id": "17943677718127536",
+ "permalink": "https://www.instagram.com/reel/DhkSC3EJeTm/",
+ "published_at": "2026-12-30T12:00:34Z"
 }
