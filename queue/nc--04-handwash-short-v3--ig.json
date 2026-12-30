@@ -8,12 +8,16 @@
   "nc--04-handwash-short-v3--ig--2.mp4.enc",
   "nc--04-handwash-short-v3--ig--3.mp4.enc"
  ],
- "status": "pending",
+ "status": "prepared",
  "created": "2026-12-29T08:25:42Z",
- "log": [],
+ "log": [
+  "2026-12-30T09:30:57Z uploaded nc--04-handwash-short-v3--ig--0.mp4.enc"
+ ],
  "kind": "ig_reel",
  "publish_at": "2026-12-30T12:30:00Z",
  "caption": "The US drug regulator says antibacterial soap hasn’t been shown to prevent more illness than plain soap.\n\nLike and follow for the next one.\n\nBoth products are one tap away: the link in our profile.\n\nFind them:\nCarex Original: https://www.amazon.co.uk/s?k=Carex+Original+antibacterial+hand+wash+250ml&tag=nosycupboard-21\nFaith in Nature coconut: https://www.amazon.co.uk/dp/B086926KF4?tag=nosycupboard-21\n\nAffiliate links: we may earn a commission if you buy. As an Amazon Associate we earn from qualifying purchases. Neither brand has approved this film. Brand names and pictures belong to their owners. General information, not medical advice.\n\n#handwash #soap #hygiene #consumeradvice #ad",
  "cover_url": null,
- "first_comment": null
+ "first_comment": null,
+ "container": "17969022345015011",
+ "updated": "2026-12-30T09:30:57Z"
 }
