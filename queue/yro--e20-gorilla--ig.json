@@ -12,6 +12,11 @@
   "yro--e20-gorilla--ig--1.mp4.enc",
   "yro--e20-gorilla--ig--2.mp4.enc"
  ],
- "status": "pending",
- "created": "2026-12-28T19:31:22Z"
+ "status": "prepared",
+ "created": "2026-12-28T19:31:22Z",
+ "log": [
+  "2026-12-30T09:01:23Z uploaded yro--e20-gorilla--ig--0.mp4.enc"
+ ],
+ "container": "17918232135378916",
+ "updated": "2026-12-30T09:01:23Z"
 }
