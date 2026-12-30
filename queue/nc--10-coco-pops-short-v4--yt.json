@@ -5,9 +5,11 @@
  "assets": [
   "nc--10-coco-pops-short-v4--yt--0.mp4.enc"
  ],
- "status": "publishing",
+ "status": "published",
  "created": "2026-12-30T19:52:01Z",
- "log": [],
+ "log": [
+  "2026-12-30T19:53:17Z uploaded https://youtube.com/shorts/LnlT-51l4Wo, goes public 2027-01-01T12:30:00Z UTC"
+ ],
  "kind": "yt_upload",
  "publish_at": "2026-12-30T19:52:01Z",
  "public_at": "2027-01-01T12:30:00Z",
@@ -23,5 +25,8 @@
  "category_id": "27",
  "expect_channel_id": "UCS4_2ReKE2PbV2ZAFxjWdFg",
  "synthetic": true,
- "updated": "2026-12-30T19:53:15Z"
+ "updated": "2026-12-30T19:53:17Z",
+ "video_id": "LnlT-51l4Wo",
+ "permalink": "https://youtube.com/shorts/LnlT-51l4Wo",
+ "published_at": "2026-12-30T19:53:17Z"
 }
