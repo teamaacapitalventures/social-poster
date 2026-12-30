@@ -10,8 +10,13 @@
  "assets": [
   "yro--e20-gorilla--fb--0.mp4.enc"
  ],
- "status": "publishing",
+ "status": "published",
  "created": "2026-12-28T19:31:36Z",
  "video_id": "1211639861289179",
- "updated": "2026-12-30T11:58:52Z"
+ "updated": "2026-12-30T11:59:10Z",
+ "permalink": "https://www.facebook.com/reel/1211639861289179",
+ "published_at": "2026-12-30T11:59:10Z",
+ "log": [
+  "2026-12-30T11:59:10Z published https://www.facebook.com/reel/1211639861289179"
+ ]
 }
