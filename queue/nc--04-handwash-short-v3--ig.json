@@ -8,7 +8,7 @@
   "nc--04-handwash-short-v3--ig--2.mp4.enc",
   "nc--04-handwash-short-v3--ig--3.mp4.enc"
  ],
- "status": "prepared",
+ "status": "publishing",
  "created": "2026-12-29T08:25:42Z",
  "log": [
   "2026-12-30T09:30:57Z uploaded nc--04-handwash-short-v3--ig--0.mp4.enc"
@@ -19,5 +19,5 @@
  "cover_url": null,
  "first_comment": null,
  "container": "17969022345015011",
- "updated": "2026-12-30T09:30:57Z"
+ "updated": "2026-12-30T12:30:00Z"
 }
