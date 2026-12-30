@@ -6,6 +6,12 @@
  "video_id": "LgkPOfHip0E",
  "publish_at": "2026-12-30T12:00:00Z",
  "text": "Be honest, would you go first? The 9 in 10 is our own guess, not a measurement. Nobody has ever tested this.",
- "status": "pending",
- "created": "2026-12-28T19:27:42Z"
+ "status": "published",
+ "created": "2026-12-28T19:27:42Z",
+ "comment_id": "UgwLo_4RdD4lJ1qcpjh4AaABAg",
+ "published_at": "2026-12-30T12:00:46Z",
+ "log": [
+  "2026-12-30T12:00:46Z comment posted (UgwLo_4RdD4lJ1qcpjh4AaABAg); pin it by hand"
+ ],
+ "updated": "2026-12-30T12:00:46Z"
 }
