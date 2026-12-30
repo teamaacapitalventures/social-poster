@@ -8,12 +8,13 @@
   "pk--kumbhakarna-sleep--ig--2.mp4.enc",
   "pk--kumbhakarna-sleep--ig--3.mp4.enc"
  ],
- "status": "publishing",
+ "status": "published",
  "created": "2026-12-29T20:25:53Z",
  "log": [
   "2026-12-30T11:01:03Z Instagram couldn't process pk--kumbhakarna-sleep--ig--0.mp4.enc in time; trying the next size",
   "2026-12-30T11:01:37Z Instagram couldn't process pk--kumbhakarna-sleep--ig--1.mp4.enc in time; trying the next size",
-  "2026-12-30T11:02:00Z uploaded pk--kumbhakarna-sleep--ig--2.mp4.enc"
+  "2026-12-30T11:02:00Z uploaded pk--kumbhakarna-sleep--ig--2.mp4.enc",
+  "2026-12-30T14:01:16Z published https://www.instagram.com/reel/Dhkf2W9Rhfn/"
  ],
  "kind": "ig_reel",
  "publish_at": "2026-12-30T14:00:00Z",
@@ -21,5 +22,8 @@
  "cover_url": null,
  "first_comment": null,
  "container": "17893192683564901",
- "updated": "2026-12-30T14:01:01Z"
+ "updated": "2026-12-30T14:01:16Z",
+ "media_id": "18423842494083094",
+ "permalink": "https://www.instagram.com/reel/Dhkf2W9Rhfn/",
+ "published_at": "2026-12-30T14:01:16Z"
 }
