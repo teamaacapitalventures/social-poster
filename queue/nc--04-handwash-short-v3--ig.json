@@ -8,10 +8,11 @@
   "nc--04-handwash-short-v3--ig--2.mp4.enc",
   "nc--04-handwash-short-v3--ig--3.mp4.enc"
  ],
- "status": "publishing",
+ "status": "published",
  "created": "2026-12-29T08:25:42Z",
  "log": [
-  "2026-12-30T09:30:57Z uploaded nc--04-handwash-short-v3--ig--0.mp4.enc"
+  "2026-12-30T09:30:57Z uploaded nc--04-handwash-short-v3--ig--0.mp4.enc",
+  "2026-12-30T12:30:13Z published https://www.instagram.com/reel/DhkVbdiMW0x/"
  ],
  "kind": "ig_reel",
  "publish_at": "2026-12-30T12:30:00Z",
@@ -19,5 +20,8 @@
  "cover_url": null,
  "first_comment": null,
  "container": "17969022345015011",
- "updated": "2026-12-30T12:30:00Z"
+ "updated": "2026-12-30T12:30:13Z",
+ "media_id": "18160533721528747",
+ "permalink": "https://www.instagram.com/reel/DhkVbdiMW0x/",
+ "published_at": "2026-12-30T12:30:13Z"
 }
