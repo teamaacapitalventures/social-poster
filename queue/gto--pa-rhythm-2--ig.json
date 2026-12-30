@@ -12,6 +12,11 @@
   "gto--pa-rhythm-2--ig--1.mp4.enc",
   "gto--pa-rhythm-2--ig--2.mp4.enc"
  ],
- "status": "pending",
- "created": "2026-12-24T20:45:46Z"
+ "status": "prepared",
+ "created": "2026-12-24T20:45:46Z",
+ "log": [
+  "2026-12-30T09:00:56Z uploaded gto--pa-rhythm-2--ig--0.mp4.enc"
+ ],
+ "container": "18121697975614490",
+ "updated": "2026-12-30T09:00:56Z"
 }
