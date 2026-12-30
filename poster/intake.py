@@ -64,6 +64,18 @@ def alert(msg):
 IG_VERSIONS = [(720, 6), (640, 6), (540, 6), (480, 5)]
 
 
+# These channels' Reels also get the full-size video, which Instagram downloads itself (ig_fetch in run.py); the sizes above are
+# then only the fallback.
+FULL_REELS = {"dw", "pk"}
+
+
+def ig_full(src, tmp, jid):
+    """The approved video itself, unchanged apart from fast start."""
+    path = os.path.join(tmp, f"{jid}-full.mp4")
+    subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", src, "-c", "copy", "-movflags", "+faststart", path], check=True)
+    return path
+
+
 def ig_versions(src, tmp, jid):
     """Re-encode the video into the sizes in IG_VERSIONS (H.264 High, AAC, fast start), largest first."""
     dur = float(subprocess.run(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", src],
@@ -158,6 +170,8 @@ def main():
             else:
                 jobs.append({**base, "kind": "ig_reel", "publish_at": stamp(part["publish_at"], f"{jid} publish_at"),
                              "caption": part["caption"][:2200], "cover_url": None, "first_comment": None})
+                if ch in FULL_REELS:
+                    full = f"{jid}--full.mp4.enc"; files.append((None, ig_full(src, tmp, jid), full)); jobs[-1]["full"] = full
     if not jobs:
         sys.exit("the manifest has nothing to post")
 

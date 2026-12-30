@@ -196,6 +196,42 @@ def ig_already_posted(g, ig, e):
     return None
 
 
+def ig_fetch(e, g, ig, extra):
+    """Full quality: let Instagram download the video itself. A pushed file must be processed within about 30 seconds, but a
+    fetched one isn't timed, so 1080 wide goes through (30 Dec 2026). The plain video is on the public release only while
+    Instagram downloads it, under a random name. Returns the container id, or None to fall back to the smaller versions."""
+    api, asset = f"https://api.github.com/repos/{REPO}/releases", None
+    try:
+        path = asset_file(e["full"])
+        rel = requests.get(f"{api}/tags/media", headers=GH, timeout=60).json()
+        for a in rel.get("assets", []):          # left behind by a run that died
+            if a["name"].startswith("reel-tmp-"):
+                requests.delete(a["url"], headers=GH, timeout=60)
+        with open(path, "rb") as f:
+            r = requests.post(f"https://uploads.github.com/repos/{REPO}/releases/{rel['id']}/assets", timeout=600, data=f,
+                              params={"name": f"reel-tmp-{os.urandom(12).hex()}.mp4"}, headers={**GH, "Content-Type": "video/mp4"})
+        r.raise_for_status(); asset = r.json()
+        cid = g.post(f"{ig}/media", media_type="REELS", video_url=asset["browser_download_url"], caption=e["caption"],
+                     share_to_feed="true", **extra)["id"]
+        t0 = time.time()
+        while time.time() - t0 < 300:
+            st = g.get(cid, fields="status_code,status")
+            if st.get("status_code") == "FINISHED":
+                note(e, f"uploaded {e['full']} (full quality)"); return cid
+            if st.get("status_code") in ("ERROR", "EXPIRED"):
+                raise MetaError(f"processing failed: {st}")
+            time.sleep(5)
+        raise MetaError("still processing after 5 minutes")
+    except Exception as err:
+        note(e, f"full quality didn't go through ({str(err)[:160]}); trying the smaller versions"); return None
+    finally:
+        if asset:
+            try:
+                requests.delete(asset["url"], headers=GH, timeout=60)
+            except Exception:
+                pass
+
+
 def ig_prepare(e):
     """Upload the Reel and wait until Instagram has processed it (keeps the container id in the job)."""
     c = secret(e["channel"], "META"); g = Graph(c["page_token"]); ig = c["ig_user_id"]
@@ -208,7 +244,9 @@ def ig_prepare(e):
             cid = None
     if not cid:
         extra = {"cover_url": e["cover_url"]} if e.get("cover_url") else {"thumb_offset": "1500"}
-        for name in e["assets"]:   # the largest that Instagram can process in time
+        if e.get("full"):
+            cid = ig_fetch(e, g, ig, extra)
+        for name in [] if cid else e["assets"]:   # the largest that Instagram can process in time
             path = asset_file(name)
             box = g.post(f"{ig}/media", media_type="REELS", upload_type="resumable", caption=e["caption"], share_to_feed="true", **extra)
             try:
@@ -257,7 +295,7 @@ def ig_publish(e, g=None, ig=None, cid=None):
         except MetaError as err:
             note(e, f"first comment failed: {err}"); save(e, "first comment failed")
     try:
-        drop_assets(e["assets"])
+        drop_assets(e["assets"] + [e.get("full")])
     except Exception:
         pass
 

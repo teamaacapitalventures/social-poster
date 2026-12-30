@@ -10,16 +10,7 @@ permissions:
 jobs:
   check:
     runs-on: ubuntu-latest
-    timeout-minutes: 20
-    strategy:
-      fail-fast: false
-      matrix:
-        include:
-          - {how: push, w: 720, kbps: 1600}
-          - {how: push, w: 540, kbps: 1400}
-          - {how: push, w: 540, kbps: 800}
-          - {how: fetch, w: 1080, kbps: 4000}
-          - {how: fetch, w: 720, kbps: 1800}
+    timeout-minutes: 15
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -30,50 +21,29 @@ jobs:
       - env:
           POSTER_KEY: ${{ secrets.POSTER_KEY }}
           DW_META: ${{ secrets.DW_META }}
+          PK_META: ${{ secrets.PK_META }}
           GH_TOKEN: ${{ github.token }}
-          HOW: ${{ matrix.how }}
-          W: ${{ matrix.w }}
-          KBPS: ${{ matrix.kbps }}
+          BRANCH: check
         run: |
           cat > /tmp/check.py <<'PY'
-          import os, subprocess, sys, time
+          import json, os, subprocess, sys, tempfile, time
           sys.path.insert(0, "poster")
-          import requests, run
-          HOW, W, KBPS = os.environ["HOW"], int(os.environ["W"]), int(os.environ["KBPS"])
-          c = run.secret("dw", "META"); g = run.Graph(c["page_token"]); ig = c["ig_user_id"]
-          src = run.asset_file("dw--ravana-lessons--ig--0.mp4.enc"); out = "/tmp/out.mp4"
-          subprocess.run(["ffmpeg", "-v", "error", "-y", "-stream_loop", "1", "-i", src, "-t", "134", "-vf", f"scale={W}:-2", "-c:v", "libx264",
-                          "-preset", "fast", "-profile:v", "high", "-pix_fmt", "yuv420p", "-b:v", f"{KBPS}k", "-maxrate", f"{int(KBPS * 1.5)}k",
-                          "-bufsize", f"{KBPS * 2}k", "-c:a", "aac", "-b:a", "128k", "-ar", "44100", "-movflags", "+faststart", out], check=True)
-          label = f"{HOW} {W} wide {KBPS}k {os.path.getsize(out) / 1048576:.1f} MB"
-          asset = None
-          try:
-              if HOW == "fetch":
-                  rel = requests.get(f"https://api.github.com/repos/{run.REPO}/releases/tags/media", headers=run.GH, timeout=60).json()
-                  r = requests.post(f"https://uploads.github.com/repos/{run.REPO}/releases/{rel['id']}/assets", params={"name": f"zz-size-check-{W}.mp4"},
-                                    headers={**run.GH, "Content-Type": "video/mp4"}, data=open(out, "rb"), timeout=600)
-                  r.raise_for_status(); asset = r.json()
-              for n in (1, 2):
-                  t0 = time.time(); up = 0
-                  try:
-                      if HOW == "fetch":
-                          box = g.post(f"{ig}/media", media_type="REELS", video_url=asset["browser_download_url"], caption="size check, never published",
-                                       share_to_feed="true", thumb_offset="1500")
-                      else:
-                          box = g.post(f"{ig}/media", media_type="REELS", upload_type="resumable", caption="size check, never published",
-                                       share_to_feed="true", thumb_offset="1500")
-                          g.upload(box.get("uri") or f"https://rupload.facebook.com/ig-api-upload/{run.VERSION}/{box['id']}", out); up = time.time() - t0
-                      while True:
-                          st = g.get(box["id"], fields="status_code,status")
-                          if st.get("status_code") != "IN_PROGRESS" or time.time() - t0 > 360:
-                              break
-                          time.sleep(5)
-                      res = f"{st.get('status_code')} {st.get('status', '')[:160]} (upload {up:.0f}s)"
-                  except run.MetaError as err:
-                      res = f"REFUSED {str(err)[:200]}"
-                  print(f"RESULT {label}, try {n}: {res} ({time.time() - t0:.0f}s)", flush=True)
-          finally:
-              if asset:
-                  print("RESULT temporary file removed:", requests.delete(asset["url"], headers=run.GH, timeout=60).status_code)
+          import requests, run, intake
+          run.save = lambda e, msg: print("save:", msg)          # the queue isn't touched
+          real, tmp = run.asset_file, tempfile.mkdtemp()
+          def local(name):                                       # what intake.py would have attached
+              if name.startswith("missing"):
+                  raise RuntimeError("test: no full file")
+              return made[name]
+          for ch in ("dw", "pk"):
+              src = real(f"{ch}--ravana-lessons--ig--0.mp4.enc")
+              made = {"full": intake.ig_full(src, tmp, ch), "small": intake.ig_versions(src, tmp, ch)[2]}
+              run.asset_file = local
+              for full in ("full", "missing"):
+                  e = {"id": f"{ch}-{full}", "channel": ch, "caption": "size check, never published", "assets": ["small"], "full": full, "status": "pending"}
+                  t0 = time.time(); g, ig, cid = run.ig_prepare(e)
+                  print(f"RESULT {ch} {full}: {g.get(cid, fields='status_code').get('status_code')} in {time.time() - t0:.0f}s, full file {os.path.getsize(made['full']) / 1048576:.0f} MB, log {[l[21:] for l in e['log']]}", flush=True)
+          rel = requests.get(f"https://api.github.com/repos/{run.REPO}/releases/tags/media", headers=run.GH, timeout=60).json()
+          print("RESULT temporary files left:", [a["name"] for a in rel["assets"] if a["name"].startswith(("reel-tmp-", "zz-"))])
           PY
           python /tmp/check.py
