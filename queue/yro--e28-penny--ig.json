@@ -16,10 +16,11 @@
  "created": "2026-12-28T14:52:52Z",
  "log": [
   "2026-12-30T17:00:24Z uploaded yro--e28-penny--ig--0.mp4.enc",
-  "2026-12-30T20:00:11Z published https://www.instagram.com/reel/DhlI3Z0PQEC/"
+  "2026-12-30T20:00:11Z published https://www.instagram.com/reel/DhlI3Z0PQEC/",
+  "2026-12-30T20:00:13Z first comment failed: 400: {\"message\": \"(#10) Application does not have permission for this action\", \"code\": 10, \"type\": \"OAuthException\", \"fbtrace_id\": \"ADhI2aTa3ApaswJmzzDhrmT\"}"
  ],
  "container": "17918316468378916",
- "updated": "2026-12-30T20:00:11Z",
+ "updated": "2026-12-30T20:00:13Z",
  "media_id": "17976108186233260",
  "permalink": "https://www.instagram.com/reel/DhlI3Z0PQEC/",
  "published_at": "2026-12-30T20:00:11Z"
