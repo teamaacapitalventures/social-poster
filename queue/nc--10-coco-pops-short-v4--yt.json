@@ -1,0 +1,26 @@
+{
+ "id": "nc--10-coco-pops-short-v4--yt",
+ "channel": "nc",
+ "slug": "10-coco-pops-short-v4",
+ "assets": [
+  "nc--10-coco-pops-short-v4--yt--0.mp4.enc"
+ ],
+ "status": "pending",
+ "created": "2026-12-30T19:52:01Z",
+ "log": [],
+ "kind": "yt_upload",
+ "publish_at": "2026-12-30T19:52:01Z",
+ "public_at": "2027-01-01T12:30:00Z",
+ "title": "Coco Pops or Weetabix? Check the fibre",
+ "description": "1.1 g of fibre in a 30 g bowl of Coco Pops, 3.8 g in two Weetabix. Adults should aim for 30 g a day.\n\nLike and subscribe for the next one.\n\nAffiliate links: we may earn a commission if you buy. As an Amazon Associate we earn from qualifying purchases. Neither brand has approved this film. Brand names and pictures belong to their owners. General information, not medical advice.\n\nBoth products are one tap away: the link in our profile.\n\nFind them:\nCoco Pops: https://www.amazon.co.uk/dp/B0C5JS61B2?tag=nosycupboard-21\nWeetabix: https://www.amazon.co.uk/s?k=Weetabix+original+24+biscuits&tag=nosycupboard-21\n\nSources:\nNHS, fibre: https://www.nhs.uk/live-well/eat-well/digestive-health/how-to-get-more-fibre-into-your-diet/\nNHS, sugar: https://www.nhs.uk/live-well/eat-well/food-types/how-does-sugar-in-our-diet-affect-our-health/\n\n#cocopops #weetabix #breakfast #fibre",
+ "tags": [
+  "cocopops",
+  "weetabix",
+  "breakfast",
+  "fibre"
+ ],
+ "language": "en",
+ "category_id": "27",
+ "expect_channel_id": "UCS4_2ReKE2PbV2ZAFxjWdFg",
+ "synthetic": true
+}
