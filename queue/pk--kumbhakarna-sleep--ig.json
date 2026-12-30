@@ -8,12 +8,18 @@
   "pk--kumbhakarna-sleep--ig--2.mp4.enc",
   "pk--kumbhakarna-sleep--ig--3.mp4.enc"
  ],
- "status": "pending",
+ "status": "prepared",
  "created": "2026-12-29T20:25:53Z",
- "log": [],
+ "log": [
+  "2026-12-30T11:01:03Z Instagram couldn't process pk--kumbhakarna-sleep--ig--0.mp4.enc in time; trying the next size",
+  "2026-12-30T11:01:37Z Instagram couldn't process pk--kumbhakarna-sleep--ig--1.mp4.enc in time; trying the next size",
+  "2026-12-30T11:02:00Z uploaded pk--kumbhakarna-sleep--ig--2.mp4.enc"
+ ],
  "kind": "ig_reel",
  "publish_at": "2026-12-30T14:00:00Z",
  "caption": "कुंभकर्ण ने नींद नहीं माँगी थी। तो वह वरदान किसने माँगा? 🪔\nयह वरदान उनके मुँह से किसी और ने माँगा था।\nक्या उस भाई के लिए लड़ना सही था, जिसे वे ख़ुद ग़लत मानते थे?\nस्रोत: वाल्मीकि रामायण (उत्तर और युद्ध कांड)। निद्रासन वाली बात बाद की कथा से है।\n#रामायण #कुंभकर्ण #रावण #Ramayana #PauranikKyun",
  "cover_url": null,
- "first_comment": null
+ "first_comment": null,
+ "container": "17893192683564901",
+ "updated": "2026-12-30T11:02:00Z"
 }
