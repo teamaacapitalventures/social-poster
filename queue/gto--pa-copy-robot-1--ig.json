@@ -10,6 +10,11 @@
  "assets": [
   "gto--pa-copy-robot-1--ig--0.mp4.enc"
  ],
- "status": "pending",
- "created": "2026-12-27T22:49:10Z"
+ "status": "prepared",
+ "created": "2026-12-27T22:49:10Z",
+ "log": [
+  "2026-12-30T13:00:36Z uploaded gto--pa-copy-robot-1--ig--0.mp4.enc"
+ ],
+ "container": "18121719845614490",
+ "updated": "2026-12-30T13:00:36Z"
 }
