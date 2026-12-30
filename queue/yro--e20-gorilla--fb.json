@@ -10,6 +10,8 @@
  "assets": [
   "yro--e20-gorilla--fb--0.mp4.enc"
  ],
- "status": "pending",
- "created": "2026-12-28T19:31:36Z"
+ "status": "publishing",
+ "created": "2026-12-28T19:31:36Z",
+ "video_id": "1211639861289179",
+ "updated": "2026-12-30T11:58:52Z"
 }
