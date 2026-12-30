@@ -5,9 +5,11 @@
  "assets": [
   "nc--11-lip-balm-short-v4--yt--0.mp4.enc"
  ],
- "status": "publishing",
+ "status": "published",
  "created": "2026-12-30T19:52:01Z",
- "log": [],
+ "log": [
+  "2026-12-30T19:53:26Z uploaded https://youtube.com/shorts/IxPPOtXNjyE, goes public 2027-01-01T17:30:00Z UTC"
+ ],
  "kind": "yt_upload",
  "publish_at": "2026-12-30T19:52:01Z",
  "public_at": "2027-01-01T17:30:00Z",
@@ -23,5 +25,8 @@
  "category_id": "27",
  "expect_channel_id": "UCS4_2ReKE2PbV2ZAFxjWdFg",
  "synthetic": true,
- "updated": "2026-12-30T19:53:23Z"
+ "updated": "2026-12-30T19:53:26Z",
+ "video_id": "IxPPOtXNjyE",
+ "permalink": "https://youtube.com/shorts/IxPPOtXNjyE",
+ "published_at": "2026-12-30T19:53:26Z"
 }
