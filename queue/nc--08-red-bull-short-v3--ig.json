@@ -8,12 +8,18 @@
   "nc--08-red-bull-short-v3--ig--2.mp4.enc",
   "nc--08-red-bull-short-v3--ig--3.mp4.enc"
  ],
- "status": "pending",
+ "status": "prepared",
  "created": "2026-12-28T22:46:57Z",
- "log": [],
+ "log": [
+  "2026-12-31T14:30:53Z Instagram couldn't process nc--08-red-bull-short-v3--ig--0.mp4.enc in time; trying the next size",
+  "2026-12-31T14:31:27Z Instagram couldn't process nc--08-red-bull-short-v3--ig--1.mp4.enc in time; trying the next size",
+  "2026-12-31T14:31:54Z uploaded nc--08-red-bull-short-v3--ig--2.mp4.enc"
+ ],
  "kind": "ig_reel",
  "publish_at": "2026-12-31T17:30:00Z",
  "caption": "80 mg of caffeine in each can. 27 g of sugar in Red Bull, about 11 g in Tenzing. Not recommended for children, or in pregnancy or breastfeeding.\n\nLike and follow for the next one.\n\nBoth products are one tap away: the link in our profile.\n\nFind them:\nRed Bull: https://www.amazon.co.uk/dp/B094W6V9XB?tag=nosycupboard-21\nTenzing: https://www.amazon.co.uk/dp/B07BQ4J39G?tag=nosycupboard-21\n\nAffiliate links: we may earn a commission if you buy. As an Amazon Associate we earn from qualifying purchases. Neither brand has approved this film. Brand names and pictures belong to their owners. General information, not medical advice.\n\n#redbull #energydrink #sugar #caffeine #ad",
  "cover_url": null,
- "first_comment": null
+ "first_comment": null,
+ "container": "17969352771015011",
+ "updated": "2026-12-31T14:31:54Z"
 }
