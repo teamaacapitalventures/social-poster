@@ -5,9 +5,11 @@
  "assets": [
   "nc--13-salt-short-v4--yt--0.mp4.enc"
  ],
- "status": "publishing",
+ "status": "published",
  "created": "2026-12-31T11:45:50Z",
- "log": [],
+ "log": [
+  "2026-12-31T11:48:01Z uploaded https://youtube.com/shorts/HIx9nWl79lo, goes public 2027-01-02T12:30:00Z UTC"
+ ],
  "kind": "yt_upload",
  "publish_at": "2026-12-31T11:45:50Z",
  "public_at": "2027-01-02T12:30:00Z",
@@ -23,5 +25,8 @@
  "category_id": "27",
  "expect_channel_id": "UCS4_2ReKE2PbV2ZAFxjWdFg",
  "synthetic": true,
- "updated": "2026-12-31T11:47:59Z"
+ "updated": "2026-12-31T11:48:01Z",
+ "video_id": "HIx9nWl79lo",
+ "permalink": "https://youtube.com/shorts/HIx9nWl79lo",
+ "published_at": "2026-12-31T11:48:01Z"
 }
