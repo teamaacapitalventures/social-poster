@@ -8,7 +8,7 @@
   "nc--07-face-cream-short-v3--ig--2.mp4.enc",
   "nc--07-face-cream-short-v3--ig--3.mp4.enc"
  ],
- "status": "prepared",
+ "status": "publishing",
  "created": "2026-12-28T22:46:14Z",
  "log": [
   "2026-12-31T09:30:33Z uploaded nc--07-face-cream-short-v3--ig--0.mp4.enc"
@@ -19,5 +19,5 @@
  "cover_url": null,
  "first_comment": null,
  "container": "17969281902015011",
- "updated": "2026-12-31T09:30:33Z"
+ "updated": "2026-12-31T12:30:00Z"
 }
