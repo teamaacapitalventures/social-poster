@@ -8,7 +8,7 @@
   "nc--06-nutella-short-v3--ig--2.mp4.enc",
   "nc--06-nutella-short-v3--ig--3.mp4.enc"
  ],
- "status": "prepared",
+ "status": "publishing",
  "created": "2026-12-28T22:45:31Z",
  "log": [
   "2026-12-31T05:30:28Z uploaded nc--06-nutella-short-v3--ig--0.mp4.enc"
@@ -19,5 +19,5 @@
  "cover_url": null,
  "first_comment": null,
  "container": "17969240280015011",
- "updated": "2026-12-31T05:30:28Z"
+ "updated": "2026-12-31T08:30:00Z"
 }
