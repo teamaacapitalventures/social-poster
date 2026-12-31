@@ -1,0 +1,19 @@
+{
+ "id": "nc--q01-sugar-full--ig",
+ "channel": "nc",
+ "slug": "q01-sugar-full",
+ "assets": [
+  "nc--q01-sugar-full--ig--0.mp4.enc",
+  "nc--q01-sugar-full--ig--1.mp4.enc",
+  "nc--q01-sugar-full--ig--2.mp4.enc",
+  "nc--q01-sugar-full--ig--3.mp4.enc"
+ ],
+ "status": "pending",
+ "created": "2026-12-31T11:48:32Z",
+ "log": [],
+ "kind": "ig_reel",
+ "publish_at": "2027-01-03T12:30:00Z",
+ "caption": "Three rounds, pack labels only. How many did you get?\n\nLike and follow for the next one.\n\nNeither brand has approved this film. Brand names and pictures belong to their owners. General information, not medical advice.\n\n#sugar #quiz #foodlabels",
+ "cover_url": null,
+ "first_comment": null
+}
