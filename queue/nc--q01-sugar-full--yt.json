@@ -5,9 +5,11 @@
  "assets": [
   "nc--q01-sugar-full--yt--0.mp4.enc"
  ],
- "status": "publishing",
+ "status": "published",
  "created": "2026-12-31T11:48:06Z",
- "log": [],
+ "log": [
+  "2026-12-31T11:49:18Z uploaded https://youtube.com/shorts/--JVARrTQLA, goes public 2027-01-03T12:30:00Z UTC"
+ ],
  "kind": "yt_upload",
  "publish_at": "2026-12-31T11:48:06Z",
  "public_at": "2027-01-03T12:30:00Z",
@@ -22,5 +24,8 @@
  "category_id": "27",
  "expect_channel_id": "UCS4_2ReKE2PbV2ZAFxjWdFg",
  "synthetic": true,
- "updated": "2026-12-31T11:49:15Z"
+ "updated": "2026-12-31T11:49:18Z",
+ "video_id": "--JVARrTQLA",
+ "permalink": "https://youtube.com/shorts/--JVARrTQLA",
+ "published_at": "2026-12-31T11:49:18Z"
 }
