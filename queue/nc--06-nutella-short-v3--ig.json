@@ -8,12 +8,16 @@
   "nc--06-nutella-short-v3--ig--2.mp4.enc",
   "nc--06-nutella-short-v3--ig--3.mp4.enc"
  ],
- "status": "pending",
+ "status": "prepared",
  "created": "2026-12-28T22:45:31Z",
- "log": [],
+ "log": [
+  "2026-12-31T05:30:28Z uploaded nc--06-nutella-short-v3--ig--0.mp4.enc"
+ ],
  "kind": "ig_reel",
  "publish_at": "2026-12-31T08:30:00Z",
  "caption": "Per 100 g: about 56 g of sugar in Nutella and 6 g in Meridian, which has more calories and salt and no chocolate. Which suits you depends on how often you have it.\n\nLike and follow for the next one.\n\nBoth products are one tap away: the link in our profile.\n\nFind them:\nNutella: https://www.amazon.co.uk/s?k=Nutella+hazelnut+spread+750g&tag=nosycupboard-21\nMeridian peanut butter: https://www.amazon.co.uk/s?k=Meridian+organic+smooth+peanut+butter+with+salt+280g&tag=nosycupboard-21\n\nAffiliate links: we may earn a commission if you buy. As an Amazon Associate we earn from qualifying purchases. Neither brand has approved this film. Brand names and pictures belong to their owners. General information, not medical advice.\n\n#nutella #sugar #peanutbutter #consumeradvice #ad",
  "cover_url": null,
- "first_comment": null
+ "first_comment": null,
+ "container": "17969240280015011",
+ "updated": "2026-12-31T05:30:28Z"
 }
