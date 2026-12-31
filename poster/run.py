@@ -35,8 +35,8 @@ except ImportError:   # the --check step runs before packages are installed
 
 FMT = "%Y-%m-%dT%H:%M:%SZ"
 VERSION = "v27.0"
-# Channel hold: leave the other channels enabled.
-PAUSED_CHANNELS = {"sltu"}
+# Channel hold: jobs of a channel code listed here are skipped, e.g. {"sltu"}. (Someone Look This Up was held 9-31 Dec 2026.)
+PAUSED_CHANNELS = set()
 WINDOW = 3 * 3600          # a run handles every job due within this window, waiting in between (GitHub's timer is unreliable)
 RUN_LIMIT = 5.3 * 3600     # stop starting new waits after this long (the job's timeout is 345 minutes)
 COMMENT_DELAY = 45         # seconds after a Short goes public before its comment is posted
