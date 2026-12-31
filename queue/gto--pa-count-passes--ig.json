@@ -13,5 +13,14 @@
   "gto--pa-count-passes--ig--2.mp4.enc"
  ],
  "status": "pending",
- "created": "2026-12-24T20:24:19Z"
+ "created": "2026-12-24T20:24:19Z",
+ "log": [
+  "2026-12-31T16:00:35Z Instagram couldn't process gto--pa-count-passes--ig--0.mp4.enc in time; trying the next size",
+  "2026-12-31T16:01:09Z Instagram couldn't process gto--pa-count-passes--ig--1.mp4.enc in time; trying the next size",
+  "2026-12-31T16:01:43Z Instagram couldn't process gto--pa-count-passes--ig--2.mp4.enc in time; trying the next size",
+  "2026-12-31T16:01:43Z try 1 failed: Instagram refused every size of this video"
+ ],
+ "tries": 1,
+ "retry_after": "2026-12-31T16:06:43Z",
+ "updated": "2026-12-31T16:01:43Z"
 }
