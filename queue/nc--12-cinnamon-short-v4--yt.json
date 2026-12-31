@@ -5,9 +5,11 @@
  "assets": [
   "nc--12-cinnamon-short-v4--yt--0.mp4.enc"
  ],
- "status": "publishing",
+ "status": "published",
  "created": "2026-12-31T11:45:18Z",
- "log": [],
+ "log": [
+  "2026-12-31T11:47:53Z uploaded https://youtube.com/shorts/Khtcd3KP1VQ, goes public 2027-01-02T08:30:00Z UTC"
+ ],
  "kind": "yt_upload",
  "publish_at": "2026-12-31T11:45:18Z",
  "public_at": "2027-01-02T08:30:00Z",
@@ -23,5 +25,8 @@
  "category_id": "27",
  "expect_channel_id": "UCS4_2ReKE2PbV2ZAFxjWdFg",
  "synthetic": true,
- "updated": "2026-12-31T11:47:51Z"
+ "updated": "2026-12-31T11:47:53Z",
+ "video_id": "Khtcd3KP1VQ",
+ "permalink": "https://youtube.com/shorts/Khtcd3KP1VQ",
+ "published_at": "2026-12-31T11:47:53Z"
 }
