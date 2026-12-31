@@ -8,12 +8,13 @@
   "nc--08-red-bull-short-v3--ig--2.mp4.enc",
   "nc--08-red-bull-short-v3--ig--3.mp4.enc"
  ],
- "status": "publishing",
+ "status": "published",
  "created": "2026-12-28T22:46:57Z",
  "log": [
   "2026-12-31T14:30:53Z Instagram couldn't process nc--08-red-bull-short-v3--ig--0.mp4.enc in time; trying the next size",
   "2026-12-31T14:31:27Z Instagram couldn't process nc--08-red-bull-short-v3--ig--1.mp4.enc in time; trying the next size",
-  "2026-12-31T14:31:54Z uploaded nc--08-red-bull-short-v3--ig--2.mp4.enc"
+  "2026-12-31T14:31:54Z uploaded nc--08-red-bull-short-v3--ig--2.mp4.enc",
+  "2026-12-31T17:30:13Z published https://www.instagram.com/reel/DhncqTsI1Mb/"
  ],
  "kind": "ig_reel",
  "publish_at": "2026-12-31T17:30:00Z",
@@ -21,5 +22,8 @@
  "cover_url": null,
  "first_comment": null,
  "container": "17969352771015011",
- "updated": "2026-12-31T17:30:04Z"
+ "updated": "2026-12-31T17:30:13Z",
+ "media_id": "17886135384543562",
+ "permalink": "https://www.instagram.com/reel/DhncqTsI1Mb/",
+ "published_at": "2026-12-31T17:30:13Z"
 }
