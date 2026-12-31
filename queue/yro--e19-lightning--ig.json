@@ -12,6 +12,13 @@
   "yro--e19-lightning--ig--1.mp4.enc",
   "yro--e19-lightning--ig--2.mp4.enc"
  ],
- "status": "pending",
- "created": "2026-12-28T09:29:13Z"
+ "status": "prepared",
+ "created": "2026-12-28T09:29:13Z",
+ "log": [
+  "2026-12-31T14:00:54Z Instagram couldn't process yro--e19-lightning--ig--0.mp4.enc in time; trying the next size",
+  "2026-12-31T14:01:30Z Instagram couldn't process yro--e19-lightning--ig--1.mp4.enc in time; trying the next size",
+  "2026-12-31T14:01:59Z uploaded yro--e19-lightning--ig--2.mp4.enc"
+ ],
+ "container": "17918502516378916",
+ "updated": "2026-12-31T14:01:59Z"
 }
