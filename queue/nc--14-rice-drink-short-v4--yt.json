@@ -5,9 +5,11 @@
  "assets": [
   "nc--14-rice-drink-short-v4--yt--0.mp4.enc"
  ],
- "status": "publishing",
+ "status": "published",
  "created": "2026-12-31T11:46:17Z",
- "log": [],
+ "log": [
+  "2026-12-31T11:48:09Z uploaded https://youtube.com/shorts/h1v87SRXJRM, goes public 2027-01-02T17:30:00Z UTC"
+ ],
  "kind": "yt_upload",
  "publish_at": "2026-12-31T11:46:17Z",
  "public_at": "2027-01-02T17:30:00Z",
@@ -23,5 +25,8 @@
  "category_id": "27",
  "expect_channel_id": "UCS4_2ReKE2PbV2ZAFxjWdFg",
  "synthetic": true,
- "updated": "2026-12-31T11:48:07Z"
+ "updated": "2026-12-31T11:48:09Z",
+ "video_id": "h1v87SRXJRM",
+ "permalink": "https://youtube.com/shorts/h1v87SRXJRM",
+ "published_at": "2026-12-31T11:48:09Z"
 }
