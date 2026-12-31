@@ -1,0 +1,26 @@
+{
+ "id": "nc--13-salt-short-v4--yt",
+ "channel": "nc",
+ "slug": "13-salt-short-v4",
+ "assets": [
+  "nc--13-salt-short-v4--yt--0.mp4.enc"
+ ],
+ "status": "pending",
+ "created": "2026-12-31T11:45:50Z",
+ "log": [],
+ "kind": "yt_upload",
+ "publish_at": "2026-12-31T11:45:50Z",
+ "public_at": "2027-01-02T12:30:00Z",
+ "title": "Saxa or So-Low? The salt swap with a warning",
+ "description": "Saxa So-Low has half the sodium of standard salt. About half of it is potassium chloride, and there’s a warning on the pack: people with heart or kidney problems should ask a doctor first.\n\nLike and subscribe for the next one.\n\nAffiliate links: we may earn a commission if you buy. As an Amazon Associate we earn from qualifying purchases. Saxa has not approved this film. Brand names and pictures belong to their owners. General information, not medical advice.\n\nBoth products are one tap away: the link in our profile.\n\nFind them:\nSaxa Fine salt: https://www.amazon.co.uk/dp/B017A0JLQQ?tag=nosycupboard-21\nSaxa So-Low: https://www.amazon.co.uk/dp/B00MWTSI4C?tag=nosycupboard-21\n\nSources:\nWHO, sodium reduction: https://www.who.int/news-room/fact-sheets/detail/sodium-reduction\nNHS, salt in your diet: https://www.nhs.uk/live-well/eat-well/food-types/salt-in-your-diet/\n\n#salt #lowsodium #saxa #consumeradvice",
+ "tags": [
+  "salt",
+  "lowsodium",
+  "saxa",
+  "consumeradvice"
+ ],
+ "language": "en",
+ "category_id": "27",
+ "expect_channel_id": "UCS4_2ReKE2PbV2ZAFxjWdFg",
+ "synthetic": true
+}
