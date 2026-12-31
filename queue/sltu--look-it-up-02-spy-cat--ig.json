@@ -12,6 +12,13 @@
   "sltu--look-it-up-02-spy-cat--ig--1.mp4.enc",
   "sltu--look-it-up-02-spy-cat--ig--2.mp4.enc"
  ],
- "status": "pending",
- "created": "2026-12-29T08:30:53Z"
+ "status": "prepared",
+ "created": "2026-12-29T08:30:53Z",
+ "log": [
+  "2026-12-31T16:02:20Z Instagram couldn't process sltu--look-it-up-02-spy-cat--ig--0.mp4.enc in time; trying the next size",
+  "2026-12-31T16:02:55Z Instagram couldn't process sltu--look-it-up-02-spy-cat--ig--1.mp4.enc in time; trying the next size",
+  "2026-12-31T16:03:19Z uploaded sltu--look-it-up-02-spy-cat--ig--2.mp4.enc"
+ ],
+ "container": "17928435090268724",
+ "updated": "2026-12-31T16:03:19Z"
 }
