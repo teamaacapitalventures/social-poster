@@ -12,11 +12,15 @@
   "yro--e37-blackhole--ig--1.mp4.enc",
   "yro--e37-blackhole--ig--2.mp4.enc"
  ],
- "status": "publishing",
+ "status": "published",
  "created": "2026-12-28T17:41:04Z",
  "log": [
-  "2027-01-01T17:00:26Z uploaded yro--e37-blackhole--ig--0.mp4.enc"
+  "2027-01-01T17:00:26Z uploaded yro--e37-blackhole--ig--0.mp4.enc",
+  "2027-01-01T20:00:11Z published https://www.instagram.com/reel/DhqSdTox8Nb/"
  ],
  "container": "17918838039378916",
- "updated": "2027-01-01T20:00:00Z"
+ "updated": "2027-01-01T20:00:11Z",
+ "media_id": "17974812533965961",
+ "permalink": "https://www.instagram.com/reel/DhqSdTox8Nb/",
+ "published_at": "2027-01-01T20:00:11Z"
 }
