@@ -6,6 +6,12 @@
  "video_id": "oPk_zd_ZGEA",
  "publish_at": "2027-01-01T12:00:00Z",
  "text": "Be honest, could you land it? The 10-15% is one pilot's estimate, bestie.",
- "status": "pending",
- "created": "2026-12-28T09:29:37Z"
+ "status": "published",
+ "created": "2026-12-28T09:29:37Z",
+ "comment_id": "UgwIvhPivoDM5b93zSV4AaABAg",
+ "published_at": "2027-01-01T12:00:46Z",
+ "log": [
+  "2027-01-01T12:00:46Z comment posted (UgwIvhPivoDM5b93zSV4AaABAg); pin it by hand"
+ ],
+ "updated": "2027-01-01T12:00:46Z"
 }
