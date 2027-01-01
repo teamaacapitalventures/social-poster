@@ -10,8 +10,13 @@
  "assets": [
   "yro--e32-hippo--fb--0.mp4.enc"
  ],
- "status": "publishing",
+ "status": "published",
  "created": "2026-12-28T17:23:50Z",
  "video_id": "2344023273106241",
- "updated": "2027-01-01T16:58:50Z"
+ "updated": "2027-01-01T16:59:02Z",
+ "permalink": "https://www.facebook.com/reel/2344023273106241",
+ "published_at": "2027-01-01T16:59:02Z",
+ "log": [
+  "2027-01-01T16:59:02Z published https://www.facebook.com/reel/2344023273106241"
+ ]
 }
