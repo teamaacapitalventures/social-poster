@@ -8,10 +8,11 @@
   "nc--09-bacon-short-v4--ig--2.mp4.enc",
   "nc--09-bacon-short-v4--ig--3.mp4.enc"
  ],
- "status": "publishing",
+ "status": "published",
  "created": "2026-12-29T23:14:13Z",
  "log": [
-  "2027-01-01T05:30:34Z uploaded nc--09-bacon-short-v4--ig--0.mp4.enc"
+  "2027-01-01T05:30:34Z uploaded nc--09-bacon-short-v4--ig--0.mp4.enc",
+  "2027-01-01T08:30:13Z published https://www.instagram.com/reel/DhpDgVkop04/"
  ],
  "kind": "ig_reel",
  "publish_at": "2027-01-01T08:30:00Z",
@@ -19,5 +20,8 @@
  "cover_url": null,
  "first_comment": null,
  "container": "17969569839015011",
- "updated": "2027-01-01T08:30:01Z"
+ "updated": "2027-01-01T08:30:13Z",
+ "media_id": "18241518961325333",
+ "permalink": "https://www.instagram.com/reel/DhpDgVkop04/",
+ "published_at": "2027-01-01T08:30:13Z"
 }
