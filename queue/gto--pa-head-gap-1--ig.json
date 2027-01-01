@@ -11,11 +11,11 @@
   "gto--pa-head-gap-1--ig--0.mp4.enc",
   "gto--pa-head-gap-1--ig--1.mp4.enc"
  ],
- "status": "prepared",
+ "status": "publishing",
  "created": "2026-12-27T22:49:53Z",
  "log": [
   "2027-01-01T13:00:51Z uploaded gto--pa-head-gap-1--ig--0.mp4.enc"
  ],
  "container": "18122072624614490",
- "updated": "2027-01-01T13:00:51Z"
+ "updated": "2027-01-01T16:01:29Z"
 }
