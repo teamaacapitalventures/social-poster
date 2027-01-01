@@ -8,7 +8,7 @@
   "nc--09-bacon-short-v4--ig--2.mp4.enc",
   "nc--09-bacon-short-v4--ig--3.mp4.enc"
  ],
- "status": "prepared",
+ "status": "publishing",
  "created": "2026-12-29T23:14:13Z",
  "log": [
   "2027-01-01T05:30:34Z uploaded nc--09-bacon-short-v4--ig--0.mp4.enc"
@@ -19,5 +19,5 @@
  "cover_url": null,
  "first_comment": null,
  "container": "17969569839015011",
- "updated": "2027-01-01T05:30:34Z"
+ "updated": "2027-01-01T08:30:01Z"
 }
