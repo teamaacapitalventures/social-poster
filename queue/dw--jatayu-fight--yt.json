@@ -5,9 +5,11 @@
  "assets": [
   "dw--jatayu-fight--yt--0.mp4.enc"
  ],
- "status": "publishing",
+ "status": "published",
  "created": "2027-01-01T15:37:05Z",
- "log": [],
+ "log": [
+  "2027-01-01T15:38:35Z uploaded https://youtube.com/shorts/-QlLnotLbIo, goes public 2027-01-02T19:00:00Z UTC"
+ ],
  "kind": "yt_upload",
  "publish_at": "2027-01-01T15:37:05Z",
  "public_at": "2027-01-02T19:00:00Z",
@@ -28,5 +30,8 @@
  "category_id": "27",
  "expect_channel_id": "UCY1Hk1NFQigdVKB0WYss0GQ",
  "synthetic": false,
- "updated": "2027-01-01T15:38:32Z"
+ "updated": "2027-01-01T15:38:35Z",
+ "video_id": "-QlLnotLbIo",
+ "permalink": "https://youtube.com/shorts/-QlLnotLbIo",
+ "published_at": "2027-01-01T15:38:35Z"
 }
