@@ -10,8 +10,13 @@
  "assets": [
   "sltu--look-it-up-03-emu-war--fb--0.mp4.enc"
  ],
- "status": "publishing",
+ "status": "published",
  "created": "2026-12-29T08:33:36Z",
  "video_id": "1196144862876288",
- "updated": "2027-01-01T18:58:50Z"
+ "updated": "2027-01-01T18:59:09Z",
+ "permalink": "https://www.facebook.com/reel/1196144862876288",
+ "published_at": "2027-01-01T18:59:09Z",
+ "log": [
+  "2027-01-01T18:59:09Z published https://www.facebook.com/reel/1196144862876288"
+ ]
 }
