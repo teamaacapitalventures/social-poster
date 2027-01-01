@@ -10,6 +10,8 @@
  "assets": [
   "yro--e32-hippo--fb--0.mp4.enc"
  ],
- "status": "pending",
- "created": "2026-12-28T17:23:50Z"
+ "status": "publishing",
+ "created": "2026-12-28T17:23:50Z",
+ "video_id": "2344023273106241",
+ "updated": "2027-01-01T16:58:50Z"
 }
