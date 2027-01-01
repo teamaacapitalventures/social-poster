@@ -8,7 +8,7 @@
   "nc--10-coco-pops-short-v4--ig--2.mp4.enc",
   "nc--10-coco-pops-short-v4--ig--3.mp4.enc"
  ],
- "status": "prepared",
+ "status": "publishing",
  "created": "2026-12-29T23:14:46Z",
  "log": [
   "2027-01-01T09:31:11Z Instagram couldn't process nc--10-coco-pops-short-v4--ig--0.mp4.enc in time; trying the next size",
@@ -20,5 +20,5 @@
  "cover_url": null,
  "first_comment": null,
  "container": "17969621343015011",
- "updated": "2027-01-01T09:31:40Z"
+ "updated": "2027-01-01T12:30:00Z"
 }
