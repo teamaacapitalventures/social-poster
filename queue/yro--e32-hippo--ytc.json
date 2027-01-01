@@ -6,6 +6,12 @@
  "video_id": "608nzVhJBMs",
  "publish_at": "2027-01-01T17:00:00Z",
  "text": "Still taking that selfie? Be honest. Then like and follow.",
- "status": "pending",
- "created": "2026-12-28T17:22:17Z"
+ "status": "published",
+ "created": "2026-12-28T17:22:17Z",
+ "comment_id": "Ugy-_DmGW7zj9kaNWaB4AaABAg",
+ "published_at": "2027-01-01T17:00:51Z",
+ "log": [
+  "2027-01-01T17:00:51Z comment posted (Ugy-_DmGW7zj9kaNWaB4AaABAg); pin it by hand"
+ ],
+ "updated": "2027-01-01T17:00:51Z"
 }
