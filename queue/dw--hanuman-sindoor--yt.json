@@ -5,9 +5,11 @@
  "assets": [
   "dw--hanuman-sindoor--yt--0.mp4.enc"
  ],
- "status": "publishing",
+ "status": "published",
  "created": "2027-01-01T15:35:42Z",
- "log": [],
+ "log": [
+  "2027-01-01T15:36:14Z uploaded https://youtube.com/shorts/HE7QcJxm4JQ, goes public 2027-01-03T19:00:00Z UTC"
+ ],
  "kind": "yt_upload",
  "publish_at": "2027-01-01T15:35:42Z",
  "public_at": "2027-01-03T19:00:00Z",
@@ -28,5 +30,8 @@
  "category_id": "27",
  "expect_channel_id": "UCY1Hk1NFQigdVKB0WYss0GQ",
  "synthetic": false,
- "updated": "2027-01-01T15:36:11Z"
+ "updated": "2027-01-01T15:36:14Z",
+ "video_id": "HE7QcJxm4JQ",
+ "permalink": "https://youtube.com/shorts/HE7QcJxm4JQ",
+ "published_at": "2027-01-01T15:36:14Z"
 }
