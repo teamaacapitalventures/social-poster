@@ -10,6 +10,8 @@
  "assets": [
   "yro--e37-blackhole--fb--0.mp4.enc"
  ],
- "status": "pending",
- "created": "2026-12-28T17:41:13Z"
+ "status": "publishing",
+ "created": "2026-12-28T17:41:13Z",
+ "video_id": "1879353386518112",
+ "updated": "2027-01-01T19:58:50Z"
 }
