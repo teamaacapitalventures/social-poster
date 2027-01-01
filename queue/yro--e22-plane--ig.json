@@ -12,11 +12,15 @@
   "yro--e22-plane--ig--1.mp4.enc",
   "yro--e22-plane--ig--2.mp4.enc"
  ],
- "status": "publishing",
+ "status": "published",
  "created": "2026-12-28T09:31:03Z",
  "log": [
-  "2027-01-01T09:02:53Z uploaded yro--e22-plane--ig--0.mp4.enc"
+  "2027-01-01T09:02:53Z uploaded yro--e22-plane--ig--0.mp4.enc",
+  "2027-01-01T12:00:30Z published https://www.instagram.com/reel/DhpbzNDCyK7/"
  ],
  "container": "17918747766378916",
- "updated": "2027-01-01T12:00:18Z"
+ "updated": "2027-01-01T12:00:30Z",
+ "media_id": "18125625277964527",
+ "permalink": "https://www.instagram.com/reel/DhpbzNDCyK7/",
+ "published_at": "2027-01-01T12:00:30Z"
 }
