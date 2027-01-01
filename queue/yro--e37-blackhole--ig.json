@@ -12,11 +12,11 @@
   "yro--e37-blackhole--ig--1.mp4.enc",
   "yro--e37-blackhole--ig--2.mp4.enc"
  ],
- "status": "prepared",
+ "status": "publishing",
  "created": "2026-12-28T17:41:04Z",
  "log": [
   "2027-01-01T17:00:26Z uploaded yro--e37-blackhole--ig--0.mp4.enc"
  ],
  "container": "17918838039378916",
- "updated": "2027-01-01T17:00:26Z"
+ "updated": "2027-01-01T20:00:00Z"
 }
