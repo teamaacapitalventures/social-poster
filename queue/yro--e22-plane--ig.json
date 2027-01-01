@@ -12,6 +12,11 @@
   "yro--e22-plane--ig--1.mp4.enc",
   "yro--e22-plane--ig--2.mp4.enc"
  ],
- "status": "pending",
- "created": "2026-12-28T09:31:03Z"
+ "status": "prepared",
+ "created": "2026-12-28T09:31:03Z",
+ "log": [
+  "2027-01-01T09:02:53Z uploaded yro--e22-plane--ig--0.mp4.enc"
+ ],
+ "container": "17918747766378916",
+ "updated": "2027-01-01T09:02:53Z"
 }
