@@ -1,0 +1,31 @@
+{
+ "id": "nc--q01-sugar-full--yt",
+ "channel": "nc",
+ "slug": "q01-sugar-full",
+ "assets": [
+  "nc--q01-sugar-full--yt--0.mp4.enc"
+ ],
+ "status": "published",
+ "created": "2026-12-31T11:48:06Z",
+ "log": [
+  "2026-12-31T11:49:18Z uploaded https://youtube.com/shorts/--JVARrTQLA, goes public 2027-01-03T12:30:00Z UTC"
+ ],
+ "kind": "yt_upload",
+ "publish_at": "2026-12-31T11:48:06Z",
+ "public_at": "2027-01-03T12:30:00Z",
+ "title": "Which has more sugar? 3 rounds",
+ "description": "Three rounds, pack labels only. How many did you get?\n\nLike and subscribe for the next one.\n\nNeither brand has approved this film. Brand names and pictures belong to their owners. General information, not medical advice.\n\nSources:\nCoco Pops label, Open Food Facts: https://world.openfoodfacts.org/product/5059319028958\nWeetabix label, Open Food Facts: https://world.openfoodfacts.org/product/5010029000856\nNutella label, Open Food Facts: https://world.openfoodfacts.org/product/3017620429484\nTenzing label, Open Food Facts: https://world.openfoodfacts.org/product/5060444850116\nRed Bull label, Open Food Facts: https://world.openfoodfacts.org/product/90162602\n\n#sugar #quiz #foodlabels",
+ "tags": [
+  "sugar",
+  "quiz",
+  "foodlabels"
+ ],
+ "language": "en",
+ "category_id": "27",
+ "expect_channel_id": "UCS4_2ReKE2PbV2ZAFxjWdFg",
+ "synthetic": true,
+ "updated": "2026-12-31T11:49:18Z",
+ "video_id": "--JVARrTQLA",
+ "permalink": "https://youtube.com/shorts/--JVARrTQLA",
+ "published_at": "2026-12-31T11:49:18Z"
+}

@@ -6,6 +6,12 @@
  "video_id": "66TFUKQJXgo",
  "publish_at": "2026-12-31T12:00:00Z",
  "text": "Easy or lunch, and what shoes are you in? The 50% is our own estimate, bestie.",
- "status": "pending",
- "created": "2026-12-28T14:53:12Z"
+ "status": "published",
+ "created": "2026-12-28T14:53:12Z",
+ "comment_id": "Ugx_6WQh6l--TGL2WcV4AaABAg",
+ "published_at": "2026-12-31T12:00:46Z",
+ "log": [
+  "2026-12-31T12:00:46Z comment posted (Ugx_6WQh6l--TGL2WcV4AaABAg); pin it by hand"
+ ],
+ "updated": "2026-12-31T12:00:46Z"
 }

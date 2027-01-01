@@ -12,6 +12,22 @@
   "gto--pa-count-passes--ig--1.mp4.enc",
   "gto--pa-count-passes--ig--2.mp4.enc"
  ],
- "status": "pending",
- "created": "2026-12-24T20:24:19Z"
+ "status": "published",
+ "created": "2026-12-24T20:24:19Z",
+ "log": [
+  "2026-12-31T16:00:35Z Instagram couldn't process gto--pa-count-passes--ig--0.mp4.enc in time; trying the next size",
+  "2026-12-31T16:01:09Z Instagram couldn't process gto--pa-count-passes--ig--1.mp4.enc in time; trying the next size",
+  "2026-12-31T16:01:43Z Instagram couldn't process gto--pa-count-passes--ig--2.mp4.enc in time; trying the next size",
+  "2026-12-31T16:01:43Z try 1 failed: Instagram refused every size of this video",
+  "2026-12-31T16:08:11Z Instagram couldn't process gto--pa-count-passes--ig--0.mp4.enc in time; trying the next size",
+  "2026-12-31T16:08:44Z uploaded gto--pa-count-passes--ig--1.mp4.enc",
+  "2026-12-31T19:00:12Z published https://www.instagram.com/reel/Dhnnus9yS4C/"
+ ],
+ "tries": 1,
+ "retry_after": "2026-12-31T16:06:43Z",
+ "updated": "2026-12-31T19:00:12Z",
+ "container": "18121894349614490",
+ "media_id": "18134621221881306",
+ "permalink": "https://www.instagram.com/reel/Dhnnus9yS4C/",
+ "published_at": "2026-12-31T19:00:12Z"
 }

@@ -12,6 +12,16 @@
   "sltu--look-it-up-01-dead-pope--ig--1.mp4.enc",
   "sltu--look-it-up-01-dead-pope--ig--2.mp4.enc"
  ],
- "status": "pending",
- "created": "2026-12-29T08:28:35Z"
+ "status": "published",
+ "created": "2026-12-29T08:28:35Z",
+ "log": [
+  "2026-12-31T15:10:08Z Instagram couldn't process sltu--look-it-up-01-dead-pope--ig--0.mp4.enc in time; trying the next size",
+  "2026-12-31T15:10:38Z uploaded sltu--look-it-up-01-dead-pope--ig--1.mp4.enc",
+  "2026-12-31T15:11:11Z published https://www.instagram.com/reel/DhnhFlUSQNA/ (1211 min late)"
+ ],
+ "container": "17928415689268724",
+ "updated": "2026-12-31T15:11:11Z",
+ "media_id": "18243931225319075",
+ "permalink": "https://www.instagram.com/reel/DhnhFlUSQNA/",
+ "published_at": "2026-12-31T15:11:11Z"
 }

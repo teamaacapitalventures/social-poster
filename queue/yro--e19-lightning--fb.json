@@ -10,6 +10,13 @@
  "assets": [
   "yro--e19-lightning--fb--0.mp4.enc"
  ],
- "status": "pending",
- "created": "2026-12-28T09:29:21Z"
+ "status": "published",
+ "created": "2026-12-28T09:29:21Z",
+ "video_id": "1518522720460592",
+ "updated": "2026-12-31T16:59:02Z",
+ "permalink": "https://www.facebook.com/reel/1518522720460592",
+ "published_at": "2026-12-31T16:59:02Z",
+ "log": [
+  "2026-12-31T16:59:02Z published https://www.facebook.com/reel/1518522720460592"
+ ]
 }

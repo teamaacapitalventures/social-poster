@@ -10,6 +10,19 @@
  "assets": [
   "gto--pa-see-2027-1--ig--0.mp4.enc"
  ],
- "status": "pending",
- "created": "2026-12-27T22:49:22Z"
+ "status": "published",
+ "created": "2026-12-27T22:49:22Z",
+ "log": [
+  "2026-12-31T13:00:50Z Instagram couldn't process gto--pa-see-2027-1--ig--0.mp4.enc in time; trying the next size",
+  "2026-12-31T13:00:50Z try 1 failed: Instagram refused every size of this video",
+  "2026-12-31T13:06:17Z uploaded gto--pa-see-2027-1--ig--0.mp4.enc",
+  "2026-12-31T16:03:34Z published https://www.instagram.com/reel/DhnS3sYo4yR/ (4 min late)"
+ ],
+ "tries": 1,
+ "retry_after": "2026-12-31T13:05:50Z",
+ "updated": "2026-12-31T16:03:34Z",
+ "container": "18121862258614490",
+ "media_id": "17948169093096646",
+ "permalink": "https://www.instagram.com/reel/DhnS3sYo4yR/",
+ "published_at": "2026-12-31T16:03:34Z"
 }

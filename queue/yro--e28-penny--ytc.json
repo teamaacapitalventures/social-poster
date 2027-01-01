@@ -6,6 +6,12 @@
  "video_id": "CRBfgXtVxEg",
  "publish_at": "2026-12-30T20:00:00Z",
  "text": "Dodging it, or taking the flick and keeping the coin? Don't throw anything off a building.",
- "status": "pending",
- "created": "2026-12-28T14:51:54Z"
+ "status": "published",
+ "created": "2026-12-28T14:51:54Z",
+ "comment_id": "UgzKuExZyhFi_0bed0Z4AaABAg",
+ "published_at": "2026-12-30T20:00:46Z",
+ "log": [
+  "2026-12-30T20:00:46Z comment posted (UgzKuExZyhFi_0bed0Z4AaABAg); pin it by hand"
+ ],
+ "updated": "2026-12-30T20:00:46Z"
 }

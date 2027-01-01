@@ -10,6 +10,13 @@
  "assets": [
   "yro--e27-lift--fb--0.mp4.enc"
  ],
- "status": "pending",
- "created": "2026-12-28T17:52:15Z"
+ "status": "published",
+ "created": "2026-12-28T17:52:15Z",
+ "video_id": "1919407462550123",
+ "updated": "2026-12-30T16:59:00Z",
+ "permalink": "https://www.facebook.com/reel/1919407462550123",
+ "published_at": "2026-12-30T16:59:00Z",
+ "log": [
+  "2026-12-30T16:59:00Z published https://www.facebook.com/reel/1919407462550123"
+ ]
 }

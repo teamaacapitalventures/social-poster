@@ -12,6 +12,13 @@
   "yro--e32-hippo--ig--1.mp4.enc",
   "yro--e32-hippo--ig--2.mp4.enc"
  ],
- "status": "pending",
- "created": "2026-12-28T17:23:24Z"
+ "status": "prepared",
+ "created": "2026-12-28T17:23:24Z",
+ "log": [
+  "2027-01-01T14:00:49Z Instagram couldn't process yro--e32-hippo--ig--0.mp4.enc in time; trying the next size",
+  "2027-01-01T14:01:24Z Instagram couldn't process yro--e32-hippo--ig--1.mp4.enc in time; trying the next size",
+  "2027-01-01T14:01:49Z uploaded yro--e32-hippo--ig--2.mp4.enc"
+ ],
+ "container": "17918797032378916",
+ "updated": "2027-01-01T14:01:49Z"
 }

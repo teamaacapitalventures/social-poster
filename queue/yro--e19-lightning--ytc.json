@@ -6,6 +6,12 @@
  "video_id": "aUJZf5mhWIg",
  "publish_at": "2026-12-31T17:00:00Z",
  "text": "What did you guess before the number appeared? The 9 in 10 is a long-used estimate, and it says nothing about what survivors live with afterwards.",
- "status": "pending",
- "created": "2026-12-28T09:28:05Z"
+ "status": "published",
+ "created": "2026-12-28T09:28:05Z",
+ "comment_id": "Ugxj5t6oO1hH0lyPVIx4AaABAg",
+ "published_at": "2026-12-31T17:01:50Z",
+ "log": [
+  "2026-12-31T17:01:50Z comment posted (Ugxj5t6oO1hH0lyPVIx4AaABAg); pin it by hand"
+ ],
+ "updated": "2026-12-31T17:01:50Z"
 }

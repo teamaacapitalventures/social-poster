@@ -12,12 +12,16 @@
   "yro--e27-lift--ig--1.mp4.enc",
   "yro--e27-lift--ig--2.mp4.enc"
  ],
- "status": "prepared",
+ "status": "published",
  "created": "2026-12-28T17:52:04Z",
  "log": [
   "2026-12-30T14:00:35Z Instagram couldn't process yro--e27-lift--ig--0.mp4.enc in time; trying the next size",
-  "2026-12-30T14:00:59Z uploaded yro--e27-lift--ig--1.mp4.enc"
+  "2026-12-30T14:00:59Z uploaded yro--e27-lift--ig--1.mp4.enc",
+  "2026-12-30T17:00:40Z published https://www.instagram.com/reel/Dhk0VTevme5/"
  ],
  "container": "17918278623378916",
- "updated": "2026-12-30T14:00:59Z"
+ "updated": "2026-12-30T17:00:40Z",
+ "media_id": "18121807364130256",
+ "permalink": "https://www.instagram.com/reel/Dhk0VTevme5/",
+ "published_at": "2026-12-30T17:00:40Z"
 }

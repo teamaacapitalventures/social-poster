@@ -10,6 +10,13 @@
  "assets": [
   "sltu--look-it-up-01-dead-pope--fb--0.mp4.enc"
  ],
- "status": "pending",
- "created": "2026-12-29T08:28:46Z"
+ "status": "published",
+ "created": "2026-12-29T08:28:46Z",
+ "video_id": "1832517618473776",
+ "updated": "2026-12-31T15:10:57Z",
+ "permalink": "https://www.facebook.com/reel/1832517618473776",
+ "published_at": "2026-12-31T15:10:57Z",
+ "log": [
+  "2026-12-31T15:10:57Z published https://www.facebook.com/reel/1832517618473776 (1211 min late)"
+ ]
 }

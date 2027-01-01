@@ -6,6 +6,12 @@
  "video_id": "rpWfTHAcqwg",
  "publish_at": "2026-12-30T17:00:00Z",
  "text": "Are you still jumping, just for the vibes? Then like + follow 🛗",
- "status": "pending",
- "created": "2026-12-28T17:51:06Z"
+ "status": "published",
+ "created": "2026-12-28T17:51:06Z",
+ "comment_id": "UgyNe1QXiAuAByV8NVN4AaABAg",
+ "published_at": "2026-12-30T17:00:51Z",
+ "log": [
+  "2026-12-30T17:00:51Z comment posted (UgyNe1QXiAuAByV8NVN4AaABAg); pin it by hand"
+ ],
+ "updated": "2026-12-30T17:00:51Z"
 }

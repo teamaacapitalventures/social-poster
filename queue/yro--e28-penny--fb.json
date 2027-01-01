@@ -10,6 +10,13 @@
  "assets": [
   "yro--e28-penny--fb--0.mp4.enc"
  ],
- "status": "pending",
- "created": "2026-12-28T14:53:00Z"
+ "status": "published",
+ "created": "2026-12-28T14:53:00Z",
+ "video_id": "1715997600035590",
+ "updated": "2026-12-30T19:59:01Z",
+ "permalink": "https://www.facebook.com/reel/1715997600035590",
+ "published_at": "2026-12-30T19:59:01Z",
+ "log": [
+  "2026-12-30T19:59:01Z published https://www.facebook.com/reel/1715997600035590"
+ ]
 }

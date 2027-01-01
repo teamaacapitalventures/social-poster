@@ -8,12 +8,19 @@
   "nc--11-lip-balm-short-v4--ig--2.mp4.enc",
   "nc--11-lip-balm-short-v4--ig--3.mp4.enc"
  ],
- "status": "pending",
+ "status": "prepared",
  "created": "2026-12-29T23:15:20Z",
- "log": [],
+ "log": [
+  "2027-01-01T14:30:35Z Instagram couldn't process nc--11-lip-balm-short-v4--ig--0.mp4.enc in time; trying the next size",
+  "2027-01-01T14:31:09Z Instagram couldn't process nc--11-lip-balm-short-v4--ig--1.mp4.enc in time; trying the next size",
+  "2027-01-01T14:31:42Z Instagram couldn't process nc--11-lip-balm-short-v4--ig--2.mp4.enc in time; trying the next size",
+  "2027-01-01T14:32:05Z uploaded nc--11-lip-balm-short-v4--ig--3.mp4.enc"
+ ],
  "kind": "ig_reel",
  "publish_at": "2027-01-01T17:30:00Z",
  "caption": "One ingredient against twelve. The mineral oil question, and the three known allergens in the beeswax balm.\n\nLike and follow for the next one.\n\nBoth products are one tap away: the link in our profile.\n\nFind them:\nVaseline Original: https://www.amazon.co.uk/dp/B004345SP6?tag=nosycupboard-21\nBurt’s Bees lip balm: https://www.amazon.co.uk/dp/B00012NDH4?tag=nosycupboard-21\n\nAffiliate links: we may earn a commission if you buy. As an Amazon Associate we earn from qualifying purchases. Neither brand has approved this film. Brand names and pictures belong to their owners. General information, not medical advice.\n\n#vaseline #lipbalm #burtsbees #consumeradvice #ad",
  "cover_url": null,
- "first_comment": null
+ "first_comment": null,
+ "container": "17969694660015011",
+ "updated": "2027-01-01T14:32:05Z"
 }

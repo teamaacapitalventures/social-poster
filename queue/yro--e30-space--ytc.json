@@ -6,6 +6,12 @@
  "video_id": "i5CneIw2iGQ",
  "publish_at": "2026-12-31T20:00:00Z",
  "text": "Space tourist or staying home? Who gets your airlock button? Then like and follow.",
- "status": "pending",
- "created": "2026-12-28T17:20:47Z"
+ "status": "published",
+ "created": "2026-12-28T17:20:47Z",
+ "comment_id": "UgxY-dBsIwUVSsvPfiJ4AaABAg",
+ "published_at": "2026-12-31T20:00:46Z",
+ "log": [
+  "2026-12-31T20:00:46Z comment posted (UgxY-dBsIwUVSsvPfiJ4AaABAg); pin it by hand"
+ ],
+ "updated": "2026-12-31T20:00:46Z"
 }

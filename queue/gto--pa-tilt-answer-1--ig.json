@@ -12,6 +12,21 @@
   "gto--pa-tilt-answer-1--ig--1.mp4.enc",
   "gto--pa-tilt-answer-1--ig--2.mp4.enc"
  ],
- "status": "pending",
- "created": "2026-12-27T22:51:52Z"
+ "status": "published",
+ "created": "2026-12-27T22:51:52Z",
+ "log": [
+  "2027-01-01T09:01:06Z Instagram couldn't process gto--pa-tilt-answer-1--ig--0.mp4.enc in time; trying the next size",
+  "2027-01-01T09:01:42Z Instagram couldn't process gto--pa-tilt-answer-1--ig--1.mp4.enc in time; trying the next size",
+  "2027-01-01T09:02:18Z Instagram couldn't process gto--pa-tilt-answer-1--ig--2.mp4.enc in time; trying the next size",
+  "2027-01-01T09:02:18Z try 1 failed: Instagram refused every size of this video",
+  "2027-01-01T09:08:25Z uploaded gto--pa-tilt-answer-1--ig--0.mp4.enc",
+  "2027-01-01T12:00:14Z published https://www.instagram.com/reel/Dhpcb5uifOE/"
+ ],
+ "tries": 1,
+ "retry_after": "2027-01-01T09:07:18Z",
+ "updated": "2027-01-01T12:00:14Z",
+ "container": "18122046782614490",
+ "media_id": "17957955093364731",
+ "permalink": "https://www.instagram.com/reel/Dhpcb5uifOE/",
+ "published_at": "2027-01-01T12:00:14Z"
 }

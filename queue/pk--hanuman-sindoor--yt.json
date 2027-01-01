@@ -1,0 +1,37 @@
+{
+ "id": "pk--hanuman-sindoor--yt",
+ "channel": "pk",
+ "slug": "hanuman-sindoor",
+ "assets": [
+  "pk--hanuman-sindoor--yt--0.mp4.enc"
+ ],
+ "status": "published",
+ "created": "2027-01-01T15:35:42Z",
+ "log": [
+  "2027-01-01T15:36:23Z uploaded https://youtube.com/shorts/XMWDoYsLlHs, goes public 2027-01-04T14:00:00Z UTC"
+ ],
+ "kind": "yt_upload",
+ "publish_at": "2027-01-01T15:35:42Z",
+ "public_at": "2027-01-04T14:00:00Z",
+ "title": "हनुमान जी पूरे शरीर पर सिंदूर क्यों लगाते हैं? #Shorts",
+ "description": "हनुमान जी ने माता सीता को सिंदूर लगाते देखा और पूछा, आप यह क्यों लगाती हैं? इसके बाद उन्होंने जो किया, उसी की याद में आज भी उन्हें सिंदूर चढ़ाया जाता है।\n\nयह एक लोककथा है, जो कई रूपों में सुनाई जाती है।\n\nआपके घर में ऐसी कौन सी परंपरा है, जिसका कारण किसी ने नहीं बताया? कमेंट में लिखिए।\n\n#हनुमान #सिंदूर #राम #Hanuman #Shorts",
+ "tags": [
+  "हनुमान",
+  "सिंदूर",
+  "हनुमान जी को सिंदूर क्यों चढ़ाते हैं",
+  "राम",
+  "सीता",
+  "बजरंगबली",
+  "लोककथा",
+  "Hanuman",
+  "Sindoor"
+ ],
+ "language": "hi",
+ "category_id": "27",
+ "expect_channel_id": "UCNINnpt3Clr3_piyr1NXg4w",
+ "synthetic": false,
+ "updated": "2027-01-01T15:36:23Z",
+ "video_id": "XMWDoYsLlHs",
+ "permalink": "https://youtube.com/shorts/XMWDoYsLlHs",
+ "published_at": "2027-01-01T15:36:23Z"
+}

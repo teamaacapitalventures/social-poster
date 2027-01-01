@@ -1,0 +1,37 @@
+{
+ "id": "dw--hanuman-sindoor--yt",
+ "channel": "dw",
+ "slug": "hanuman-sindoor",
+ "assets": [
+  "dw--hanuman-sindoor--yt--0.mp4.enc"
+ ],
+ "status": "published",
+ "created": "2027-01-01T15:35:42Z",
+ "log": [
+  "2027-01-01T15:36:14Z uploaded https://youtube.com/shorts/HE7QcJxm4JQ, goes public 2027-01-03T19:00:00Z UTC"
+ ],
+ "kind": "yt_upload",
+ "publish_at": "2027-01-01T15:35:42Z",
+ "public_at": "2027-01-03T19:00:00Z",
+ "title": "Why is Hanuman covered in orange? #Shorts",
+ "description": "Hanuman saw Sita putting on sindoor and asked her why. What he did next is why people still offer him sindoor today.\n\nThis is a folk story, passed down in families and told in many versions.\n\nWhat does your family always do that nobody ever explained? Tell us in the comments.\n\n#Hanuman #Sindoor #Rama #HinduTraditions #Shorts",
+ "tags": [
+  "Hanuman",
+  "Sindoor",
+  "why is Hanuman orange",
+  "Rama",
+  "Sita",
+  "Hindu traditions",
+  "Hindu mythology",
+  "Bajrangbali",
+  "Indian folk stories"
+ ],
+ "language": "en",
+ "category_id": "27",
+ "expect_channel_id": "UCY1Hk1NFQigdVKB0WYss0GQ",
+ "synthetic": false,
+ "updated": "2027-01-01T15:36:14Z",
+ "video_id": "HE7QcJxm4JQ",
+ "permalink": "https://youtube.com/shorts/HE7QcJxm4JQ",
+ "published_at": "2027-01-01T15:36:14Z"
+}
