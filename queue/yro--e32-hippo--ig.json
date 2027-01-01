@@ -12,13 +12,17 @@
   "yro--e32-hippo--ig--1.mp4.enc",
   "yro--e32-hippo--ig--2.mp4.enc"
  ],
- "status": "publishing",
+ "status": "published",
  "created": "2026-12-28T17:23:24Z",
  "log": [
   "2027-01-01T14:00:49Z Instagram couldn't process yro--e32-hippo--ig--0.mp4.enc in time; trying the next size",
   "2027-01-01T14:01:24Z Instagram couldn't process yro--e32-hippo--ig--1.mp4.enc in time; trying the next size",
-  "2027-01-01T14:01:49Z uploaded yro--e32-hippo--ig--2.mp4.enc"
+  "2027-01-01T14:01:49Z uploaded yro--e32-hippo--ig--2.mp4.enc",
+  "2027-01-01T17:00:39Z published https://www.instagram.com/reel/Dhp-BJtR6gt/"
  ],
  "container": "17918797032378916",
- "updated": "2027-01-01T17:00:28Z"
+ "updated": "2027-01-01T17:00:39Z",
+ "media_id": "17904355317396237",
+ "permalink": "https://www.instagram.com/reel/Dhp-BJtR6gt/",
+ "published_at": "2027-01-01T17:00:39Z"
 }
