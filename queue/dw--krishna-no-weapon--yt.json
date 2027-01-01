@@ -5,9 +5,11 @@
  "assets": [
   "dw--krishna-no-weapon--yt--0.mp4.enc"
  ],
- "status": "publishing",
+ "status": "published",
  "created": "2027-01-01T15:34:46Z",
- "log": [],
+ "log": [
+  "2027-01-01T15:35:43Z uploaded https://youtube.com/shorts/J6L40io70oE, goes public 2027-01-01T19:00:00Z UTC"
+ ],
  "kind": "yt_upload",
  "publish_at": "2027-01-01T15:34:46Z",
  "public_at": "2027-01-01T19:00:00Z",
@@ -28,5 +30,8 @@
  "category_id": "27",
  "expect_channel_id": "UCY1Hk1NFQigdVKB0WYss0GQ",
  "synthetic": false,
- "updated": "2027-01-01T15:35:40Z"
+ "updated": "2027-01-01T15:35:43Z",
+ "video_id": "J6L40io70oE",
+ "permalink": "https://youtube.com/shorts/J6L40io70oE",
+ "published_at": "2027-01-01T15:35:43Z"
 }
