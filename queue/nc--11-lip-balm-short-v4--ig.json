@@ -8,7 +8,7 @@
   "nc--11-lip-balm-short-v4--ig--2.mp4.enc",
   "nc--11-lip-balm-short-v4--ig--3.mp4.enc"
  ],
- "status": "prepared",
+ "status": "publishing",
  "created": "2026-12-29T23:15:20Z",
  "log": [
   "2027-01-01T14:30:35Z Instagram couldn't process nc--11-lip-balm-short-v4--ig--0.mp4.enc in time; trying the next size",
@@ -22,5 +22,5 @@
  "cover_url": null,
  "first_comment": null,
  "container": "17969694660015011",
- "updated": "2027-01-01T14:32:05Z"
+ "updated": "2027-01-01T17:30:00Z"
 }
