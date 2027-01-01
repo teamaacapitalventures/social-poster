@@ -5,7 +5,7 @@
  "assets": [
   "dw--krishna-no-weapon--yt--0.mp4.enc"
  ],
- "status": "pending",
+ "status": "publishing",
  "created": "2027-01-01T15:34:46Z",
  "log": [],
  "kind": "yt_upload",
@@ -27,5 +27,6 @@
  "language": "en",
  "category_id": "27",
  "expect_channel_id": "UCY1Hk1NFQigdVKB0WYss0GQ",
- "synthetic": false
+ "synthetic": false,
+ "updated": "2027-01-01T15:35:40Z"
 }
