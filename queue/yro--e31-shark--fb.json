@@ -10,8 +10,13 @@
  "assets": [
   "yro--e31-shark--fb--0.mp4.enc"
  ],
- "status": "publishing",
+ "status": "published",
  "created": "2026-12-28T17:42:46Z",
  "video_id": "1842369203479004",
- "updated": "2027-01-02T11:58:51Z"
+ "updated": "2027-01-02T11:59:06Z",
+ "permalink": "https://www.facebook.com/reel/1842369203479004",
+ "published_at": "2027-01-02T11:59:06Z",
+ "log": [
+  "2027-01-02T11:59:06Z published https://www.facebook.com/reel/1842369203479004"
+ ]
 }
