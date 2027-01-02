@@ -1,0 +1,36 @@
+{
+  "id": "extraemily-clip-3220215104",
+  "channel": "extraemily",
+  "name": "ExtraEmily",
+  "platform": "twitch",
+  "channel_url": "https://www.twitch.tv/extraemily",
+  "label": "viewer clip",
+  "source_url": "https://www.twitch.tv/extraemily/clip/CloudyHonestParrotRiPepperonis-XnXFKL-G4Xtu7eAz",
+  "clip_title": "Emily reacts to Lucia in bed",
+  "views": 199,
+  "hint": "A viewer clipped this moment and titled it \"Emily reacts to Lucia in bed\"; 199 people have watched the clip.",
+  "detected_at": "2026-12-23T03:53:33+00:00",
+  "moment": {
+    "score": 15.8,
+    "onset": 1797998013.0,
+    "peak_t": 1797998013.0,
+    "end": 1797998048.266667,
+    "views": 199
+  },
+  "clip": {
+    "file": "extraemily/2026-12-22/extraemily_225333_clip3220215104.mp4",
+    "start": 1797998013.0,
+    "end": 1797998048.266667,
+    "duration": 35.266667
+  },
+  "video": {
+    "chat_delay_seconds": 0
+  },
+  "stream": {
+    "author": "ExtraEmily",
+    "title": "Emily reacts to Lucia in bed",
+    "category": "Grand Theft Auto VI",
+    "url": "https://www.twitch.tv/extraemily"
+  },
+  "chat": []
+}

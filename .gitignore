@@ -1,0 +1,9 @@
+*.mp4
+*.jpg
+*.png
+*.wav
+*.part
+*.ytdl
+secrets/
+media/
+models/

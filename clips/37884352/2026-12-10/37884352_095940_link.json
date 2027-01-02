@@ -1,0 +1,28 @@
+{
+  "id": "37884352-link-1796896780",
+  "channel": "agent00",
+  "platform": "twitch",
+  "channel_url": "https://www.twitch.tv/agent00",
+  "label": "link",
+  "source_url": "https://www.twitch.tv/agent00/clip/StrongSarcasticDelicataOSsloth-Wg2RXShVplEwahFd",
+  "hint": "",
+  "whole": false,
+  "cover_at": null,
+  "voiceover": "",
+  "voiceover_file": "",
+  "title": "GTA 6 cops show zero mercy to someone in a fox suit 😭🦊",
+  "hook": "GTA 6 COPS VS A FOX SUIT",
+  "detected_at": "2026-12-10T09:59:42+00:00",
+  "clip": {
+    "file": "37884352/2026-12-10/37884352_095940_link.mp4",
+    "start": 0.0,
+    "duration": 42.783333
+  },
+  "stream": {
+    "author": "Agent00",
+    "title": "Accurate Police",
+    "category": "Grand Theft Auto VI",
+    "url": "https://www.twitch.tv/agent00"
+  },
+  "name": "Agent00"
+}
