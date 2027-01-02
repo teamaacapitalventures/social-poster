@@ -11,11 +11,15 @@
   "gto--pa-snap-duel-1--ig--0.mp4.enc",
   "gto--pa-snap-duel-1--ig--1.mp4.enc"
  ],
- "status": "publishing",
+ "status": "published",
  "created": "2026-12-27T22:50:15Z",
  "log": [
-  "2027-01-02T13:00:57Z uploaded gto--pa-snap-duel-1--ig--0.mp4.enc"
+  "2027-01-02T13:00:57Z uploaded gto--pa-snap-duel-1--ig--0.mp4.enc",
+  "2027-01-02T16:04:08Z published https://www.instagram.com/reel/Dhsb1fjsjSl/ (4 min late)"
  ],
  "container": "18122216267614490",
- "updated": "2027-01-02T16:03:58Z"
+ "updated": "2027-01-02T16:04:08Z",
+ "media_id": "18437164360152038",
+ "permalink": "https://www.instagram.com/reel/Dhsb1fjsjSl/",
+ "published_at": "2027-01-02T16:04:08Z"
 }
