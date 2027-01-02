@@ -6,6 +6,12 @@
  "video_id": "ldreQiJxKro",
  "publish_at": "2027-01-02T17:00:00Z",
  "text": "How many have you swallowed, be honest. The 99.9% is our own estimate, bestie.",
- "status": "pending",
- "created": "2026-12-28T17:09:16Z"
+ "status": "published",
+ "created": "2026-12-28T17:09:16Z",
+ "comment_id": "UgxKnsywcmJdrVQ1jHB4AaABAg",
+ "published_at": "2027-01-02T17:01:33Z",
+ "log": [
+  "2027-01-02T17:01:33Z comment posted (UgxKnsywcmJdrVQ1jHB4AaABAg); pin it by hand"
+ ],
+ "updated": "2027-01-02T17:01:33Z"
 }
