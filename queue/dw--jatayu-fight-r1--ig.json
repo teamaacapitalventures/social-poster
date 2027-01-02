@@ -8,13 +8,17 @@
   "dw--jatayu-fight-r1--ig--2.mp4.enc",
   "dw--jatayu-fight-r1--ig--3.mp4.enc"
  ],
- "status": "pending",
+ "status": "prepared",
  "created": "2027-01-01T15:46:28Z",
- "log": [],
+ "log": [
+  "2027-01-02T12:00:58Z uploaded dw--jatayu-fight-r1--ig--full.mp4.enc (full quality)"
+ ],
  "kind": "ig_reel",
  "publish_at": "2027-01-02T15:00:00Z",
  "caption": "The old vulture knew he couldn't beat Ravana. Why did he fight him? 🪔\nHe had made Rama a promise.\nWould you fight a battle you knew you were going to lose?\nSource: Valmiki Ramayana (Aranya Kanda).\n#Ramayana #Jatayu #Rama #HinduMythology #DharmicWhys",
  "cover_url": null,
  "first_comment": null,
- "full": "dw--jatayu-fight-r1--ig--full.mp4.enc"
+ "full": "dw--jatayu-fight-r1--ig--full.mp4.enc",
+ "container": "17932925745241655",
+ "updated": "2027-01-02T12:00:58Z"
 }
