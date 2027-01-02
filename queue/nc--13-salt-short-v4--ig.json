@@ -8,7 +8,7 @@
   "nc--13-salt-short-v4--ig--2.mp4.enc",
   "nc--13-salt-short-v4--ig--3.mp4.enc"
  ],
- "status": "prepared",
+ "status": "publishing",
  "created": "2026-12-31T11:46:17Z",
  "log": [
   "2027-01-02T09:31:12Z uploaded nc--13-salt-short-v4--ig--0.mp4.enc"
@@ -19,5 +19,5 @@
  "cover_url": null,
  "first_comment": null,
  "container": "17969910144015011",
- "updated": "2027-01-02T09:31:12Z"
+ "updated": "2027-01-02T12:30:00Z"
 }
