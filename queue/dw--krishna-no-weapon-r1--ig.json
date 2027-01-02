@@ -8,7 +8,7 @@
   "dw--krishna-no-weapon-r1--ig--2.mp4.enc",
   "dw--krishna-no-weapon-r1--ig--3.mp4.enc"
  ],
- "status": "prepared",
+ "status": "publishing",
  "created": "2027-01-01T15:41:56Z",
  "log": [
   "2027-01-02T08:00:53Z uploaded dw--krishna-no-weapon-r1--ig--full.mp4.enc (full quality)"
@@ -20,5 +20,5 @@
  "first_comment": null,
  "full": "dw--krishna-no-weapon-r1--ig--full.mp4.enc",
  "container": "17932865655241655",
- "updated": "2027-01-02T08:00:54Z"
+ "updated": "2027-01-02T11:00:58Z"
 }
