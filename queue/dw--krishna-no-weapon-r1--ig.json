@@ -8,13 +8,17 @@
   "dw--krishna-no-weapon-r1--ig--2.mp4.enc",
   "dw--krishna-no-weapon-r1--ig--3.mp4.enc"
  ],
- "status": "pending",
+ "status": "prepared",
  "created": "2027-01-01T15:41:56Z",
- "log": [],
+ "log": [
+  "2027-01-02T08:00:53Z uploaded dw--krishna-no-weapon-r1--ig--full.mp4.enc (full quality)"
+ ],
  "kind": "ig_reel",
  "publish_at": "2027-01-02T11:00:00Z",
  "caption": "Krishna promised not to fight. So why did he run at Bhishma? 🪔\nHe jumped off the chariot with his discus, and Bhishma welcomed him.\nWould you break your own promise to keep someone else's?\nSources: Mahabharata (Udyoga and Bhishma Parva), Bhagavata Purana 1.9.37. Bhishma's own vow comes from later tradition.\n#Mahabharata #Krishna #Bhishma #HinduMythology #DharmicWhys",
  "cover_url": null,
  "first_comment": null,
- "full": "dw--krishna-no-weapon-r1--ig--full.mp4.enc"
+ "full": "dw--krishna-no-weapon-r1--ig--full.mp4.enc",
+ "container": "17932865655241655",
+ "updated": "2027-01-02T08:00:54Z"
 }
