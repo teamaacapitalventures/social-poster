@@ -12,6 +12,11 @@
   "yro--e31-shark--ig--1.mp4.enc",
   "yro--e31-shark--ig--2.mp4.enc"
  ],
- "status": "pending",
- "created": "2026-12-28T17:42:24Z"
+ "status": "prepared",
+ "created": "2026-12-28T17:42:24Z",
+ "log": [
+  "2027-01-02T09:02:33Z uploaded yro--e31-shark--ig--0.mp4.enc"
+ ],
+ "container": "17918957532378916",
+ "updated": "2027-01-02T09:02:33Z"
 }
