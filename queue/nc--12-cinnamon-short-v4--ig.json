@@ -8,12 +8,16 @@
   "nc--12-cinnamon-short-v4--ig--2.mp4.enc",
   "nc--12-cinnamon-short-v4--ig--3.mp4.enc"
  ],
- "status": "pending",
+ "status": "prepared",
  "created": "2026-12-31T11:45:50Z",
- "log": [],
+ "log": [
+  "2027-01-02T05:31:02Z uploaded nc--12-cinnamon-short-v4--ig--0.mp4.enc"
+ ],
  "kind": "ig_reel",
  "publish_at": "2027-01-02T08:30:00Z",
  "caption": "About 2 g of cassia cinnamon a day reaches a safety limit for a 60 kg adult, says Germany’s food risk institute. Going slightly over for a week or two is considered safe. The front of this Tesco jar doesn’t say which kind it is.\n\nLike and follow for the next one.\n\nBoth products are one tap away: the link in our profile.\n\nFind them:\nTesco ground cinnamon: https://www.tesco.com/shop/en-GB/products/316187030\nWholefood Earth Ceylon cinnamon: https://www.amazon.co.uk/dp/B07F8TYPQN?tag=nosycupboard-21\n\nAffiliate links: we may earn a commission if you buy. As an Amazon Associate we earn from qualifying purchases. Neither brand has approved this film. Brand names and pictures belong to their owners. General information, not medical advice.\n\n#cinnamon #ceyloncinnamon #spices #consumeradvice #ad",
  "cover_url": null,
- "first_comment": null
+ "first_comment": null,
+ "container": "17969868906015011",
+ "updated": "2027-01-02T05:31:02Z"
 }
