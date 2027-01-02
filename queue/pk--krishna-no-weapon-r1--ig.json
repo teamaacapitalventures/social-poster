@@ -8,13 +8,17 @@
   "pk--krishna-no-weapon-r1--ig--2.mp4.enc",
   "pk--krishna-no-weapon-r1--ig--3.mp4.enc"
  ],
- "status": "pending",
+ "status": "prepared",
  "created": "2027-01-01T15:43:25Z",
- "log": [],
+ "log": [
+  "2027-01-02T03:01:41Z uploaded pk--krishna-no-weapon-r1--ig--full.mp4.enc (full quality)"
+ ],
  "kind": "ig_reel",
  "publish_at": "2027-01-02T06:00:00Z",
  "caption": "कृष्ण ने न लड़ने का वचन दिया था। फिर वे भीष्म की ओर क्यों दौड़े? 🪔\nवे चक्र लेकर रथ से कूदे, और भीष्म ने उनका स्वागत किया।\nक्या आप किसी और का वचन निभाने के लिए अपना वचन तोड़ेंगे?\nस्रोत: महाभारत (उद्योग और भीष्म पर्व), भागवत पुराण 1.9.37। भीष्म का वचन बाद की परंपरा से है।\n#महाभारत #कृष्ण #भीष्म #Mahabharata #PauranikKyun",
  "cover_url": null,
  "first_comment": null,
- "full": "pk--krishna-no-weapon-r1--ig--full.mp4.enc"
+ "full": "pk--krishna-no-weapon-r1--ig--full.mp4.enc",
+ "container": "17893940382564901",
+ "updated": "2027-01-02T03:01:41Z"
 }
