@@ -8,10 +8,11 @@
   "pk--hanuman-sindoor-r1--ig--2.mp4.enc",
   "pk--hanuman-sindoor-r1--ig--3.mp4.enc"
  ],
- "status": "publishing",
+ "status": "published",
  "created": "2027-01-01T15:51:29Z",
  "log": [
-  "2027-01-02T11:00:55Z uploaded pk--hanuman-sindoor-r1--ig--full.mp4.enc (full quality)"
+  "2027-01-02T11:00:55Z uploaded pk--hanuman-sindoor-r1--ig--full.mp4.enc (full quality)",
+  "2027-01-02T14:00:38Z published https://www.instagram.com/reel/DhsOFn6M7-4/"
  ],
  "kind": "ig_reel",
  "publish_at": "2027-01-02T14:00:00Z",
@@ -20,5 +21,8 @@
  "first_comment": null,
  "full": "pk--hanuman-sindoor-r1--ig--full.mp4.enc",
  "container": "17894004249564901",
- "updated": "2027-01-02T14:00:27Z"
+ "updated": "2027-01-02T14:00:38Z",
+ "media_id": "17964395736014498",
+ "permalink": "https://www.instagram.com/reel/DhsOFn6M7-4/",
+ "published_at": "2027-01-02T14:00:38Z"
 }
