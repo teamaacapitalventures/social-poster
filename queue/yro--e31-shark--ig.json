@@ -12,11 +12,15 @@
   "yro--e31-shark--ig--1.mp4.enc",
   "yro--e31-shark--ig--2.mp4.enc"
  ],
- "status": "publishing",
+ "status": "published",
  "created": "2026-12-28T17:42:24Z",
  "log": [
-  "2027-01-02T09:02:33Z uploaded yro--e31-shark--ig--0.mp4.enc"
+  "2027-01-02T09:02:33Z uploaded yro--e31-shark--ig--0.mp4.enc",
+  "2027-01-02T12:01:24Z published https://www.instagram.com/reel/DhsAkPHIef8/"
  ],
  "container": "17918957532378916",
- "updated": "2027-01-02T12:01:12Z"
+ "updated": "2027-01-02T12:01:24Z",
+ "media_id": "18124561522794051",
+ "permalink": "https://www.instagram.com/reel/DhsAkPHIef8/",
+ "published_at": "2027-01-02T12:01:24Z"
 }
