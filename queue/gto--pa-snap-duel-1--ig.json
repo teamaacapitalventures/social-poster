@@ -11,6 +11,11 @@
   "gto--pa-snap-duel-1--ig--0.mp4.enc",
   "gto--pa-snap-duel-1--ig--1.mp4.enc"
  ],
- "status": "pending",
- "created": "2026-12-27T22:50:15Z"
+ "status": "prepared",
+ "created": "2026-12-27T22:50:15Z",
+ "log": [
+  "2027-01-02T13:00:57Z uploaded gto--pa-snap-duel-1--ig--0.mp4.enc"
+ ],
+ "container": "18122216267614490",
+ "updated": "2027-01-02T13:00:57Z"
 }
