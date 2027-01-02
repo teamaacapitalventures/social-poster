@@ -12,6 +12,13 @@
   "sltu--look-it-up-04-toy-story--ig--1.mp4.enc",
   "sltu--look-it-up-04-toy-story--ig--2.mp4.enc"
  ],
- "status": "pending",
- "created": "2027-01-01T21:31:24Z"
+ "status": "prepared",
+ "created": "2027-01-01T21:31:24Z",
+ "log": [
+  "2027-01-02T16:02:50Z Instagram couldn't process sltu--look-it-up-04-toy-story--ig--0.mp4.enc in time; trying the next size",
+  "2027-01-02T16:03:28Z Instagram couldn't process sltu--look-it-up-04-toy-story--ig--1.mp4.enc in time; trying the next size",
+  "2027-01-02T16:03:57Z uploaded sltu--look-it-up-04-toy-story--ig--2.mp4.enc"
+ ],
+ "container": "17929123653268724",
+ "updated": "2027-01-02T16:03:57Z"
 }
