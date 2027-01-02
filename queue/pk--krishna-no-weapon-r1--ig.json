@@ -8,7 +8,7 @@
   "pk--krishna-no-weapon-r1--ig--2.mp4.enc",
   "pk--krishna-no-weapon-r1--ig--3.mp4.enc"
  ],
- "status": "prepared",
+ "status": "publishing",
  "created": "2027-01-01T15:43:25Z",
  "log": [
   "2027-01-02T03:01:41Z uploaded pk--krishna-no-weapon-r1--ig--full.mp4.enc (full quality)"
@@ -20,5 +20,5 @@
  "first_comment": null,
  "full": "pk--krishna-no-weapon-r1--ig--full.mp4.enc",
  "container": "17893940382564901",
- "updated": "2027-01-02T03:01:41Z"
+ "updated": "2027-01-02T06:00:01Z"
 }
