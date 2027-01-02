@@ -16,10 +16,11 @@
  "created": "2026-12-28T17:11:12Z",
  "log": [
   "2027-01-02T14:00:25Z uploaded yro--e35-gum--ig--0.mp4.enc",
-  "2027-01-02T17:01:28Z published https://www.instagram.com/reel/DhsipwrM4eC/"
+  "2027-01-02T17:01:28Z published https://www.instagram.com/reel/DhsipwrM4eC/",
+  "2027-01-02T17:01:29Z first comment failed: 400: {\"message\": \"(#10) Application does not have permission for this action\", \"code\": 10, \"type\": \"OAuthException\", \"fbtrace_id\": \"A1P5cgUcwY6VaO1INCH5RLQ\"}"
  ],
  "container": "17919003048378916",
- "updated": "2027-01-02T17:01:28Z",
+ "updated": "2027-01-02T17:01:29Z",
  "media_id": "17930693955530328",
  "permalink": "https://www.instagram.com/reel/DhsipwrM4eC/",
  "published_at": "2027-01-02T17:01:28Z"
