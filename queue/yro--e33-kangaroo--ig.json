@@ -12,6 +12,12 @@
   "yro--e33-kangaroo--ig--1.mp4.enc",
   "yro--e33-kangaroo--ig--2.mp4.enc"
  ],
- "status": "pending",
- "created": "2026-12-28T17:13:32Z"
+ "status": "prepared",
+ "created": "2026-12-28T17:13:32Z",
+ "log": [
+  "2027-01-02T17:00:38Z Instagram couldn't process yro--e33-kangaroo--ig--0.mp4.enc in time; trying the next size",
+  "2027-01-02T17:01:07Z uploaded yro--e33-kangaroo--ig--1.mp4.enc"
+ ],
+ "container": "17919041001378916",
+ "updated": "2027-01-02T17:01:07Z"
 }
