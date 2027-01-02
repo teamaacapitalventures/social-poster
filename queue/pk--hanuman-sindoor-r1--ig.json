@@ -8,13 +8,17 @@
   "pk--hanuman-sindoor-r1--ig--2.mp4.enc",
   "pk--hanuman-sindoor-r1--ig--3.mp4.enc"
  ],
- "status": "pending",
+ "status": "prepared",
  "created": "2027-01-01T15:51:29Z",
- "log": [],
+ "log": [
+  "2027-01-02T11:00:55Z uploaded pk--hanuman-sindoor-r1--ig--full.mp4.enc (full quality)"
+ ],
  "kind": "ig_reel",
  "publish_at": "2027-01-02T14:00:00Z",
  "caption": "हनुमान जी पूरे शरीर पर सिंदूर क्यों लगाते हैं? 🪔\nइसकी शुरुआत माता सीता से पूछे एक छोटे से सवाल से हुई थी।\nआपके घर की कौन सी परंपरा का कारण किसी ने नहीं बताया? कमेंट में लिखिए।\nयह एक लोककथा है।\n#हनुमान #सिंदूर #राम #Hanuman #PauranikKyun",
  "cover_url": null,
  "first_comment": null,
- "full": "pk--hanuman-sindoor-r1--ig--full.mp4.enc"
+ "full": "pk--hanuman-sindoor-r1--ig--full.mp4.enc",
+ "container": "17894004249564901",
+ "updated": "2027-01-02T11:00:56Z"
 }
