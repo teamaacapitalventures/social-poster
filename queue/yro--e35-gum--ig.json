@@ -12,6 +12,11 @@
   "yro--e35-gum--ig--1.mp4.enc",
   "yro--e35-gum--ig--2.mp4.enc"
  ],
- "status": "pending",
- "created": "2026-12-28T17:11:12Z"
+ "status": "prepared",
+ "created": "2026-12-28T17:11:12Z",
+ "log": [
+  "2027-01-02T14:00:25Z uploaded yro--e35-gum--ig--0.mp4.enc"
+ ],
+ "container": "17919003048378916",
+ "updated": "2027-01-02T14:00:25Z"
 }
